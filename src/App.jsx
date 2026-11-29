@@ -1,0 +1,150 @@
+/**
+ * App.jsx
+ * Componente raíz.
+ *
+ * Responsabilidades:
+ *  - Carga los datos de elementos.json
+ *  - Lee el query param ?z=<numeroAtomico> al iniciar y al cambiar la URL
+ *  - Gestiona el modal (abre/cierra) y actualiza window.location via pushState
+ *  - Pasa el filtro activo a FilterBar y PeriodicGrid
+ */
+
+import React, { useState, useEffect, useCallback } from 'react';
+import elementos from './data/elementos.json';
+import FilterBar from './components/FilterBar.jsx';
+import PeriodicGrid from './components/PeriodicGrid.jsx';
+import ElementCardModal from './components/ElementCardModal.jsx';
+
+// Mapa rápido por número atómico para buscar O(1)
+const elementoPorZ = new Map(elementos.map((e) => [e.numeroAtomico, e]));
+
+// ── Helpers URL ───────────────────────────────────────────────────────────────
+
+function getZFromURL() {
+  const params = new URLSearchParams(window.location.search);
+  const z = parseInt(params.get('z'), 10);
+  return Number.isFinite(z) && z >= 1 && z <= 118 ? z : null;
+}
+
+function pushZ(z) {
+  const url = z
+    ? `${window.location.pathname}?z=${z}`
+    : window.location.pathname;
+  window.history.pushState({ z }, '', url);
+}
+
+// ── App ───────────────────────────────────────────────────────────────────────
+export default function App() {
+  const [filtro,          setFiltro]         = useState({});
+  const [elementoActivo,  setElementoActivo] = useState(null);
+
+  /* Al montar: lee URL y abre modal si hay ?z= */
+  useEffect(() => {
+    const z = getZFromURL();
+    if (z) setElementoActivo(elementoPorZ.get(z) ?? null);
+  }, []);
+
+  /* Escucha popstate (botón Atrás/Adelante del navegador) */
+  useEffect(() => {
+    function onPop() {
+      const z = getZFromURL();
+      setElementoActivo(z ? (elementoPorZ.get(z) ?? null) : null);
+    }
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  /* Abre el modal de un elemento y actualiza la URL */
+  const handleElementClick = useCallback((el) => {
+    setElementoActivo(el);
+    pushZ(el.numeroAtomico);
+  }, []);
+
+  /* Cierra el modal y limpia el query param */
+  const handleClose = useCallback(() => {
+    setElementoActivo(null);
+    pushZ(null);
+  }, []);
+
+  return (
+    <div className="min-h-screen font-nunito">
+
+      {/* ── Encabezado ── */}
+      <header className="sticky top-0 z-40 bg-gradient-to-r from-blue-600 via-indigo-500 to-purple-600
+                         shadow-lg">
+        <div className="max-w-screen-2xl mx-auto px-4 py-3 flex flex-col sm:flex-row
+                        items-center gap-2">
+          <div className="flex items-center gap-3">
+            <span className="text-3xl" role="img" aria-label="microscopio">🔬</span>
+            <div>
+              <h1 className="text-xl sm:text-2xl font-900 text-white leading-tight">
+                Tabla Periódica Interactiva 3ro "H"
+              </h1>
+              <p className="text-xs text-blue-200 font-600">
+                118 elementos · Haz clic en cualquier elemento para explorarlo
+              </p>
+            </div>
+          </div>
+          <span className="ml-auto text-xs text-blue-300 font-600 hidden sm:block">
+            ⚗️ ¡La ciencia es divertida!
+          </span>
+        </div>
+      </header>
+
+      {/* ── Contenido principal ── */}
+      <main className="max-w-screen-2xl mx-auto px-2 sm:px-4 py-4 space-y-4">
+
+        {/* Filtros */}
+        <FilterBar onFilterChange={setFiltro} />
+
+        {/* Leyenda de colores */}
+        <Leyenda />
+
+        {/* Tabla periódica */}
+        <PeriodicGrid
+          elementos={elementos}
+          filtro={filtro}
+          onElementClick={handleElementClick}
+        />
+      </main>
+
+      {/* ── Modal ── */}
+      {elementoActivo && (
+        <ElementCardModal
+          elemento={elementoActivo}
+          onClose={handleClose}
+        />
+      )}
+    </div>
+  );
+}
+
+// ── Leyenda de colores ────────────────────────────────────────────────────────
+import {
+  BG_BY_SUBCAT, TEXT_BY_SUBCAT,
+  ICON_BY_ESTADO,
+} from './utils/colorPalette.js';
+
+function Leyenda() {
+  return (
+    <div className="flex flex-wrap gap-1.5 items-center bg-white/70 backdrop-blur
+                    rounded-2xl px-4 py-2.5 shadow-sm">
+      <span className="text-xs font-800 text-slate-500 mr-1">Leyenda:</span>
+      {Object.entries(BG_BY_SUBCAT).map(([sub, bg]) => (
+        <span
+          key={sub}
+          className={`inline-flex items-center px-2.5 py-0.5 rounded-full
+                      text-[10px] font-700 ${bg} ${TEXT_BY_SUBCAT[sub]}`}
+        >
+          {sub}
+        </span>
+      ))}
+      <span className="ml-2 text-xs text-slate-400">|</span>
+      {Object.entries(ICON_BY_ESTADO).map(([est, icon]) => (
+        <span key={est} className="text-xs text-slate-500 font-600">
+          {icon} {est}
+        </span>
+      ))}
+    </div>
+  );
+}

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fuente base */
+body {
+  font-family: 'Nunito', sans-serif;
+  @apply bg-slate-100 text-slate-800;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar { height: 6px; width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-slate-400 rounded-full; }
+
+/* Keyframes de órbitas atómicas (accesibles globalmente para el componente SVG) */
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes orbit-reverse {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+@keyframes electron-pulse {
+  0%, 100% { r: 4; }
+  50%       { r: 5.5; }
+}
