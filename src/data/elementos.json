@@ -27,7 +27,7 @@
       "descubridor": "Henry Cavendish",
       "anio": null
     },
-    "usoActual": "Hydrogen is a chemical element with chemical symbol H and atomic number 1. With an atomic weight of 1.00794 u, hydrogen is the lightest element on the periodic table. Its monatomic form (H) is the most abundant chemical substance in the Universe, constituting roughly 75% of all baryonic mass.",
+    "usoActual": "El hidrógeno es un elemento químico con el símbolo químico H y número atómico 1. Con un peso atómico de 1,00794 u, el hidrógeno es el elemento más ligero de la tabla periódica. Su forma monoatómica (H) es la sustancia química más abundante del universo, constituyendo aproximadamente el 75 % de toda la masa bariónica. Uso práctico actual: Se utiliza principalmente en la producción de amoníaco para fertilizantes, en el refinado de petróleo y como combustible limpio en pilas de combustible para vehículos eléctricos y cohetes espaciales.",
     "qr": {
       "rutaRelativa": "?z=1",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=1",
@@ -62,7 +62,7 @@
       "descubridor": "Pierre Janssen",
       "anio": null
     },
-    "usoActual": "Helium is a chemical element with symbol He and atomic number 2. It is a colorless, odorless, tasteless, non-toxic, inert, monatomic gas that heads the noble gas group in the periodic table. Its boiling and melting points are the lowest among all the elements.",
+    "usoActual": "El helio es un elemento químico con el símbolo He y número atómico 2. Es un gas monoatómico incoloro, inodoro, insípido, no tóxico e inerte que encabeza el grupo de los gases nobles en la tabla periódica. Sus puntos de ebullición y fusión son los más bajos de todos los elementos. Uso práctico actual: Se emplea como gas refrigerante criogénico en resonancias magnéticas (RM) y aceleradores de partículas, así como en globos meteorológicos y atmósferas protectoras para soldadura.",
     "qr": {
       "rutaRelativa": "?z=2",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=2",
@@ -98,7 +98,7 @@
       "descubridor": "Johan August Arfwedson",
       "anio": null
     },
-    "usoActual": "Lithium (from Greek:λίθος lithos, \"stone\") is a chemical element with the symbol Li and atomic number 3. It is a soft, silver-white metal belonging to the alkali metal group of chemical elements. Under standard conditions it is the lightest metal and the least dense solid element.",
+    "usoActual": "El litio (del griego: λίθος lithos, \"piedra\") es un elemento químico con el símbolo Li y número atómico 3. Es un metal blando de color blanco plateado perteneciente al grupo de los metales alcalinos de los elementos químicos. En condiciones estándar es el metal más ligero y el elemento sólido menos denso. Uso práctico actual: Es el componente clave de las baterías recargables de iones de litio utilizadas en teléfonos móviles, computadoras portátiles y vehículos eléctricos.",
     "qr": {
       "rutaRelativa": "?z=3",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=3",
@@ -134,7 +134,7 @@
       "descubridor": "Louis Nicolas Vauquelin",
       "anio": null
     },
-    "usoActual": "Beryllium is a chemical element with symbol Be and atomic number 4. It is created through stellar nucleosynthesis and is a relatively rare element in the universe. It is a divalent element which occurs naturally only in combination with other elements in minerals.",
+    "usoActual": "El berilio es un elemento químico con el símbolo Be y número atómico 4. Se crea mediante nucleosíntesis estelar y es un elemento relativamente raro en el universo. Es un elemento divalente que se encuentra en la naturaleza únicamente combinado con otros elementos en minerales. Uso práctico actual: Se usa en aleaciones con cobre para fabricar resortes y contactos eléctricos que no producen chispas, así como en ventanas de tubos de rayos X y componentes aeroespaciales.",
     "qr": {
       "rutaRelativa": "?z=4",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=4",
@@ -170,7 +170,7 @@
       "descubridor": "Joseph Louis Gay-Lussac",
       "anio": null
     },
-    "usoActual": "Boron is a metalloid chemical element with symbol B and atomic number 5. Produced entirely by cosmic ray spallation and supernovae and not by stellar nucleosynthesis, it is a low-abundance element in both the Solar system and the Earth's crust. Boron is concentrated on Earth by the water-solubility of its more common naturally occurring compounds, the borate minerals.",
+    "usoActual": "El boro es un elemento químico metaloide con el símbolo B y número atómico 5. Producido íntegramente por espalación de rayos cósmicos y supernovas y no por nucleosíntesis estelar, es un elemento de baja abundancia tanto en el sistema solar como en la corteza terrestre. El boro se concentra en la Tierra debido a la solubilidad en agua de sus compuestos naturales más comunes, los minerales de borato. Uso práctico actual: Se utiliza en la fabricación de vidrio de borosilicato resistente al calor (como Pyrex), fibra de vidrio aislante, detergentes y barras de control en reactores nucleares.",
     "qr": {
       "rutaRelativa": "?z=5",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=5",
@@ -203,10 +203,10 @@
       "configuracionElectronica": "[He] 2s2 2p2"
     },
     "historia": {
-      "descubridor": "Ancient Egypt",
+      "descubridor": "Antiguo Egipto",
       "anio": null
     },
-    "usoActual": "Carbon (from Latin:carbo \"coal\") is a chemical element with symbol C and atomic number 6. On the periodic table, it is the first (row 2) of six elements in column (group) 14, which have in common the composition of their outer electron shell. It is nonmetallic and tetravalent—making four electrons available to form covalent chemical bonds.",
+    "usoActual": "El carbono (del latín: carbo, \"carbón\") es un elemento químico con el símbolo C y número atómico 6. En la tabla periódica, es el primero (fila 2) de seis elementos en la columna (grupo) 14, los cuales tienen en común la composición de su capa electrónica externa. Es no metálico y tetravalente, disponiendo de cuatro electrones para formar enlaces químicos covalentes. Uso práctico actual: Es la base de todos los combustibles fósiles, plásticos y compuestos orgánicos; en forma de grafito se usa en electrodos y lápices, y como fibra de carbono en estructuras ligeras de aviones y bicicletas.",
     "qr": {
       "rutaRelativa": "?z=6",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=6",
@@ -242,7 +242,7 @@
       "descubridor": "Daniel Rutherford",
       "anio": null
     },
-    "usoActual": "Nitrogen is a chemical element with symbol N and atomic number 7. It is the lightest pnictogen and at room temperature, it is a transparent, odorless diatomic gas. Nitrogen is a common element in the universe, estimated at about seventh in total abundance in the Milky Way and the Solar System.",
+    "usoActual": "El nitrógeno es un elemento químico con el símbolo N y número atómico 7. Es el pnictógeno más ligero y, a temperatura ambiente, es un gas diatómico transparente e inodoro. El nitrógeno es un elemento común en el universo, estimándose en alrededor del séptimo en abundancia total en la Vía Láctea y el sistema solar. Uso práctico actual: Se emplea mayoritariamente para fabricar fertilizantes agrícolas (amoníaco y urea), envasar alimentos en atmósfera modificada para evitar su oxidación y como refrigerante líquido.",
     "qr": {
       "rutaRelativa": "?z=7",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=7",
@@ -278,7 +278,7 @@
       "descubridor": "Carl Wilhelm Scheele",
       "anio": null
     },
-    "usoActual": "Oxygen is a chemical element with symbol O and atomic number 8. It is a member of the chalcogen group on the periodic table and is a highly reactive nonmetal and oxidizing agent that readily forms compounds (notably oxides) with most elements. By mass, oxygen is the third-most abundant element in the universe, after hydrogen and helium.",
+    "usoActual": "El oxígeno es un elemento químico con el símbolo O y número atómico 8. Es un miembro del grupo de los calcógenos en la tabla periódica y es un no metal altamente reactivo y un agente oxidante que forma fácilmente compuestos (notablemente óxidos) con la mayoría de los elementos. Por masa, el oxígeno es el tercer elemento más abundante en el universo, después del hidrógeno y el helio. Uso práctico actual: Es indispensable en medicina para terapias respiratorias, en la industria siderúrgica para fundir hierro y acero, y como oxidante en propulsores de cohetes.",
     "qr": {
       "rutaRelativa": "?z=8",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=8",
@@ -314,7 +314,7 @@
       "descubridor": "André-Marie Ampère",
       "anio": null
     },
-    "usoActual": "Fluorine is a chemical element with symbol F and atomic number 9. It is the lightest halogen and exists as a highly toxic pale yellow diatomic gas at standard conditions. As the most electronegative element, it is extremely reactive:almost all other elements, including some noble gases, form compounds with fluorine.",
+    "usoActual": "El flúor es un elemento químico con el símbolo F y número atómico 9. Es el halógeno más ligero y existe como un gas diatómico de color amarillo pálido altamente tóxico en condiciones estándar. Al ser el elemento más electronegativo, es extremadamente reactivo: casi todos los demás elementos, incluidos algunos gases nobles, forman compuestos con el flúor. Uso práctico actual: Se utiliza en la producción de fluoruros para pastas dentales (prevención de caries), en la fabricación de polímeros antiadherentes como el teflón y en gases refrigerantes.",
     "qr": {
       "rutaRelativa": "?z=9",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=9",
@@ -350,7 +350,7 @@
       "descubridor": "Morris Travers",
       "anio": null
     },
-    "usoActual": "Neon is a chemical element with symbol Ne and atomic number 10. It is in group 18 (noble gases) of the periodic table. Neon is a colorless, odorless, inert monatomic gas under standard conditions, with about two-thirds the density of air.",
+    "usoActual": "El neón es un elemento químico con el símbolo Ne y número atómico 10. Pertenece al grupo 18 (gases nobles) de la tabla periódica. El neón es un gas monoatómico incoloro, inodoro e inerte en condiciones estándar, con aproximadamente dos tercios de la densidad del aire. Uso práctico actual: Se usa en letreros luminosos publicitarios, indicadores de alto voltaje, láseres de helio-neón y como refrigerante criogénico económico.",
     "qr": {
       "rutaRelativa": "?z=10",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=10",
@@ -387,7 +387,7 @@
       "descubridor": "Humphry Davy",
       "anio": null
     },
-    "usoActual": "Sodium /ˈsoʊdiəm/ is a chemical element with symbol Na (from Ancient Greek Νάτριο) and atomic number 11. It is a soft, silver-white, highly reactive metal. In the Periodic table it is in column 1 (alkali metals), and shares with the other six elements in that column that it has a single electron in its outer shell, which it readily donates, creating a positively charged atom - a cation.",
+    "usoActual": "El sodio es un elemento químico con el símbolo Na (del griego antiguo Νάτριο) y número atómico 11. Es un metal blando, de color blanco plateado y altamente reactivo. En la tabla periódica se encuentra en la columna 1 (metales alcalinos) y comparte con los otros seis elementos de esa columna el tener un solo electrón en su capa externa, el cual cede fácilmente, creando un átomo cargado positivamente: un catión. Uso práctico actual: En forma de cloruro de sodio (sal común) se usa para sazonar y conservar alimentos; en la industria se emplea para fabricar jabones, vidrio, papel y en lámparas de alumbrado público.",
     "qr": {
       "rutaRelativa": "?z=11",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=11",
@@ -424,7 +424,7 @@
       "descubridor": "Joseph Black",
       "anio": null
     },
-    "usoActual": "Magnesium is a chemical element with symbol Mg and atomic number 12. It is a shiny gray solid which bears a close physical resemblance to the other five elements in the second column (Group 2, or alkaline earth metals) of the periodic table:they each have the same electron configuration in their outer electron shell producing a similar crystal structure. Magnesium is the ninth most abundant element in the universe.",
+    "usoActual": "El magnesio es un elemento químico con el símbolo Mg y número atómico 12. Es un sólido gris brillante que guarda un estrecho parecido físico con los otros cinco elementos de la segunda columna (grupo 2, o metales alcalinotérreos) de la tabla periódica: cada uno tiene la misma configuración electrónica en su capa externa, produciendo una estructura cristalina similar. El magnesio es el noveno elemento más abundante en el universo. Uso práctico actual: Se utiliza en aleaciones ultraligeras para la industria automotriz y aeroespacial, carcasas de dispositivos electrónicos, fuegos artificiales y suplementos nutricionales.",
     "qr": {
       "rutaRelativa": "?z=12",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=12",
@@ -461,7 +461,7 @@
       "descubridor": "Conocido desde la antigüedad",
       "anio": null
     },
-    "usoActual": "Aluminium (or aluminum; see different endings) is a chemical element in the boron group with symbol Al and atomic number 13. It is a silvery-white, soft, nonmagnetic, ductile metal. Aluminium is the third most abundant element (after oxygen and silicon), and the most abundant metal, in the Earth's crust.",
+    "usoActual": "El aluminio es un elemento químico del grupo del boro con el símbolo Al y número atómico 13. Es un metal dúctil, no magnético, blando y de color blanco plateado. El aluminio es el tercer elemento más abundante (después del oxígeno y el silicio) y el metal más abundante en la corteza terrestre. Uso práctico actual: Se emplea ampliamente en la fabricación de latas de bebidas, papel de aluminio, marcos de ventanas, cables eléctricos y fuselajes de aviones debido a su ligereza y resistencia a la corrosión.",
     "qr": {
       "rutaRelativa": "?z=13",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=13",
@@ -498,7 +498,7 @@
       "descubridor": "Jöns Jacob Berzelius",
       "anio": null
     },
-    "usoActual": "Silicon is a chemical element with symbol Si and atomic number 14. It is a tetravalent metalloid, more reactive than germanium, the metalloid directly below it in the table. Controversy about silicon's character dates to its discovery.",
+    "usoActual": "El silicio es un elemento químico con el símbolo Si y número atómico 14. Es un metaloide tetravalente, más reactivo que el germanio, el metaloide situado directamente debajo de él en la tabla. La controversia sobre el carácter del silicio se remonta a su descubrimiento. Uso práctico actual: Es el material semiconductor fundamental para fabricar microchips, transistores y paneles solares fotovoltaicos, además de ser la base de siliconas y vidrios.",
     "qr": {
       "rutaRelativa": "?z=14",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=14",
@@ -535,7 +535,7 @@
       "descubridor": "Hennig Brand",
       "anio": null
     },
-    "usoActual": "Phosphorus is a chemical element with symbol P and atomic number 15. As an element, phosphorus exists in two major forms—white phosphorus and red phosphorus—but due to its high reactivity, phosphorus is never found as a free element on Earth. Instead phosphorus-containing minerals are almost always present in their maximally oxidised state, as inorganic phosphate rocks.",
+    "usoActual": "El fósforo es un elemento químico con el símbolo P y número atómico 15. Como elemento, el fósforo existe en dos formas principales —fósforo blanco y fósforo rojo—, pero debido a su alta reactividad, nunca se encuentra como elemento libre en la Tierra. En cambio, los minerales que contienen fósforo están casi siempre presentes en su estado de máxima oxidación, como rocas de fosfato inorgánico. Uso práctico actual: Se utiliza principalmente en la elaboración de fertilizantes agrícolas (fosfatos), detergentes, cerillas (fósforos) y en la producción de acero.",
     "qr": {
       "rutaRelativa": "?z=15",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=15",
@@ -569,10 +569,10 @@
       "configuracionElectronica": "[Ne] 3s2 3p4"
     },
     "historia": {
-      "descubridor": "Ancient china",
+      "descubridor": "Antigua China",
       "anio": null
     },
-    "usoActual": "Sulfur or sulphur (see spelling differences) is a chemical element with symbol S and atomic number 16. It is an abundant, multivalent non-metal. Under normal conditions, sulfur atoms form cyclic octatomic molecules with chemical formula S8.",
+    "usoActual": "El azufre es un elemento químico con el símbolo S y número atómico 16. Es un no metal multivalente y abundante. En condiciones normales, los átomos de azufre forman moléculas octatómicas cíclicas con la fórmula química S8. Uso práctico actual: Se emplea para producir ácido sulfúrico (un químico industrial esencial), vulcanizar el caucho de los neumáticos y fabricar fertilizantes y fungicidas.",
     "qr": {
       "rutaRelativa": "?z=16",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=16",
@@ -609,7 +609,7 @@
       "descubridor": "Carl Wilhelm Scheele",
       "anio": null
     },
-    "usoActual": "Chlorine is a chemical element with symbol Cl and atomic number 17. It also has a relative atomic mass of 35.5. Chlorine is in the halogen group (17) and is the second lightest halogen following fluorine.",
+    "usoActual": "El cloro es un elemento químico con el símbolo Cl y número atómico 17. También tiene una masa atómica relativa de 35,5. El cloro pertenece al grupo de los halógenos (17) y es el segundo halógeno más ligero después del flúor. Uso práctico actual: Se utiliza para potabilizar el agua y desinfectar piscinas, fabricar plásticos como el PVC y producir blanqueadores domésticos e industriales.",
     "qr": {
       "rutaRelativa": "?z=17",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=17",
@@ -646,7 +646,7 @@
       "descubridor": "Lord Rayleigh",
       "anio": null
     },
-    "usoActual": "Argon is a chemical element with symbol Ar and atomic number 18. It is in group 18 of the periodic table and is a noble gas. Argon is the third most common gas in the Earth's atmosphere, at 0.934% (9,340 ppmv), making it over twice as abundant as the next most common atmospheric gas, water vapor (which averages about 4000 ppmv, but varies greatly), and 23 times as abundant as the next most common non-condensing atmospheric gas, carbon dioxide (400 ppmv), and more than 500 times as abundant as the next most common noble gas, neon (18 ppmv).",
+    "usoActual": "El argón es un elemento químico con el símbolo Ar y número atómico 18. Pertenece al grupo 18 de la tabla periódica y es un gas noble. El argón es el tercer gas más común en la atmósfera terrestre, con un 0,934 % (9340 ppmv), lo que lo hace más del doble de abundante que el siguiente gas atmosférico más común, el vapor de agua (que promedia alrededor de 4000 ppmv, pero varía mucho), 23 veces más abundante que el siguiente gas atmosférico no condensable más común, el dióxido de carbono (400 ppmv), y más de 500 veces más abundante que el siguiente gas noble más común, el neón (18 ppmv). Uso práctico actual: Se emplea como gas de relleno inerte en bombillas incandescentes, ventanas de doble acristalamiento aislante y como gas protector en procesos de soldadura industrial.",
     "qr": {
       "rutaRelativa": "?z=18",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=18",
@@ -684,7 +684,7 @@
       "descubridor": "Humphry Davy",
       "anio": null
     },
-    "usoActual": "Potassium is a chemical element with symbol K (derived from Neo-Latin, kalium) and atomic number 19. It was first isolated from potash, the ashes of plants, from which its name is derived. In the Periodic table, potassium is one of seven elements in column (group) 1 (alkali metals):they all have a single valence electron in their outer electron shell, which they readily give up to create an atom with a positive charge - a cation, and combine with anions to form salts.",
+    "usoActual": "El potasio es un elemento químico con el símbolo K (derivado del neolatín kalium) y número atómico 19. Se aisló por primera vez de la potasa, las cenizas de las plantas, de donde deriva su nombre. En la tabla periódica, el potasio es uno de los siete elementos de la columna (grupo) 1 (metales alcalinos): todos tienen un único electrón de valencia en su capa electrónica externa, que ceden fácilmente para crear un átomo con carga positiva (un catión) y combinarse con aniones para formar sales. Uso práctico actual: Se utiliza casi en su totalidad en la fabricación de fertilizantes agrícolas (potasa) esenciales para el crecimiento de los cultivos, así como en jabones líquidos y vidrio.",
     "qr": {
       "rutaRelativa": "?z=19",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=19",
@@ -722,7 +722,7 @@
       "descubridor": "Humphry Davy",
       "anio": null
     },
-    "usoActual": "Calcium is a chemical element with symbol Ca and atomic number 20. Calcium is a soft gray alkaline earth metal, fifth-most-abundant element by mass in the Earth's crust. The ion Ca2+ is also the fifth-most-abundant dissolved ion in seawater by both molarity and mass, after sodium, chloride, magnesium, and sulfate.",
+    "usoActual": "El calcio es un elemento químico con el símbolo Ca y número atómico 20. El calcio es un metal alcalinotérreo gris blando, el quinto elemento más abundante por masa en la corteza terrestre. El ion Ca2+ es también el quinto ion disuelto más abundante en el agua de mar tanto por molaridad como por masa, después del sodio, el cloruro, el magnesio y el sulfato. Uso práctico actual: Como componente del cemento y la cal se usa masivamente en la construcción; también se emplea en la refinación de metales y en suplementos para la salud ósea.",
     "qr": {
       "rutaRelativa": "?z=20",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=20",
@@ -760,7 +760,7 @@
       "descubridor": "Lars Fredrik Nilson",
       "anio": null
     },
-    "usoActual": "Scandium is a chemical element with symbol Sc and atomic number 21. A silvery-white metallic d-block element, it has historically been sometimes classified as a rare earth element, together with yttrium and the lanthanoids. It was discovered in 1879 by spectral analysis of the minerals euxenite and gadolinite from Scandinavia.",
+    "usoActual": "El escandio es un elemento químico con el símbolo Sc y número atómico 21. Es un elemento metálico del bloque d de color blanco plateado que históricamente se ha clasificado a veces como un elemento de tierras raras, junto con el itrio y los lantanoides. Fue descubierto en 1879 mediante el análisis espectral de los minerales euxenita y gadolinita procedentes de Escandinavia. Uso práctico actual: Se utiliza en aleaciones de aluminio y escandio para fabricar componentes aeroespaciales de alto rendimiento y equipamiento deportivo ligero, además de lámparas de halogenuros metálicos.",
     "qr": {
       "rutaRelativa": "?z=21",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=21",
@@ -798,7 +798,7 @@
       "descubridor": "William Gregor",
       "anio": null
     },
-    "usoActual": "Titanium is a chemical element with symbol Ti and atomic number 22. It is a lustrous transition metal with a silver color, low density and high strength. It is highly resistant to corrosion in sea water, aqua regia and chlorine.",
+    "usoActual": "El titanio es un elemento químico con el símbolo Ti y número atómico 22. Es un metal de transición lustroso de color plateado, baja densidad y alta resistencia. Es altamente resistente a la corrosión en agua de mar, agua regia y cloro. Uso práctico actual: Debido a su alta resistencia y biocompatibilidad, se utiliza en implantes médicos (prótesis articulares y dentales), estructuras de aviones y pigmentos blancos (dióxido de titanio) en pinturas.",
     "qr": {
       "rutaRelativa": "?z=22",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=22",
@@ -836,7 +836,7 @@
       "descubridor": "Andrés Manuel del Río",
       "anio": null
     },
-    "usoActual": "Vanadium is a chemical element with symbol V and atomic number 23. It is a hard, silvery grey, ductile and malleable transition metal. The element is found only in chemically combined form in nature, but once isolated artificially, the formation of an oxide layer stabilizes the free metal somewhat against further oxidation.",
+    "usoActual": "El vanadio es un elemento químico con el símbolo V y número atómico 23. Es un metal de transición duro, gris plateado, dúctil y maleable. El elemento se encuentra únicamente en forma químicamente combinada en la naturaleza, pero una vez aislado artificialmente, la formación de una capa de óxido estabiliza en cierta medida el metal libre frente a una mayor oxidación. Uso práctico actual: Se añade al acero para producir aleaciones de vanadio-acero extremadamente resistentes utilizadas en herramientas, ejes de vehículos, engranajes y blindajes.",
     "qr": {
       "rutaRelativa": "?z=23",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=23",
@@ -874,7 +874,7 @@
       "descubridor": "Louis Nicolas Vauquelin",
       "anio": null
     },
-    "usoActual": "Chromium is a chemical element with symbol Cr and atomic number 24. It is the first element in Group 6. It is a steely-gray, lustrous, hard and brittle metal which takes a high polish, resists tarnishing, and has a high melting point.",
+    "usoActual": "El cromo es un elemento químico con el símbolo Cr y número atómico 24. Es el primer elemento del grupo 6. Es un metal gris acero, lustroso, duro y quebradizo que admite un gran pulido, resiste el deslustre y tiene un alto punto de fusión. Uso práctico actual: Se emplea para fabricar acero inoxidable, dar recubrimientos brillantes y anticorrosivos (cromado) a piezas metálicas y en pigmentos para pinturas.",
     "qr": {
       "rutaRelativa": "?z=24",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=24",
@@ -912,7 +912,7 @@
       "descubridor": "Torbern Olof Bergman",
       "anio": null
     },
-    "usoActual": "Manganese is a chemical element with symbol Mn and atomic number 25. It is not found as a free element in nature; it is often found in combination with iron, and in many minerals. Manganese is a metal with important industrial metal alloy uses, particularly in stainless steels.",
+    "usoActual": "El manganeso es un elemento químico con el símbolo Mn y número atómico 25. No se encuentra como elemento libre en la naturaleza; suele hallarse combinado con hierro y en muchos minerales. El manganeso es un metal con importantes usos industriales en aleaciones metálicas, particularmente en aceros inoxidables. Uso práctico actual: Es un aditivo esencial en la producción de acero para mejorar su dureza y resistencia al desgaste, y también se utiliza en baterías alcalinas.",
     "qr": {
       "rutaRelativa": "?z=25",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=25",
@@ -947,10 +947,10 @@
       "configuracionElectronica": "[Ar] 3d6 4s2"
     },
     "historia": {
-      "descubridor": "5000 BC",
+      "descubridor": "5000 a. C.",
       "anio": null
     },
-    "usoActual": "Iron is a chemical element with symbol Fe (from Latin:ferrum) and atomic number 26. It is a metal in the first transition series. It is by mass the most common element on Earth, forming much of Earth's outer and inner core.",
+    "usoActual": "El hierro es un elemento químico con el símbolo Fe (del latín: ferrum) y número atómico 26. Es un metal de la primera serie de transición. Por masa, es el elemento más común en la Tierra, formando gran parte del núcleo externo e interno del planeta. Uso práctico actual: Es el metal más utilizado del mundo; en forma de acero constituye la estructura de edificios, puentes, automóviles, barcos, maquinaria y electrodomésticos.",
     "qr": {
       "rutaRelativa": "?z=26",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=26",
@@ -988,7 +988,7 @@
       "descubridor": "Georg Brandt",
       "anio": null
     },
-    "usoActual": "Cobalt is a chemical element with symbol Co and atomic number 27. Like nickel, cobalt in the Earth's crust is found only in chemically combined form, save for small deposits found in alloys of natural meteoric iron. The free element, produced by reductive smelting, is a hard, lustrous, silver-gray metal.",
+    "usoActual": "El cobalto es un elemento químico con el símbolo Co y número atómico 27. Al igual que el níquel, el cobalto en la corteza terrestre se encuentra únicamente en forma químicamente combinada, salvo pequeños depósitos hallados en aleaciones de hierro meteórico natural. El elemento libre, producido mediante fundición reductora, es un metal duro, lustroso y de color gris plateado. Uso práctico actual: Se utiliza en los cátodos de baterías recargables de iones de litio, en superaleaciones para turbinas de aviones y en imanes permanentes de alta potencia.",
     "qr": {
       "rutaRelativa": "?z=27",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=27",
@@ -1026,7 +1026,7 @@
       "descubridor": "Axel Fredrik Cronstedt",
       "anio": null
     },
-    "usoActual": "Nickel is a chemical element with symbol Ni and atomic number 28. It is a silvery-white lustrous metal with a slight golden tinge. Nickel belongs to the transition metals and is hard and ductile.",
+    "usoActual": "El níquel es un elemento químico con el símbolo Ni y número atómico 28. Es un metal lustroso de color blanco plateado con un ligero tinte dorado. El níquel pertenece a los metales de transición y es duro y dúctil. Uso práctico actual: Se emplea principalmente en la fabricación de acero inoxidable, monedas, baterías recargables y recubrimientos metálicos resistentes a la corrosión.",
     "qr": {
       "rutaRelativa": "?z=28",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=28",
@@ -1061,10 +1061,10 @@
       "configuracionElectronica": "[Ar] 3d10 4s1"
     },
     "historia": {
-      "descubridor": "Middle East",
+      "descubridor": "Oriente Medio",
       "anio": null
     },
-    "usoActual": "Copper is a chemical element with symbol Cu (from Latin:cuprum) and atomic number 29. It is a soft, malleable and ductile metal with very high thermal and electrical conductivity. A freshly exposed surface of pure copper has a reddish-orange color.",
+    "usoActual": "El cobre es un elemento químico con el símbolo Cu (del latín: cuprum) y número atómico 29. Es un metal blando, maleable y dúctil con una conductividad térmica y eléctrica muy alta. Una superficie recién expuesta de cobre puro tiene un color naranja rojizo. Uso práctico actual: Gracias a su excelente conductividad eléctrica y térmica, se usa masivamente en cables eléctricos, motores, tuberías de fontanería y circuitos electrónicos.",
     "qr": {
       "rutaRelativa": "?z=29",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=29",
@@ -1102,7 +1102,7 @@
       "descubridor": "India",
       "anio": null
     },
-    "usoActual": "Zinc, in commerce also spelter, is a chemical element with symbol Zn and atomic number 30. It is the first element of group 12 of the periodic table. In some respects zinc is chemically similar to magnesium:its ion is of similar size and its only common oxidation state is +2.",
+    "usoActual": "El zinc, en el comercio también llamado peltre o spelter, es un elemento químico con el símbolo Zn y número atómico 30. Es el primer elemento del grupo 12 de la tabla periódica. En algunos aspectos, el zinc es químicamente similar al magnesio: su ion tiene un tamaño similar y su único estado de oxidación común es +2. Uso práctico actual: Se utiliza principalmente para galvanizar el acero y protegerlo contra la corrosión, fabricar latón (aleación con cobre) y en pilas alcalinas y protectores solares.",
     "qr": {
       "rutaRelativa": "?z=30",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=30",
@@ -1140,7 +1140,7 @@
       "descubridor": "Lecoq de Boisbaudran",
       "anio": null
     },
-    "usoActual": "Gallium is a chemical element with symbol Ga and atomic number 31. Elemental gallium does not occur in free form in nature, but as the gallium(III) compounds that are in trace amounts in zinc ores and in bauxite. Gallium is a soft, silvery metal, and elemental gallium is a brittle solid at low temperatures, and melts at 29.76 °C (85.57 °F) (slightly above room temperature).",
+    "usoActual": "El galio es un elemento químico con el símbolo Ga y número atómico 31. El galio elemental no se encuentra en forma libre en la naturaleza, sino como compuestos de galio(III) presentes en cantidades traza en minerales de zinc y en la bauxita. El galio es un metal blando y plateado; el galio elemental es un sólido quebradizo a bajas temperaturas y se funde a 29,76 °C (85,57 °F) (ligeramente por encima de la temperatura ambiente). Uso práctico actual: En forma de arseniuro de galio y nitruro de galio se emplea en diodos emisores de luz (LED), semiconductores de alta velocidad y circuitos integrados de teléfonos inteligentes.",
     "qr": {
       "rutaRelativa": "?z=31",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=31",
@@ -1178,7 +1178,7 @@
       "descubridor": "Clemens Winkler",
       "anio": null
     },
-    "usoActual": "Germanium is a chemical element with symbol Ge and atomic number 32. It is a lustrous, hard, grayish-white metalloid in the carbon group, chemically similar to its group neighbors tin and silicon. Purified germanium is a semiconductor, with an appearance most similar to elemental silicon.",
+    "usoActual": "El germanio es un elemento químico con el símbolo Ge y número atómico 32. Es un metaloide lustroso, duro y de color blanco grisáceo del grupo del carbono, químicamente similar a sus vecinos de grupo, el estaño y el silicio. El germanio purificado es un semiconductor, con una apariencia muy similar al silicio elemental. Uso práctico actual: Se utiliza en cables de fibra óptica, lentes de visión nocturna infrarroja, celdas solares espaciales y electrónica de alta frecuencia.",
     "qr": {
       "rutaRelativa": "?z=32",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=32",
@@ -1213,10 +1213,10 @@
       "configuracionElectronica": "[Ar] 3d10 4s2 4p3"
     },
     "historia": {
-      "descubridor": "Bronze Age",
+      "descubridor": "Edad del Bronce",
       "anio": null
     },
-    "usoActual": "Arsenic is a chemical element with symbol As and atomic number 33. Arsenic occurs in many minerals, usually in conjunction with sulfur and metals, and also as a pure elemental crystal. Arsenic is a metalloid.",
+    "usoActual": "El arsénico es un elemento químico con el símbolo As y número atómico 33. El arsénico se encuentra en muchos minerales, generalmente junto con azufre y metales, y también como cristal elemental puro. El arsénico es un metaloide. Uso práctico actual: Se emplea en semiconductores como el arseniuro de galio para dispositivos electrónicos y láseres, así como en aleaciones de plomo para baterías automotrices.",
     "qr": {
       "rutaRelativa": "?z=33",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=33",
@@ -1254,7 +1254,7 @@
       "descubridor": "Jöns Jakob Berzelius",
       "anio": null
     },
-    "usoActual": "Selenium is a chemical element with symbol Se and atomic number 34. It is a nonmetal with properties that are intermediate between those of its periodic table column-adjacent chalcogen elements sulfur and tellurium. It rarely occurs in its elemental state in nature, or as pure ore compounds.",
+    "usoActual": "El selenio es un elemento químico con el símbolo Se y número atómico 34. Es un no metal con propiedades intermedias entre las de los elementos calcógenos adyacentes en su columna de la tabla periódica, el azufre y el telurio. Rara vez se encuentra en estado elemental en la naturaleza o como compuestos minerales puros. Uso práctico actual: Se utiliza en la fabricación de vidrio para decolorarlo o teñirlo de rojo, en paneles solares de película delgada y como ingrediente activo en champús anticaspa.",
     "qr": {
       "rutaRelativa": "?z=34",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=34",
@@ -1292,7 +1292,7 @@
       "descubridor": "Antoine Jérôme Balard",
       "anio": null
     },
-    "usoActual": "Bromine (from Ancient Greek:βρῶμος, brómos, meaning \"stench\") is a chemical element with symbol Br, and atomic number 35. It is a halogen. The element was isolated independently by two chemists, Carl Jacob Löwig and Antoine Jerome Balard, in 1825–1826.",
+    "usoActual": "El bromo (del griego antiguo: βρῶμος, brómos, que significa \"hedor\") es un elemento químico con el símbolo Br y número atómico 35. Es un halógeno. El elemento fue aislado de forma independiente por dos químicos, Carl Jacob Löwig y Antoine Jérôme Balard, en 1825-1826. Uso práctico actual: Se emplea en compuestos retardantes de llama para plásticos y textiles, en productos químicos para el tratamiento de aguas de piscinas y en fluidos de perforación petrolera.",
     "qr": {
       "rutaRelativa": "?z=35",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=35",
@@ -1330,7 +1330,7 @@
       "descubridor": "William Ramsay",
       "anio": null
     },
-    "usoActual": "Krypton (from Greek:κρυπτός kryptos \"the hidden one\") is a chemical element with symbol Kr and atomic number 36. It is a member of group 18 (noble gases) elements. A colorless, odorless, tasteless noble gas, krypton occurs in trace amounts in the atmosphere, is isolated by fractionally distilling liquefied air, and is often used with other rare gases in fluorescent lamps.",
+    "usoActual": "El kriptón (del griego: κρυπτός kryptos, \"el oculto\") es un elemento químico con el símbolo Kr y número atómico 36. Es miembro de los elementos del grupo 18 (gases nobles). Gas noble incoloro, inodoro e insípido, el kriptón se encuentra en cantidades traza en la atmósfera, se aísla mediante destilación fraccionada de aire licuado y se utiliza a menudo junto con otros gases raros en lámparas fluorescentes. Uso práctico actual: Se utiliza en lámparas fluorescentes de bajo consumo, flashes fotográficos de alta velocidad y ventanas aislantes de alto rendimiento.",
     "qr": {
       "rutaRelativa": "?z=36",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=36",
@@ -1369,7 +1369,7 @@
       "descubridor": "Robert Bunsen",
       "anio": null
     },
-    "usoActual": "Rubidium is a chemical element with symbol Rb and atomic number 37. Rubidium is a soft, silvery-white metallic element of the alkali metal group, with an atomic mass of 85.4678. Elemental rubidium is highly reactive, with properties similar to those of other alkali metals, such as very rapid oxidation in air.",
+    "usoActual": "El rubidio es un elemento químico con el símbolo Rb y número atómico 37. El rubidio es un elemento metálico blando de color blanco plateado del grupo de los metales alcalinos, con una masa atómica de 85,4678. El rubidio elemental es altamente reactivo, con propiedades similares a las de otros metales alcalinos, como una oxidación muy rápida en el aire. Uso práctico actual: Se emplea en relojes atómicos de alta precisión, celdas fotoeléctricas, vidrios especiales y en investigaciones de física cuántica.",
     "qr": {
       "rutaRelativa": "?z=37",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=37",
@@ -1405,10 +1405,10 @@
       "configuracionElectronica": "[Kr] 5s2"
     },
     "historia": {
-      "descubridor": "William Cruickshank (chemist)",
+      "descubridor": "William Cruickshank (químico)",
       "anio": null
     },
-    "usoActual": "Strontium is a chemical element with symbol Sr and atomic number 38. An alkaline earth metal, strontium is a soft silver-white or yellowish metallic element that is highly reactive chemically. The metal turns yellow when it is exposed to air.",
+    "usoActual": "El estroncio es un elemento químico con el símbolo Sr y número atómico 38. Metal alcalinotérreo, el estroncio es un elemento metálico blando de color blanco plateado o amarillento que es altamente reactivo químicamente. El metal se vuelve amarillo cuando se expone al aire. Uso práctico actual: Se utiliza para dar el color rojo brillante en fuegos artificiales y bengalas de señalización, así como en imanes de ferrita y pastas dentales para dientes sensibles.",
     "qr": {
       "rutaRelativa": "?z=38",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=38",
@@ -1447,7 +1447,7 @@
       "descubridor": "Johan Gadolin",
       "anio": null
     },
-    "usoActual": "Yttrium is a chemical element with symbol Y and atomic number 39. It is a silvery-metallic transition metal chemically similar to the lanthanides and it has often been classified as a \"rare earth element\". Yttrium is almost always found combined with the lanthanides in rare earth minerals and is never found in nature as a free element.",
+    "usoActual": "El itrio es un elemento químico con el símbolo Y y número atómico 39. Es un metal de transición metálico plateado químicamente similar a los lantánidos y a menudo se ha clasificado como un \"elemento de tierras raras\". El itrio casi siempre se encuentra combinado con los lantánidos en minerales de tierras raras y nunca se halla en la naturaleza como elemento libre. Uso práctico actual: Se emplea en fósforos para iluminación LED, láseres de estado sólido (como Nd:YAG) para cirugía e industria, y en cerámicas superconductoras.",
     "qr": {
       "rutaRelativa": "?z=39",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=39",
@@ -1486,7 +1486,7 @@
       "descubridor": "Martin Heinrich Klaproth",
       "anio": null
     },
-    "usoActual": "Zirconium is a chemical element with symbol Zr and atomic number 40. The name of zirconium is taken from the name of the mineral zircon, the most important source of zirconium. The word zircon comes from the Persian word zargun زرگون, meaning \"gold-colored\".",
+    "usoActual": "El circonio es un elemento químico con el símbolo Zr y número atómico 40. El nombre del circonio proviene del nombre del mineral circón, la fuente más importante de circonio. La palabra circón proviene de la palabra persa zargun (زرگون), que significa \"de color dorado\". Uso práctico actual: Se utiliza en el revestimiento de barras de combustible de reactores nucleares por su baja absorción de neutrones, y en cerámicas refractarias y prótesis dentales de circonia.",
     "qr": {
       "rutaRelativa": "?z=40",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=40",
@@ -1525,7 +1525,7 @@
       "descubridor": "Charles Hatchett",
       "anio": null
     },
-    "usoActual": "Niobium, formerly columbium, is a chemical element with symbol Nb (formerly Cb) and atomic number 41. It is a soft, grey, ductile transition metal, which is often found in the pyrochlore mineral, the main commercial source for niobium, and columbite. The name comes from Greek mythology:Niobe, daughter of Tantalus since it is so similar to tantalum.",
+    "usoActual": "El niobio, anteriormente columbio, es un elemento químico con el símbolo Nb (antes Cb) y número atómico 41. Es un metal de transición blando, gris y dúctil, que se encuentra a menudo en el mineral pirocloro, la principal fuente comercial de niobio, y en la columbita. El nombre proviene de la mitología griega: Níobe, hija de Tántalo, ya que es muy similar al tántalo. Uso práctico actual: Se añade en pequeñas cantidades al acero para aumentar su resistencia en gasoductos y carrocerías, y se usa en imanes superconductores de resonadores magnéticos.",
     "qr": {
       "rutaRelativa": "?z=41",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=41",
@@ -1564,7 +1564,7 @@
       "descubridor": "Carl Wilhelm Scheele",
       "anio": null
     },
-    "usoActual": "Molybdenum is a chemical element with symbol Mo and atomic number 42. The name is from Neo-Latin molybdaenum, from Ancient Greek Μόλυβδος molybdos, meaning lead, since its ores were confused with lead ores. Molybdenum minerals have been known throughout history, but the element was discovered (in the sense of differentiating it as a new entity from the mineral salts of other metals) in 1778 by Carl Wilhelm Scheele.",
+    "usoActual": "El molibdeno es un elemento químico con el símbolo Mo y número atómico 42. El nombre proviene del neolatín molybdaenum, del griego antiguo Μόλυβδος molybdos, que significa plomo, ya que sus minerales se confundían con los minerales de plomo. Los minerales de molibdeno se han conocido a lo largo de la historia, pero el elemento fue descubierto (en el sentido de diferenciarlo como una nueva entidad de las sales minerales de otros metales) en 1778 por Carl Wilhelm Scheele. Uso práctico actual: Se utiliza en aleaciones de acero de alta resistencia para herramientas y piezas de motores que soportan altas temperaturas, así como en lubricantes industriales.",
     "qr": {
       "rutaRelativa": "?z=42",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=42",
@@ -1603,7 +1603,7 @@
       "descubridor": "Emilio Segrè",
       "anio": null
     },
-    "usoActual": "Technetium (/tɛkˈniːʃiəm/) is a chemical element with symbol Tc and atomic number 43. It is the element with the lowest atomic number in the periodic table that has no stable isotopes:every form of it is radioactive. Nearly all technetium is produced synthetically, and only minute amounts are found in nature.",
+    "usoActual": "El tecnecio es un elemento químico con el símbolo Tc y número atómico 43. Es el elemento con el número atómico más bajo en la tabla periódica que no tiene isótopos estables: todas sus formas son radiactivas. Casi todo el tecnecio se produce sintéticamente y solo se encuentran cantidades diminutas en la naturaleza. Uso práctico actual: Su isótopo radiactivo tecnecio-99m es el radiofármaco más utilizado en medicina nuclear para realizar gammagrafías y diagnósticos por imagen.",
     "qr": {
       "rutaRelativa": "?z=43",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=43",
@@ -1642,7 +1642,7 @@
       "descubridor": "Karl Ernst Claus",
       "anio": null
     },
-    "usoActual": "Ruthenium is a chemical element with symbol Ru and atomic number 44. It is a rare transition metal belonging to the platinum group of the periodic table. Like the other metals of the platinum group, ruthenium is inert to most other chemicals.",
+    "usoActual": "El rutenio es un elemento químico con el símbolo Ru y número atómico 44. Es un metal de transición raro perteneciente al grupo del platino en la tabla periódica. Al igual que los otros metales del grupo del platino, el rutenio es inerte frente a la mayoría de los demás productos químicos. Uso práctico actual: Se emplea como catalizador en la industria química, en contactos eléctricos resistentes al desgaste y en recubrimientos de discos duros.",
     "qr": {
       "rutaRelativa": "?z=44",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=44",
@@ -1681,7 +1681,7 @@
       "descubridor": "William Hyde Wollaston",
       "anio": null
     },
-    "usoActual": "Rhodium is a chemical element with symbol Rh and atomic number 45. It is a rare, silvery-white, hard, and chemically inert transition metal. It is a member of the platinum group.",
+    "usoActual": "El rodio es un elemento químico con el símbolo Rh y número atómico 45. Es un metal de transición raro, de color blanco plateado, duro y químicamente inerte. Es miembro del grupo del platino. Uso práctico actual: Su principal aplicación es en los convertidores catalíticos de los automóviles para reducir emisiones tóxicas, además de usarse en joyería para dar brillo al oro blanco.",
     "qr": {
       "rutaRelativa": "?z=45",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=45",
@@ -1719,7 +1719,7 @@
       "descubridor": "William Hyde Wollaston",
       "anio": null
     },
-    "usoActual": "Palladium is a chemical element with symbol Pd and atomic number 46. It is a rare and lustrous silvery-white metal discovered in 1803 by William Hyde Wollaston. He named it after the asteroid Pallas, which was itself named after the epithet of the Greek goddess Athena, acquired by her when she slew Pallas.",
+    "usoActual": "El paladio es un elemento químico con el símbolo Pd y número atómico 46. Es un metal raro y lustroso de color blanco plateado descubierto en 1803 por William Hyde Wollaston. Lo nombró así por el asteroide Palas, que a su vez recibió su nombre del epíteto de la diosa griega Atenea, adquirido por ella cuando dio muerte a Palas. Uso práctico actual: Se utiliza mayoritariamente en convertidores catalíticos de vehículos de gasolina, en electrónica de precisión, odontología y joyería.",
     "qr": {
       "rutaRelativa": "?z=46",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=46",
@@ -1755,10 +1755,10 @@
       "configuracionElectronica": "[Kr] 4d10 5s1"
     },
     "historia": {
-      "descubridor": "unknown, before 5000 BC",
+      "descubridor": "Desconocido, antes del 5000 a. C.",
       "anio": null
     },
-    "usoActual": "Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or \"shining\") and atomic number 47. A soft, white, lustrous transition metal, it possesses the highest electrical conductivity, thermal conductivity and reflectivity of any metal. The metal occurs naturally in its pure, free form (native silver), as an alloy with gold and other metals, and in minerals such as argentite and chlorargyrite.",
+    "usoActual": "La plata es un elemento químico con el símbolo Ag (del griego: άργυρος árguros, y del latín: argentum, ambos de la raíz indoeuropea *h₂erǵ- para \"gris\" o \"brillante\") y número atómico 47. Metal de transición blando, blanco y lustroso, posee la mayor conductividad eléctrica, conductividad térmica y reflectividad de cualquier metal. El metal se encuentra en la naturaleza en su forma pura y libre (plata nativa), como una aleación con oro y otros metales, y en minerales como la argentita y la clorargirita. Uso práctico actual: Se emplea en contactos eléctricos y electrónicos, paneles solares, joyería, cubertería, espejos de alta reflectividad y apósitos antimicrobianos.",
     "qr": {
       "rutaRelativa": "?z=47",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=47",
@@ -1797,7 +1797,7 @@
       "descubridor": "Karl Samuel Leberecht Hermann",
       "anio": null
     },
-    "usoActual": "Cadmium is a chemical element with symbol Cd and atomic number 48. This soft, bluish-white metal is chemically similar to the two other stable metals in group 12, zinc and mercury. Like zinc, it prefers oxidation state +2 in most of its compounds and like mercury it shows a low melting point compared to transition metals.",
+    "usoActual": "El cadmio es un elemento químico con el símbolo Cd y número atómico 48. Este metal blando de color blanco azulado es químicamente similar a los otros dos metales estables del grupo 12, el zinc y el mercurio. Al igual que el zinc, prefiere el estado de oxidación +2 en la mayoría de sus compuestos y, al igual que el mercurio, muestra un punto de fusión bajo en comparación con los metales de transición. Uso práctico actual: Se utiliza en baterías recargables de níquel-cadmio (NiCd), pigmentos amarillos y rojos para plásticos y recubrimientos anticorrosivos.",
     "qr": {
       "rutaRelativa": "?z=48",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=48",
@@ -1836,7 +1836,7 @@
       "descubridor": "Ferdinand Reich",
       "anio": null
     },
-    "usoActual": "Indium is a chemical element with symbol In and atomic number 49. It is a post-transition metallic element that is rare in Earth's crust. The metal is very soft, malleable and easily fusible, with a melting point higher than sodium, but lower than lithium or tin.",
+    "usoActual": "El indio es un elemento químico con el símbolo In y número atómico 49. Es un elemento metálico postransicional que es raro en la corteza terrestre. El metal es muy blando, maleable y fácilmente fusible, con un punto de fusión más alto que el sodio, pero más bajo que el litio o el estaño. Uso práctico actual: En forma de óxido de indio y estaño (ITO) es indispensable para fabricar las pantallas táctiles, televisores LCD y pantallas OLED.",
     "qr": {
       "rutaRelativa": "?z=49",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=49",
@@ -1872,10 +1872,10 @@
       "configuracionElectronica": "[Kr] 4d10 5s2 5p2"
     },
     "historia": {
-      "descubridor": "unknown, before 3500 BC",
+      "descubridor": "Desconocido, antes del 3500 a. C.",
       "anio": null
     },
-    "usoActual": "Tin is a chemical element with the symbol Sn (for Latin:stannum) and atomic number 50. It is a main group metal in group 14 of the periodic table. Tin shows a chemical similarity to both neighboring group-14 elements, germanium and lead, and has two possible oxidation states, +2 and the slightly more stable +4.",
+    "usoActual": "El estaño es un elemento químico con el símbolo Sn (del latín: stannum) y número atómico 50. Es un metal del grupo principal en el grupo 14 de la tabla periódica. El estaño muestra similitud química con sus dos elementos vecinos del grupo 14, el germanio y el plomo, y tiene dos estados de oxidación posibles: +2 y el ligeramente más estable +4. Uso práctico actual: Se emplea en soldaduras electrónicas sin plomo, en el recubrimiento de latas de conserva (hojalata) y en aleaciones como el bronce.",
     "qr": {
       "rutaRelativa": "?z=50",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=50",
@@ -1911,10 +1911,10 @@
       "configuracionElectronica": "[Kr] 4d10 5s2 5p3"
     },
     "historia": {
-      "descubridor": "unknown, before 3000 BC",
+      "descubridor": "Desconocido, antes del 3000 a. C.",
       "anio": null
     },
-    "usoActual": "Antimony is a chemical element with symbol Sb (from Latin:stibium) and atomic number 51. A lustrous gray metalloid, it is found in nature mainly as the sulfide mineral stibnite (Sb2S3). Antimony compounds have been known since ancient times and were used for cosmetics; metallic antimony was also known, but it was erroneously identified as lead upon its discovery.",
+    "usoActual": "El antimonio es un elemento químico con el símbolo Sb (del latín: stibium) y número atómico 51. Metaloide gris lustroso, se encuentra en la naturaleza principalmente como el mineral sulfuro estibina (Sb2S3). Los compuestos de antimonio se conocen desde la antigüedad y se utilizaban como cosméticos; el antimonio metálico también era conocido, pero fue identificado erróneamente como plomo tras su descubrimiento. Uso práctico actual: Se utiliza principalmente en compuestos retardantes de llama para plásticos y textiles, y como endurecedor del plomo en baterías de automóviles.",
     "qr": {
       "rutaRelativa": "?z=51",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=51",
@@ -1953,7 +1953,7 @@
       "descubridor": "Franz-Joseph Müller von Reichenstein",
       "anio": null
     },
-    "usoActual": "Tellurium is a chemical element with symbol Te and atomic number 52. It is a brittle, mildly toxic, rare, silver-white metalloid. Tellurium is chemically related to selenium and sulfur.",
+    "usoActual": "El telurio es un elemento químico con el símbolo Te y número atómico 52. Es un metaloide quebradizo, ligeramente tóxico, raro y de color blanco plateado. El telurio está químicamente relacionado con el selenio y el azufre. Uso práctico actual: Se emplea en paneles solares fotovoltaicos de telururo de cadmio, en dispositivos termoeléctricos y como aditivo para mejorar la maquinabilidad del acero y el cobre.",
     "qr": {
       "rutaRelativa": "?z=52",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=52",
@@ -1992,7 +1992,7 @@
       "descubridor": "Bernard Courtois",
       "anio": null
     },
-    "usoActual": "Iodine is a chemical element with symbol I and atomic number 53. The name is from Greek ἰοειδής ioeidēs, meaning violet or purple, due to the color of iodine vapor. Iodine and its compounds are primarily used in nutrition, and industrially in the production of acetic acid and certain polymers.",
+    "usoActual": "El yodo es un elemento químico con el símbolo I y número atómico 53. Su nombre proviene del griego ἰοειδής ioeidēs, que significa violeta o púrpura, debido al color del vapor de yodo. El yodo y sus compuestos se utilizan principalmente en nutrición e industrialmente en la producción de ácido acético y ciertos polímeros. Uso práctico actual: Se utiliza en desinfectantes médicos (povidona yodada), medios de contraste para radiografías, suplementos nutricionales (sal yodada) y pantallas polarizadas.",
     "qr": {
       "rutaRelativa": "?z=53",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=53",
@@ -2031,7 +2031,7 @@
       "descubridor": "William Ramsay",
       "anio": null
     },
-    "usoActual": "Xenon is a chemical element with symbol Xe and atomic number 54. It is a colorless, dense, odorless noble gas, that occurs in the Earth's atmosphere in trace amounts. Although generally unreactive, xenon can undergo a few chemical reactions such as the formation of xenon hexafluoroplatinate, the first noble gas compound to be synthesized.",
+    "usoActual": "El xenón es un elemento químico con el símbolo Xe y número atómico 54. Es un gas noble incoloro, denso e inodoro que se encuentra en la atmósfera terrestre en cantidades traza. Aunque generalmente no es reactivo, el xenón puede experimentar algunas reacciones químicas, como la formación de hexafluoroplatinato de xenón, el primer compuesto de gas noble en ser sintetizado. Uso práctico actual: Se emplea en faros de automóviles de alta intensidad, proyectores de cine, anestesia general médica y propulsores iónicos para satélites espaciales.",
     "qr": {
       "rutaRelativa": "?z=54",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=54",
@@ -2071,7 +2071,7 @@
       "descubridor": "Robert Bunsen",
       "anio": null
     },
-    "usoActual": "Caesium or cesium is a chemical element with symbol Cs and atomic number 55. It is a soft, silvery-gold alkali metal with a melting point of 28 °C (82 °F), which makes it one of only five elemental metals that are liquid at or near room temperature. Caesium is an alkali metal and has physical and chemical properties similar to those of rubidium and potassium.",
+    "usoActual": "El cesio es un elemento químico con el símbolo Cs y número atómico 55. Es un metal alcalino blando de color dorado plateado con un punto de fusión de 28 °C (82 °F), lo que lo convierte en uno de los cinco únicos metales elementales que son líquidos a temperatura ambiente o cerca de ella. El cesio es un metal alcalino y tiene propiedades físicas y químicas similares a las del rubidio y el potasio. Uso práctico actual: Es fundamental para el funcionamiento de los relojes atómicos más precisos del mundo (que definen el segundo) y en fluidos de perforación petrolera de alta densidad.",
     "qr": {
       "rutaRelativa": "?z=55",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=55",
@@ -2111,7 +2111,7 @@
       "descubridor": "Carl Wilhelm Scheele",
       "anio": null
     },
-    "usoActual": "Barium is a chemical element with symbol Ba and atomic number 56. It is the fifth element in Group 2, a soft silvery metallic alkaline earth metal. Because of its high chemical reactivity barium is never found in nature as a free element.",
+    "usoActual": "El bario es un elemento químico con el símbolo Ba y número atómico 56. Es el quinto elemento del grupo 2, un metal alcalinotérreo metálico blando y plateado. Debido a su alta reactividad química, el bario nunca se encuentra en la naturaleza como elemento libre. Uso práctico actual: En forma de sulfato de bario se utiliza como medio de contraste en radiografías del sistema digestivo y en lodos de perforación para pozos de petróleo y gas.",
     "qr": {
       "rutaRelativa": "?z=56",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=56",
@@ -2151,7 +2151,7 @@
       "descubridor": "Carl Gustaf Mosander",
       "anio": null
     },
-    "usoActual": "Lanthanum is a soft, ductile, silvery-white metallic chemical element with symbol La and atomic number 57. It tarnishes rapidly when exposed to air and is soft enough to be cut with a knife. It gave its name to the lanthanide series, a group of 15 similar elements between lanthanum and lutetium in the periodic table:it is also sometimes considered the first element of the 6th-period transition metals.",
+    "usoActual": "El lantano es un elemento químico metálico blando, dúctil y de color blanco plateado con el símbolo La y número atómico 57. Se deslustra rápidamente cuando se expone al aire y es lo suficientemente blando como para cortarse con un cuchillo. Dio su nombre a la serie de los lantánidos, un grupo de 15 elementos similares entre el lantano y el lutecio en la tabla periódica; también se considera a veces el primer elemento de los metales de transición del sexto período. Uso práctico actual: Se utiliza en lentes ópticas de cámaras y telescopios de alto índice de refracción, catalizadores para refinar petróleo y electrodos de baterías híbridas.",
     "qr": {
       "rutaRelativa": "?z=57",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=57",
@@ -2191,7 +2191,7 @@
       "descubridor": "Martin Heinrich Klaproth",
       "anio": null
     },
-    "usoActual": "Cerium is a chemical element with symbol Ce and atomic number 58. It is a soft, silvery, ductile metal which easily oxidizes in air. Cerium was named after the dwarf planet Ceres (itself named after the Roman goddess of agriculture).",
+    "usoActual": "El cerio es un elemento químico con el símbolo Ce y número atómico 58. Es un metal blando, plateado y dúctil que se oxida fácilmente en el aire. El cerio recibió su nombre del planeta enano Ceres (a su vez nombrado en honor a la diosa romana de la agricultura). Uso práctico actual: El óxido de cerio se emplea para pulir vidrios y pantallas de precisión, en piedras de encendedores y en convertidores catalíticos de automóviles.",
     "qr": {
       "rutaRelativa": "?z=58",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=58",
@@ -2231,7 +2231,7 @@
       "descubridor": "Carl Auer von Welsbach",
       "anio": null
     },
-    "usoActual": "Praseodymium is a chemical element with symbol Pr and atomic number 59. Praseodymium is a soft, silvery, malleable and ductile metal in the lanthanide group. It is valued for its magnetic, electrical, chemical, and optical properties.",
+    "usoActual": "El praseodimio es un elemento químico con el símbolo Pr y número atómico 59. El praseodimio es un metal blando, plateado, maleable y dúctil del grupo de los lantánidos. Es valorado por sus propiedades magnéticas, eléctricas, químicas y ópticas. Uso práctico actual: Se utiliza junto con el neodimio para fabricar imanes permanentes de alta resistencia y en gafas protectoras que filtran la luz amarilla en soldadura y soplado de vidrio.",
     "qr": {
       "rutaRelativa": "?z=59",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=59",
@@ -2271,7 +2271,7 @@
       "descubridor": "Carl Auer von Welsbach",
       "anio": null
     },
-    "usoActual": "Neodymium is a chemical element with symbol Nd and atomic number 60. It is a soft silvery metal that tarnishes in air. Neodymium was discovered in 1885 by the Austrian chemist Carl Auer von Welsbach.",
+    "usoActual": "El neodimio es un elemento químico con el símbolo Nd y número atómico 60. Es un metal blando y plateado que se deslustra en el aire. El neodimio fue descubierto en 1885 por el químico austriaco Carl Auer von Welsbach. Uso práctico actual: Es esencial para fabricar los imanes permanentes más potentes del mundo (imanes de neodimio), usados en aerogeneradores, motores de autos eléctricos y auriculares.",
     "qr": {
       "rutaRelativa": "?z=60",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=60",
@@ -2311,7 +2311,7 @@
       "descubridor": "Chien Shiung Wu",
       "anio": null
     },
-    "usoActual": "Promethium, originally prometheum, is a chemical element with the symbol Pm and atomic number 61. All of its isotopes are radioactive; it is one of only two such elements that are followed in the periodic table by elements with stable forms, a distinction shared with technetium. Chemically, promethium is a lanthanide, which forms salts when combined with other elements.",
+    "usoActual": "El prometio es un elemento químico con el símbolo Pm y número atómico 61. Todos sus isótopos son radiactivos; es uno de los dos únicos elementos de este tipo que van seguidos en la tabla periódica por elementos con formas estables, una distinción que comparte con el tecnecio. Químicamente, el prometio es un lantánido que forma sales cuando se combina con otros elementos. Uso práctico actual: Se utiliza en fuentes de luz luminiscente autónomas, calibradores de espesor industrial y baterías nucleares en miniatura para sondas espaciales.",
     "qr": {
       "rutaRelativa": "?z=61",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=61",
@@ -2351,7 +2351,7 @@
       "descubridor": "Lecoq de Boisbaudran",
       "anio": null
     },
-    "usoActual": "Samarium is a chemical element with symbol Sm and atomic number 62. It is a moderately hard silvery metal that readily oxidizes in air. Being a typical member of the lanthanide series, samarium usually assumes the oxidation state +3.",
+    "usoActual": "El samario es un elemento químico con el símbolo Sm y número atómico 62. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire. Al ser un miembro típico de la serie de los lantánidos, el samario suele asumir el estado de oxidación +3. Uso práctico actual: Se emplea en imanes de samario-cobalto que resisten altas temperaturas en motores aeroespaciales, y en barras de control de reactores nucleares.",
     "qr": {
       "rutaRelativa": "?z=62",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=62",
@@ -2391,7 +2391,7 @@
       "descubridor": "Eugène-Anatole Demarçay",
       "anio": null
     },
-    "usoActual": "Europium is a chemical element with symbol Eu and atomic number 63. It was isolated in 1901 and is named after the continent of Europe. It is a moderately hard, silvery metal which readily oxidizes in air and water.",
+    "usoActual": "El europio es un elemento químico con el símbolo Eu y número atómico 63. Fue aislado en 1901 y recibe su nombre del continente europeo. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire y el agua. Uso práctico actual: Se utiliza como fósforo emisor de luz roja y azul en lámparas fluorescentes, pantallas LED y en tintas fluorescentes antifalsificación de billetes (como el euro).",
     "qr": {
       "rutaRelativa": "?z=63",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=63",
@@ -2431,7 +2431,7 @@
       "descubridor": "Jean Charles Galissard de Marignac",
       "anio": null
     },
-    "usoActual": "Gadolinium is a chemical element with symbol Gd and atomic number 64. It is a silvery-white, malleable and ductile rare-earth metal. It is found in nature only in combined (salt) form.",
+    "usoActual": "El gadolinio es un elemento químico con el símbolo Gd y número atómico 64. Es un metal de tierras raras de color blanco plateado, maleable y dúctil. Se encuentra en la naturaleza únicamente en forma combinada (sal). Uso práctico actual: Se emplea ampliamente como agente de contraste intravenoso en resonancias magnéticas médicas y en sistemas de refrigeración magnética.",
     "qr": {
       "rutaRelativa": "?z=64",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=64",
@@ -2471,7 +2471,7 @@
       "descubridor": "Carl Gustaf Mosander",
       "anio": null
     },
-    "usoActual": "Terbium is a chemical element with symbol Tb and atomic number 65. It is a silvery-white rare earth metal that is malleable, ductile and soft enough to be cut with a knife. Terbium is never found in nature as a free element, but it is contained in many minerals, including cerite, gadolinite, monazite, xenotime and euxenite.",
+    "usoActual": "El terbio es un elemento químico con el símbolo Tb y número atómico 65. Es un metal de tierras raras de color blanco plateado que es maleable, dúctil y lo suficientemente blando como para cortarse con un cuchillo. El terbio nunca se encuentra en la naturaleza como elemento libre, pero está contenido en muchos minerales, incluidos la cerita, la gadolinita, la monacita, la xenotima y la euxenita. Uso práctico actual: Se utiliza en fósforos verdes para pantallas e iluminación de bajo consumo y en aleaciones magnetoestrictivas (Terfenol-D) para sonares y sensores.",
     "qr": {
       "rutaRelativa": "?z=65",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=65",
@@ -2511,7 +2511,7 @@
       "descubridor": "Lecoq de Boisbaudran",
       "anio": null
     },
-    "usoActual": "Dysprosium is a chemical element with the symbol Dy and atomic number 66. It is a rare earth element with a metallic silver luster. Dysprosium is never found in nature as a free element, though it is found in various minerals, such as xenotime.",
+    "usoActual": "El disprosio es un elemento químico con el símbolo Dy y número atómico 66. Es un elemento de tierras raras con un brillo metálico plateado. El disprosio nunca se encuentra en la naturaleza como elemento libre, aunque se halla en diversos minerales, como la xenotima. Uso práctico actual: Se añade a los imanes de neodimio para que conserven su magnetismo a altas temperaturas en motores de vehículos eléctricos y turbinas eólicas.",
     "qr": {
       "rutaRelativa": "?z=66",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=66",
@@ -2551,7 +2551,7 @@
       "descubridor": "Marc Delafontaine",
       "anio": null
     },
-    "usoActual": "Holmium is a chemical element with symbol Ho and atomic number 67. Part of the lanthanide series, holmium is a rare earth element. Holmium was discovered by Swedish chemist Per Theodor Cleve.",
+    "usoActual": "El holmio es un elemento químico con el símbolo Ho y número atómico 67. Parte de la serie de los lantánidos, el holmio es un elemento de tierras raras. El holmio fue descubierto por el químico sueco Per Theodor Cleve. Uso práctico actual: Se utiliza en láseres médicos de holmio para cirugías urológicas y oculares de alta precisión, y para crear los campos magnéticos más intensos en investigación.",
     "qr": {
       "rutaRelativa": "?z=67",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=67",
@@ -2591,7 +2591,7 @@
       "descubridor": "Carl Gustaf Mosander",
       "anio": null
     },
-    "usoActual": "Erbium is a chemical element in the lanthanide series, with symbol Er and atomic number 68. A silvery-white solid metal when artificially isolated, natural erbium is always found in chemical combination with other elements on Earth. As such, it is a rare earth element which is associated with several other rare elements in the mineral gadolinite from Ytterby in Sweden, where yttrium, ytterbium, and terbium were discovered.",
+    "usoActual": "El erbio es un elemento químico de la serie de los lantánidos, con el símbolo Er y número atómico 68. Metal sólido de color blanco plateado cuando se aísla artificialmente, el erbio natural siempre se encuentra en combinación química con otros elementos en la Tierra. Como tal, es un elemento de tierras raras asociado con varios otros elementos raros en el mineral gadolinita de Ytterby en Suecia, donde se descubrieron el itrio, el iterbio y el terbio. Uso práctico actual: Es clave en los amplificadores de fibra óptica que permiten las comunicaciones de internet de larga distancia, así como en láseres dermatológicos y dentales.",
     "qr": {
       "rutaRelativa": "?z=68",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=68",
@@ -2631,7 +2631,7 @@
       "descubridor": "Per Teodor Cleve",
       "anio": null
     },
-    "usoActual": "Thulium is a chemical element with symbol Tm and atomic number 69. It is the thirteenth and antepenultimate (third-last) element in the lanthanide series. Like the other lanthanides, the most common oxidation state is +3, seen in its oxide, halides and other compounds.",
+    "usoActual": "El tulio es un elemento químico con el símbolo Tm y número atómico 69. Es el decimotercer y antepenúltimo elemento de la serie de los lantánidos. Al igual que los otros lantánidos, el estado de oxidación más común es +3, observado en su óxido, haluros y otros compuestos. Uso práctico actual: Se emplea como fuente portátil de rayos X en equipos médicos y de inspección industrial sin necesidad de electricidad, y en láseres quirúrgicos.",
     "qr": {
       "rutaRelativa": "?z=69",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=69",
@@ -2671,7 +2671,7 @@
       "descubridor": "Jean Charles Galissard de Marignac",
       "anio": null
     },
-    "usoActual": "Ytterbium is a chemical element with symbol Yb and atomic number 70. It is the fourteenth and penultimate element in the lanthanide series, which is the basis of the relative stability of its +2 oxidation state. However, like the other lanthanides, its most common oxidation state is +3, seen in its oxide, halides and other compounds.",
+    "usoActual": "El iterbio es un elemento químico con el símbolo Yb y número atómico 70. Es el decimocuarto y penúltimo elemento de la serie de los lantánidos, lo cual es la base de la relativa estabilidad de su estado de oxidación +2. Sin embargo, al igual que los otros lantánidos, su estado de oxidación más común es +3, observado en su óxido, haluros y otros compuestos. Uso práctico actual: Se utiliza en láseres de fibra óptica de alta potencia para corte industrial, en relojes atómicos ópticos y como dopante en acero inoxidable.",
     "qr": {
       "rutaRelativa": "?z=70",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=70",
@@ -2711,7 +2711,7 @@
       "descubridor": "Georges Urbain",
       "anio": null
     },
-    "usoActual": "Lutetium is a chemical element with symbol Lu and atomic number 71. It is a silvery white metal, which resists corrosion in dry, but not in moist air. It is considered the first element of the 6th-period transition metals and the last element in the lanthanide series, and is traditionally counted among the rare earths.",
+    "usoActual": "El lutecio es un elemento químico con el símbolo Lu y número atómico 71. Es un metal de color blanco plateado que resiste la corrosión en aire seco, pero no en aire húmedo. Se considera el primer elemento de los metales de transición del sexto período y el último elemento de la serie de los lantánidos, y tradicionalmente se cuenta entre las tierras raras. Uso práctico actual: Se emplea en detectores de tomografía por emisión de positrones (PET) en medicina nuclear y como catalizador en el craqueo de petróleo.",
     "qr": {
       "rutaRelativa": "?z=71",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=71",
@@ -2751,7 +2751,7 @@
       "descubridor": "Dirk Coster",
       "anio": null
     },
-    "usoActual": "Hafnium is a chemical element with symbol Hf and atomic number 72. A lustrous, silvery gray, tetravalent transition metal, hafnium chemically resembles zirconium and is found in zirconium minerals. Its existence was predicted by Dmitri Mendeleev in 1869, though it was not identified until 1923, making it the penultimate stable element to be discovered (rhenium was identified two years later).",
+    "usoActual": "El hafnio es un elemento químico con el símbolo Hf y número atómico 72. Metal de transición tetravalente, lustroso y de color gris plateado, el hafnio se asemeja químicamente al circonio y se encuentra en los minerales de circonio. Su existencia fue predicha por Dmitri Mendeléyev en 1869, aunque no fue identificado hasta 1923, convirtiéndolo en el penúltimo elemento estable en ser descubierto (el renio fue identificado dos años después). Uso práctico actual: Se utiliza en barras de control de reactores nucleares submarinos por su gran capacidad para absorber neutrones y en microprocesadores avanzados.",
     "qr": {
       "rutaRelativa": "?z=72",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=72",
@@ -2791,7 +2791,7 @@
       "descubridor": "Anders Gustaf Ekeberg",
       "anio": null
     },
-    "usoActual": "Tantalum is a chemical element with symbol Ta and atomic number 73. Previously known as tantalium, its name comes from Tantalus, an antihero from Greek mythology. Tantalum is a rare, hard, blue-gray, lustrous transition metal that is highly corrosion-resistant.",
+    "usoActual": "El tántalo es un elemento químico con el símbolo Ta y número atómico 73. Anteriormente conocido como tantalio, su nombre proviene de Tántalo, un antihéroe de la mitología griega. El tántalo es un metal de transición raro, duro, de color gris azulado y lustroso que es altamente resistente a la corrosión. Uso práctico actual: Se emplea principalmente para fabricar condensadores electrolíticos diminutos y fiables presentes en teléfonos móviles, computadoras y electrónica automotriz.",
     "qr": {
       "rutaRelativa": "?z=73",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=73",
@@ -2831,7 +2831,7 @@
       "descubridor": "Carl Wilhelm Scheele",
       "anio": null
     },
-    "usoActual": "Tungsten, also known as wolfram, is a chemical element with symbol W and atomic number 74. The word tungsten comes from the Swedish language tung sten, which directly translates to heavy stone. Its name in Swedish is volfram, however, in order to distinguish it from scheelite, which in Swedish is alternatively named tungsten.",
+    "usoActual": "El wolframio, también conocido como tungsteno, es un elemento químico con el símbolo W y número atómico 74. La palabra tungsteno proviene del idioma sueco tung sten, que se traduce directamente como piedra pesada. Sin embargo, su nombre en sueco es volfram, con el fin de distinguirlo de la scheelita, que en sueco recibe alternativamente el nombre de tungsten. Uso práctico actual: Debido a su altísimo punto de fusión, se utiliza en filamentos de bombillas, electrodos de soldadura TIG, herramientas de corte de carburo de tungsteno y blindajes.",
     "qr": {
       "rutaRelativa": "?z=74",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=74",
@@ -2871,7 +2871,7 @@
       "descubridor": "Masataka Ogawa",
       "anio": null
     },
-    "usoActual": "Rhenium is a chemical element with symbol Re and atomic number 75. It is a silvery-white, heavy, third-row transition metal in group 7 of the periodic table. With an estimated average concentration of 1 part per billion (ppb), rhenium is one of the rarest elements in the Earth's crust.",
+    "usoActual": "El renio es un elemento químico con el símbolo Re y número atómico 75. Es un metal de transición pesado de la tercera fila y de color blanco plateado en el grupo 7 de la tabla periódica. Con una concentración promedio estimada de 1 parte por mil millones (ppb), el renio es uno de los elementos más raros en la corteza terrestre. Uso práctico actual: Se añade a superaleaciones de níquel para fabricar álabes de turbinas de motores a reacción de aviones que operan a temperaturas extremas.",
     "qr": {
       "rutaRelativa": "?z=75",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=75",
@@ -2911,7 +2911,7 @@
       "descubridor": "Smithson Tennant",
       "anio": null
     },
-    "usoActual": "Osmium (from Greek osme (ὀσμή) meaning \"smell\") is a chemical element with symbol Os and atomic number 76. It is a hard, brittle, bluish-white transition metal in the platinum group that is found as a trace element in alloys, mostly in platinum ores. Osmium is the densest naturally occurring element, with a density of 22.59 g/cm3.",
+    "usoActual": "El osmio (del griego osme (ὀσμή), que significa \"olor\") es un elemento químico con el símbolo Os y número atómico 76. Es un metal de transición duro, quebradizo y de color blanco azulado del grupo del platino que se encuentra como elemento traza en aleaciones, principalmente en minerales de platino. El osmio es el elemento natural más denso, con una densidad de 22,59 g/cm3. Uso práctico actual: En aleación con iridio o platino se utiliza en puntas de plumas estilográficas de alta gama, contactos eléctricos duraderos y agujas de fonógrafo.",
     "qr": {
       "rutaRelativa": "?z=76",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=76",
@@ -2951,7 +2951,7 @@
       "descubridor": "Smithson Tennant",
       "anio": null
     },
-    "usoActual": "Iridium is a chemical element with symbol Ir and atomic number 77. A very hard, brittle, silvery-white transition metal of the platinum group, iridium is generally credited with being the second densest element (after osmium) based on measured density, although calculations involving the space lattices of the elements show that iridium is denser. It is also the most corrosion-resistant metal, even at temperatures as high as 2000 °C. Although only certain molten salts and halogens are corrosive to solid iridium, finely divided iridium dust is much more reactive and can be flammable.",
+    "usoActual": "El iridio es un elemento químico con el símbolo Ir y número atómico 77. Metal de transición muy duro, quebradizo y de color blanco plateado del grupo del platino, al iridio se le atribuye generalmente ser el segundo elemento más denso (después del osmio) según la densidad medida, aunque los cálculos que involucran las redes espaciales de los elementos muestran que el iridio es más denso. También es el metal más resistente a la corrosión, incluso a temperaturas tan altas como 2000 °C. Aunque solo ciertas sales fundidas y halógenos son corrosivos para el iridio sólido, el polvo de iridio finamente dividido es mucho más reactivo y puede ser inflamable. Uso práctico actual: Se emplea en bujías de encendido de larga duración para automóviles y aviación, crisoles para cultivar cristales a altas temperaturas y contactos eléctricos.",
     "qr": {
       "rutaRelativa": "?z=77",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=77",
@@ -2991,7 +2991,7 @@
       "descubridor": "Antonio de Ulloa",
       "anio": null
     },
-    "usoActual": "Platinum is a chemical element with symbol Pt and atomic number 78. It is a dense, malleable, ductile, highly unreactive, precious, gray-white transition metal. Its name is derived from the Spanish term platina, which is literally translated into \"little silver\".",
+    "usoActual": "El platino es un elemento químico con el símbolo Pt y número atómico 78. Es un metal de transición precioso, denso, maleable, dúctil, altamente no reactivo y de color blanco grisáceo. Su nombre deriva del término español platina, que se traduce literalmente como \"plata pequeña\". Uso práctico actual: Se utiliza en convertidores catalíticos de vehículos, joyería fina, contactos eléctricos de precisión y fármacos quimioterápicos contra el cáncer (como el cisplatino).",
     "qr": {
       "rutaRelativa": "?z=78",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=78",
@@ -3028,10 +3028,10 @@
       "configuracionElectronica": "[Xe] 4f14 5d10 6s1"
     },
     "historia": {
-      "descubridor": "Middle East",
+      "descubridor": "Oriente Medio",
       "anio": null
     },
-    "usoActual": "Gold is a chemical element with symbol Au (from Latin:aurum) and atomic number 79. In its purest form, it is a bright, slightly reddish yellow, dense, soft, malleable and ductile metal. Chemically, gold is a transition metal and a group 11 element.",
+    "usoActual": "El oro es un elemento químico con el símbolo Au (del latín: aurum) y número atómico 79. En su forma más pura, es un metal brillante, de color amarillo ligeramente rojizo, denso, blando, maleable y dúctil. Químicamente, el oro es un metal de transición y un elemento del grupo 11. Uso práctico actual: Además de joyería y reserva financiera, es indispensable en conectores electrónicos, microchips y circuitos por su conductividad y resistencia total a la corrosión.",
     "qr": {
       "rutaRelativa": "?z=79",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=79",
@@ -3068,10 +3068,10 @@
       "configuracionElectronica": "[Xe] 4f14 5d10 6s2"
     },
     "historia": {
-      "descubridor": "unknown, before 2000 BCE",
+      "descubridor": "Desconocido, antes del 2000 a. C.",
       "anio": null
     },
-    "usoActual": "Mercury is a chemical element with symbol Hg and atomic number 80. It is commonly known as quicksilver and was formerly named hydrargyrum (/haɪˈdrɑːrdʒərəm/). A heavy, silvery d-block element, mercury is the only metallic element that is liquid at standard conditions for temperature and pressure; the only other element that is liquid under these conditions is bromine, though metals such as caesium, gallium, and rubidium melt just above room temperature.",
+    "usoActual": "El mercurio es un elemento químico con el símbolo Hg y número atómico 80. Se conoce comúnmente como azogue y anteriormente se llamaba hidrargirio. Elemento pesado y plateado del bloque d, el mercurio es el único elemento metálico que es líquido en condiciones estándar de temperatura y presión; el único otro elemento que es líquido en estas condiciones es el bromo, aunque metales como el cesio, el galio y el rubidio se funden justo por encima de la temperatura ambiente. Uso práctico actual: Aunque su uso se ha reducido por toxicidad, aún se emplea en lámparas fluorescentes compactas, amalgamas dentales específicas e interruptores industriales.",
     "qr": {
       "rutaRelativa": "?z=80",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=80",
@@ -3111,7 +3111,7 @@
       "descubridor": "William Crookes",
       "anio": null
     },
-    "usoActual": "Thallium is a chemical element with symbol Tl and atomic number 81. This soft gray post-transition metal is not found free in nature. When isolated, it resembles tin, but discolors when exposed to air.",
+    "usoActual": "El talio es un elemento químico con el símbolo Tl y número atómico 81. Este metal postransicional gris y blando no se encuentra libre en la naturaleza. Cuando se aísla, se asemeja al estaño, pero se decolora cuando se expone al aire. Uso práctico actual: Se utiliza en detectores de radiación infrarroja, cristales ópticos especiales y en pruebas médicas de esfuerzo cardíaco mediante su isótopo talio-201.",
     "qr": {
       "rutaRelativa": "?z=81",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=81",
@@ -3148,10 +3148,10 @@
       "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p2"
     },
     "historia": {
-      "descubridor": "Middle East",
+      "descubridor": "Oriente Medio",
       "anio": null
     },
-    "usoActual": "Lead (/lɛd/) is a chemical element in the carbon group with symbol Pb (from Latin:plumbum) and atomic number 82. Lead is a soft, malleable and heavy post-transition metal. Metallic lead has a bluish-white color after being freshly cut, but it soon tarnishes to a dull grayish color when exposed to air.",
+    "usoActual": "El plomo es un elemento químico del grupo del carbono con el símbolo Pb (del latín: plumbum) y número atómico 82. El plomo es un metal postransicional blando, maleable y pesado. El plomo metálico tiene un color blanco azulado tras ser recién cortado, pero pronto se deslustra a un color grisáceo opaco cuando se expone al aire. Uso práctico actual: Su uso principal es en baterías de plomo-ácido para automóviles y sistemas de respaldo eléctrico, además de usarse como blindaje contra rayos X y radiación.",
     "qr": {
       "rutaRelativa": "?z=82",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=82",
@@ -3191,7 +3191,7 @@
       "descubridor": "Claude François Geoffroy",
       "anio": null
     },
-    "usoActual": "Bismuth is a chemical element with symbol Bi and atomic number 83. Bismuth, a pentavalent post-transition metal, chemically resembles arsenic and antimony. Elemental bismuth may occur naturally, although its sulfide and oxide form important commercial ores.",
+    "usoActual": "El bismuto es un elemento químico con el símbolo Bi y número atómico 83. El bismuto, un metal postransicional pentavalente, se asemeja químicamente al arsénico y al antimonio. El bismuto elemental puede encontrarse de forma natural, aunque sus sulfuros y óxidos forman importantes minerales comerciales. Uso práctico actual: Es el ingrediente activo de medicamentos para el malestar estomacal (subsalicilato de bismuto) y se usa como sustituto no tóxico del plomo en soldaduras y perdigones.",
     "qr": {
       "rutaRelativa": "?z=83",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=83",
@@ -3231,7 +3231,7 @@
       "descubridor": "Pierre Curie",
       "anio": null
     },
-    "usoActual": "Polonium is a chemical element with symbol Po and atomic number 84, discovered in 1898 by Marie Curie and Pierre Curie. A rare and highly radioactive element with no stable isotopes, polonium is chemically similar to bismuth and tellurium, and it occurs in uranium ores. Applications of polonium are few.",
+    "usoActual": "El polonio es un elemento químico con el símbolo Po y número atómico 84, descubierto en 1898 por Marie Curie y Pierre Curie. Elemento raro y altamente radiactivo sin isótopos estables, el polonio es químicamente similar al bismuto y al telurio, y se encuentra en minerales de uranio. Las aplicaciones del polonio son escasas. Uso práctico actual: Se utiliza en dispositivos antiestáticos industriales para eliminar polvo en imprentas y textiles, y como fuente de calor termoeléctrico en satélites espaciales.",
     "qr": {
       "rutaRelativa": "?z=84",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=84",
@@ -3271,7 +3271,7 @@
       "descubridor": "Dale R. Corson",
       "anio": null
     },
-    "usoActual": "Astatine is a very rare radioactive chemical element with the chemical symbol At and atomic number 85. It occurs on Earth as the decay product of various heavier elements. All its isotopes are short-lived; the most stable is astatine-210, with a half-life of 8.1 hours.",
+    "usoActual": "El astato es un elemento químico radiactivo muy raro con el símbolo químico At y número atómico 85. Se produce en la Tierra como producto de desintegración de diversos elementos más pesados. Todos sus isótopos son de vida corta; el más estable es el astato-210, con una vida media de 8,1 horas. Uso práctico actual: Debido a su extrema escasez y corta vida media, no tiene usos comerciales, aunque se investiga su isótopo astato-211 para terapias dirigidas contra el cáncer.",
     "qr": {
       "rutaRelativa": "?z=85",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=85",
@@ -3311,7 +3311,7 @@
       "descubridor": "Friedrich Ernst Dorn",
       "anio": null
     },
-    "usoActual": "Radon is a chemical element with symbol Rn and atomic number 86. It is a radioactive, colorless, odorless, tasteless noble gas, occurring naturally as a decay product of radium. Its most stable isotope, 222Rn, has a half-life of 3.8 days.",
+    "usoActual": "El radón es un elemento químico con el símbolo Rn y número atómico 86. Es un gas noble radiactivo, incoloro, inodoro e insípido, que se produce de forma natural como producto de desintegración del radio. Su isótopo más estable, el 222Rn, tiene una vida media de 3,8 días. Uso práctico actual: No tiene aplicaciones comerciales masivas por su radiactividad, pero se mide en edificios para controlar la seguridad ambiental y se investiga en hidrología.",
     "qr": {
       "rutaRelativa": "?z=86",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=86",
@@ -3352,7 +3352,7 @@
       "descubridor": "Marguerite Perey",
       "anio": null
     },
-    "usoActual": "Francium is a chemical element with symbol Fr and atomic number 87. It used to be known as eka-caesium and actinium K. It is the second-least electronegative element, behind only caesium. Francium is a highly radioactive metal that decays into astatine, radium, and radon.",
+    "usoActual": "El francio es un elemento químico con el símbolo Fr y número atómico 87. Solía conocerse como eka-cesio y actinio K. Es el segundo elemento menos electronegativo, solo por detrás del cesio. El francio es un metal altamente radiactivo que se desintegra en astato, radio y radón. Uso práctico actual: Al ser sumamente inestable y escaso, no tiene aplicaciones prácticas o comerciales; se emplea exclusivamente en investigación básica de física atómica.",
     "qr": {
       "rutaRelativa": "?z=87",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=87",
@@ -3393,7 +3393,7 @@
       "descubridor": "Pierre Curie",
       "anio": null
     },
-    "usoActual": "Radium is a chemical element with symbol Ra and atomic number 88. It is the sixth element in group 2 of the periodic table, also known as the alkaline earth metals. Pure radium is almost colorless, but it readily combines with nitrogen (rather than oxygen) on exposure to air, forming a black surface layer of radium nitride (Ra3N2).",
+    "usoActual": "El radio es un elemento químico con el símbolo Ra y número atómico 88. Es el sexto elemento del grupo 2 de la tabla periódica, también conocido como los metales alcalinotérreos. El radio puro es casi incoloro, pero se combina fácilmente con el nitrógeno (en lugar del oxígeno) al exponerse al aire, formando una capa superficial negra de nitruro de radio (Ra3N2). Uso práctico actual: Antiguamente se usaba en pinturas luminiscentes; hoy en día su isótopo radio-223 se emplea en medicina nuclear para tratar el cáncer de próstata con metástasis ósea.",
     "qr": {
       "rutaRelativa": "?z=88",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=88",
@@ -3434,7 +3434,7 @@
       "descubridor": "Friedrich Oskar Giesel",
       "anio": null
     },
-    "usoActual": "Actinium is a radioactive chemical element with symbol Ac (not to be confused with the abbreviation for an acetyl group) and atomic number 89, which was discovered in 1899. It was the first non-primordial radioactive element to be isolated. Polonium, radium and radon were observed before actinium, but they were not isolated until 1902.",
+    "usoActual": "El actinio es un elemento químico radiactivo con el símbolo Ac (que no debe confundirse con la abreviatura de un grupo acetilo) y número atómico 89, descubierto en 1899. Fue el primer elemento radiactivo no primordial en ser aislado. El polonio, el radio y el radón se observaron antes que el actinio, pero no se aislaron hasta 1902. Uso práctico actual: Se utiliza principalmente en investigación médica para producir bismuto-213 y como emisor alfa en terapias experimentales dirigidas contra el cáncer.",
     "qr": {
       "rutaRelativa": "?z=89",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=89",
@@ -3475,7 +3475,7 @@
       "descubridor": "Jöns Jakob Berzelius",
       "anio": null
     },
-    "usoActual": "Thorium is a chemical element with symbol Th and atomic number 90. A radioactive actinide metal, thorium is one of only two significantly radioactive elements that still occur naturally in large quantities as a primordial element (the other being uranium). It was discovered in 1828 by the Norwegian Reverend and amateur mineralogist Morten Thrane Esmark and identified by the Swedish chemist Jöns Jakob Berzelius, who named it after Thor, the Norse god of thunder.",
+    "usoActual": "El torio es un elemento químico con el símbolo Th y número atómico 90. Metal actínido radiactivo, el torio es uno de los dos únicos elementos significativamente radiactivos que aún se encuentran de forma natural en grandes cantidades como elemento primordial (siendo el otro el uranio). Fue descubierto en 1828 por el reverendo y mineralogista aficionado noruego Morten Thrane Esmark e identificado por el químico sueco Jöns Jakob Berzelius, quien lo nombró en honor a Thor, el dios nórdico del trueno. Uso práctico actual: Se emplea en mantos de linternas de gas de alta luminosidad, electrodos de soldadura TIG, lentes ópticas de alta calidad y como combustible nuclear alternativo.",
     "qr": {
       "rutaRelativa": "?z=90",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=90",
@@ -3516,7 +3516,7 @@
       "descubridor": "William Crookes",
       "anio": null
     },
-    "usoActual": "Protactinium is a chemical element with symbol Pa and atomic number 91. It is a dense, silvery-gray metal which readily reacts with oxygen, water vapor and inorganic acids. It forms various chemical compounds where protactinium is usually present in the oxidation state +5, but can also assume +4 and even +2 or +3 states.",
+    "usoActual": "El protactinio es un elemento químico con el símbolo Pa y número atómico 91. Es un metal denso de color gris plateado que reacciona fácilmente con el oxígeno, el vapor de agua y los ácidos inorgánicos. Forma diversos compuestos químicos en los que el protactinio suele estar presente en el estado de oxidación +5, pero también puede asumir los estados +4 e incluso +2 o +3. Uso práctico actual: Debido a su escasez y alta radiactividad, carece de aplicaciones prácticas o comerciales y se utiliza únicamente en investigación científica.",
     "qr": {
       "rutaRelativa": "?z=91",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=91",
@@ -3557,7 +3557,7 @@
       "descubridor": "Martin Heinrich Klaproth",
       "anio": null
     },
-    "usoActual": "Uranium is a chemical element with symbol U and atomic number 92. It is a silvery-white metal in the actinide series of the periodic table. A uranium atom has 92 protons and 92 electrons, of which 6 are valence electrons.",
+    "usoActual": "El uranio es un elemento químico con el símbolo U y número atómico 92. Es un metal de color blanco plateado en la serie de los actínidos de la tabla periódica. Un átomo de uranio tiene 92 protones y 92 electrones, de los cuales 6 son electrones de valencia. Uso práctico actual: Es el combustible principal de las centrales nucleares para generar electricidad a gran escala mediante fisión nuclear y también se usa en propulsión naval.",
     "qr": {
       "rutaRelativa": "?z=92",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=92",
@@ -3598,7 +3598,7 @@
       "descubridor": "Edwin McMillan",
       "anio": null
     },
-    "usoActual": "Neptunium is a chemical element with symbol Np and atomic number 93. A radioactive actinide metal, neptunium is the first transuranic element. Its position in the periodic table just after uranium, named after the planet Uranus, led to it being named after Neptune, the next planet beyond Uranus.",
+    "usoActual": "El neptunio es un elemento químico con el símbolo Np y número atómico 93. Metal actínido radiactivo, el neptunio es el primer elemento transuránico. Su posición en la tabla periódica justo después del uranio, nombrado en honor al planeta Urano, llevó a que fuera nombrado en honor a Neptuno, el siguiente planeta más allá de Urano. Uso práctico actual: Se utiliza principalmente como precursor en reactores nucleares para producir plutonio-238, el cual alimenta generadores de energía de sondas espaciales.",
     "qr": {
       "rutaRelativa": "?z=93",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=93",
@@ -3639,7 +3639,7 @@
       "descubridor": "Glenn T. Seaborg",
       "anio": null
     },
-    "usoActual": "Plutonium is a transuranic radioactive chemical element with symbol Pu and atomic number 94. It is an actinide metal of silvery-gray appearance that tarnishes when exposed to air, and forms a dull coating when oxidized. The element normally exhibits six allotropes and four oxidation states.",
+    "usoActual": "El plutonio es un elemento químico radiactivo transuránico con el símbolo Pu y número atómico 94. Es un metal actínido de apariencia gris plateada que se deslustra cuando se expone al aire y forma una capa opaca cuando se oxida. El elemento exhibe normalmente seis alótropos y cuatro estados de oxidación. Uso práctico actual: El plutonio-238 se emplea como fuente de calor y electricidad en generadores termoeléctricos de radioisótopos para naves espaciales (como los rovers de Marte).",
     "qr": {
       "rutaRelativa": "?z=94",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=94",
@@ -3680,7 +3680,7 @@
       "descubridor": "Glenn T. Seaborg",
       "anio": null
     },
-    "usoActual": "Americium is a radioactive transuranic chemical element with symbol Am and atomic number 95. This member of the actinide series is located in the periodic table under the lanthanide element europium, and thus by analogy was named after the Americas. Americium was first produced in 1944 by the group of Glenn T.Seaborg from Berkeley, California, at the metallurgical laboratory of University of Chicago.",
+    "usoActual": "El americio es un elemento químico transuránico radiactivo con el símbolo Am y número atómico 95. Este miembro de la serie de los actínidos está ubicado en la tabla periódica debajo del elemento lantánido europio y, por analogía, recibió el nombre de las Américas. El americio fue producido por primera vez en 1944 por el grupo de Glenn T. Seaborg de Berkeley, California, en el laboratorio metalúrgico de la Universidad de Chicago. Uso práctico actual: El americio-241 se utiliza en cantidades minúsculas en la mayoría de los detectores de humo domésticos por ionización y en medidores industriales de espesor.",
     "qr": {
       "rutaRelativa": "?z=95",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=95",
@@ -3721,7 +3721,7 @@
       "descubridor": "Glenn T. Seaborg",
       "anio": null
     },
-    "usoActual": "Curium is a transuranic radioactive chemical element with symbol Cm and atomic number 96. This element of the actinide series was named after Marie and Pierre Curie – both were known for their research on radioactivity. Curium was first intentionally produced and identified in July 1944 by the group of Glenn T. Seaborg at the University of California, Berkeley.",
+    "usoActual": "El curio es un elemento químico radiactivo transuránico con el símbolo Cm y número atómico 96. Este elemento de la serie de los actínidos recibió su nombre en honor a Marie y Pierre Curie, ambos conocidos por sus investigaciones sobre la radiactividad. El curio fue producido e identificado intencionalmente por primera vez en julio de 1944 por el grupo de Glenn T. Seaborg en la Universidad de California en Berkeley. Uso práctico actual: Se emplea como fuente de partículas alfa en espectrómetros de rayos X de sondas espaciales (como los rovers marcianos) para analizar la composición de rocas.",
     "qr": {
       "rutaRelativa": "?z=96",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=96",
@@ -3759,10 +3759,10 @@
       "configuracionElectronica": "[Rn] 5f9 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Berkelium is a transuranic radioactive chemical element with symbol Bk and atomic number 97. It is a member of the actinide and transuranium element series. It is named after the city of Berkeley, California, the location of the University of California Radiation Laboratory where it was discovered in December 1949.",
+    "usoActual": "El berkelio es un elemento químico radiactivo transuránico con el símbolo Bk y número atómico 97. Es miembro de la serie de los actínidos y de los elementos transuránicos. Recibe su nombre de la ciudad de Berkeley, California, ubicación del Laboratorio de Radiación de la Universidad de California donde fue descubierto en diciembre de 1949. Uso práctico actual: No tiene usos comerciales; se produce en cantidades diminutas exclusivamente para investigación científica y para sintetizar elementos más pesados como el teneso.",
     "qr": {
       "rutaRelativa": "?z=97",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=97",
@@ -3800,10 +3800,10 @@
       "configuracionElectronica": "[Rn] 5f10 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Californium is a radioactive metallic chemical element with symbol Cf and atomic number 98. The element was first made in 1950 at the University of California Radiation Laboratory in Berkeley, by bombarding curium with alpha particles (helium-4 ions). It is an actinide element, the sixth transuranium element to be synthesized, and has the second-highest atomic mass of all the elements that have been produced in amounts large enough to see with the unaided eye (after einsteinium).",
+    "usoActual": "El californio es un elemento químico metálico radiactivo con el símbolo Cf y número atómico 98. El elemento se fabricó por primera vez en 1950 en el Laboratorio de Radiación de la Universidad de California en Berkeley, bombardeando curio con partículas alfa (iones de helio-4). Es un elemento actínido, el sexto elemento transuránico en ser sintetizado, y tiene la segunda masa atómica más alta de todos los elementos que se han producido en cantidades lo suficientemente grandes como para verse a simple vista (después del einstenio). Uso práctico actual: El californio-252 es una potente fuente portátil de neutrones utilizada para iniciar reactores nucleares, detectar explosivos y analizar pozos petroleros.",
     "qr": {
       "rutaRelativa": "?z=98",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=98",
@@ -3841,10 +3841,10 @@
       "configuracionElectronica": "[Rn] 5f11 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Einsteinium is a synthetic element with symbol Es and atomic number 99. It is the seventh transuranic element, and an actinide. Einsteinium was discovered as a component of the debris of the first hydrogen bomb explosion in 1952, and named after Albert Einstein.",
+    "usoActual": "El einstenio es un elemento sintético con el símbolo Es y número atómico 99. Es el séptimo elemento transuránico y un actínido. El einstenio fue descubierto como un componente de los escombros de la primera explosión de una bomba de hidrógeno en 1952, y recibió su nombre en honor a Albert Einstein. Uso práctico actual: Carece de aplicaciones comerciales debido a su radiactividad y escasez; se utiliza únicamente en laboratorios de investigación nuclear para sintetizar otros elementos.",
     "qr": {
       "rutaRelativa": "?z=99",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=99",
@@ -3882,10 +3882,10 @@
       "configuracionElectronica": "[Rn] 5f12 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Fermium is a synthetic element with symbol Fm and atomic number 100. It is a member of the actinide series. It is the heaviest element that can be formed by neutron bombardment of lighter elements, and hence the last element that can be prepared in macroscopic quantities, although pure fermium metal has not yet been prepared.",
+    "usoActual": "El fermio es un elemento sintético con el símbolo Fm y número atómico 100. Es miembro de la serie de los actínidos. Es el elemento más pesado que puede formarse mediante el bombardeo de neutrones de elementos más ligeros y, por lo tanto, el último elemento que puede prepararse en cantidades macroscópicas, aunque todavía no se ha preparado fermio metálico puro. Uso práctico actual: No tiene aplicaciones prácticas fuera de la investigación científica básica sobre la química de los actínidos pesados.",
     "qr": {
       "rutaRelativa": "?z=100",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=100",
@@ -3923,10 +3923,10 @@
       "configuracionElectronica": "[Rn] 5f13 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Mendelevium is a synthetic element with chemical symbol Md (formerly Mv) and atomic number 101. A metallic radioactive transuranic element in the actinide series, it is the first element that currently cannot be produced in macroscopic quantities through neutron bombardment of lighter elements. It is the antepenultimate actinide and the ninth transuranic element.",
+    "usoActual": "El mendelevio es un elemento sintético con el símbolo químico Md (antes Mv) y número atómico 101. Elemento metálico radiactivo transuránico de la serie de los actínidos, es el primer elemento que actualmente no puede producirse en cantidades macroscópicas mediante el bombardeo de neutrones de elementos más ligeros. Es el antepenúltimo actínido y el noveno elemento transuránico. Uso práctico actual: No posee usos comerciales ni industriales; se produce solo en cantidades atómicas para estudiar las propiedades químicas de los elementos transactínidos.",
     "qr": {
       "rutaRelativa": "?z=101",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=101",
@@ -3964,10 +3964,10 @@
       "configuracionElectronica": "[Rn] 5f14 7s2"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Nobelium is a synthetic chemical element with symbol No and atomic number 102. It is named in honor of Alfred Nobel, the inventor of dynamite and benefactor of science. A radioactive metal, it is the tenth transuranic element and is the penultimate member of the actinide series.",
+    "usoActual": "El nobelio es un elemento químico sintético con el símbolo No y número atómico 102. Recibe su nombre en honor a Alfred Nobel, inventor de la dinamita y benefactor de la ciencia. Metal radiactivo, es el décimo elemento transuránico y el penúltimo miembro de la serie de los actínidos. Uso práctico actual: No tiene aplicaciones prácticas; su uso se limita estrictamente a experimentos de laboratorio en física y química nuclear.",
     "qr": {
       "rutaRelativa": "?z=102",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=102",
@@ -4005,10 +4005,10 @@
       "configuracionElectronica": "[Rn] 5f14 7s2 7p1"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Lawrencium is a synthetic chemical element with chemical symbol Lr (formerly Lw) and atomic number 103. It is named in honor of Ernest Lawrence, inventor of the cyclotron, a device that was used to discover many artificial radioactive elements. A radioactive metal, lawrencium is the eleventh transuranic element and is also the final member of the actinide series.",
+    "usoActual": "El lawrencio es un elemento químico sintético con el símbolo químico Lr (antes Lw) y número atómico 103. Recibe su nombre en honor a Ernest Lawrence, inventor del ciclotrón, un dispositivo que se utilizó para descubrir muchos elementos radiactivos artificiales. Metal radiactivo, el lawrencio es el undécimo elemento transuránico y es también el miembro final de la serie de los actínidos. Uso práctico actual: Carece de usos comerciales debido a su corta vida media; se utiliza exclusivamente en investigación científica sobre la estructura de la tabla periódica.",
     "qr": {
       "rutaRelativa": "?z=103",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=103",
@@ -4046,10 +4046,10 @@
       "configuracionElectronica": "[Rn] 5f14 6d2 7s2"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Rutherfordium is a chemical element with symbol Rf and atomic number 104, named in honor of physicist Ernest Rutherford. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and radioactive; the most stable known isotope, 267Rf, has a half-life of approximately 1.3 hours. In the periodic table of the elements, it is a d - block element and the second of the fourth - row transition elements.",
+    "usoActual": "El rutherfordio es un elemento químico con el símbolo Rf y número atómico 104, nombrado en honor al físico Ernest Rutherford. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 267Rf, tiene una vida media de aproximadamente 1,3 horas. En la tabla periódica de los elementos, es un elemento del bloque d y el segundo de los elementos de transición de la cuarta fila. Uso práctico actual: No tiene aplicaciones prácticas o comerciales; se sintetiza únicamente en aceleradores de partículas para investigación en física nuclear.",
     "qr": {
       "rutaRelativa": "?z=104",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=104",
@@ -4087,10 +4087,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d3 7s2"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Dubnium is a chemical element with symbol Db and atomic number 105. It is named after the town of Dubna in Russia (north of Moscow), where it was first produced. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and radioactive; the most stable known isotope, dubnium-268, has a half-life of approximately 28 hours.",
+    "usoActual": "El dubnio es un elemento químico con el símbolo Db y número atómico 105. Recibe su nombre de la ciudad de Dubná en Rusia (al norte de Moscú), donde se produjo por primera vez. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el dubnio-268, tiene una vida media de aproximadamente 28 horas. Uso práctico actual: No posee usos fuera de la investigación científica básica; solo se han producido unos pocos átomos en laboratorios especializados.",
     "qr": {
       "rutaRelativa": "?z=105",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=105",
@@ -4128,10 +4128,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d4 7s2"
     },
     "historia": {
-      "descubridor": "Lawrence Berkeley National Laboratory",
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
       "anio": null
     },
-    "usoActual": "Seaborgium is a synthetic element with symbol Sg and atomic number 106. Its most stable isotope 271Sg has a half-life of 1.9 minutes. A more recently discovered isotope 269Sg has a potentially slightly longer half-life (ca.",
+    "usoActual": "El seaborgio es un elemento sintético con el símbolo Sg y número atómico 106. Su isótopo más estable, el 271Sg, tiene una vida media de 1,9 minutos. Un isótopo descubierto más recientemente, el 269Sg, tiene una vida media potencialmente algo más larga (aprox. Uso práctico actual: No tiene aplicaciones comerciales; se emplea exclusivamente en experimentos científicos para estudiar la química de los elementos superpesados.",
     "qr": {
       "rutaRelativa": "?z=106",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=106",
@@ -4172,7 +4172,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Bohrium is a chemical element with symbol Bh and atomic number 107. It is named after Danish physicist Niels Bohr. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and radioactive; the most stable known isotope, 270Bh, has a half-life of approximately 61 seconds.",
+    "usoActual": "El bohrio es un elemento químico con el símbolo Bh y número atómico 107. Recibe su nombre del físico danés Niels Bohr. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 270Bh, tiene una vida media de aproximadamente 61 segundos. Uso práctico actual: Carece de usos prácticos debido a su extrema inestabilidad; se estudia únicamente en laboratorios de física nuclear.",
     "qr": {
       "rutaRelativa": "?z=107",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=107",
@@ -4213,7 +4213,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Hassium is a chemical element with symbol Hs and atomic number 108, named after the German state of Hesse. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and radioactive; the most stable known isotope, 269Hs, has a half-life of approximately 9.7 seconds, although an unconfirmed metastable state, 277mHs, may have a longer half-life of about 130 seconds. More than 100 atoms of hassium have been synthesized to date.",
+    "usoActual": "El hasio es un elemento químico con el símbolo Hs y número atómico 108, nombrado en honor al estado alemán de Hesse. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 269Hs, tiene una vida media de aproximadamente 9,7 segundos, aunque un estado metaestable no confirmado, el 277mHs, puede tener una vida media más larga de unos 130 segundos. Hasta la fecha se han sintetizado más de 100 átomos de hasio. Uso práctico actual: No tiene aplicaciones comerciales; se produce en cantidades infinitesimales solo para investigación científica sobre núcleos superpesados.",
     "qr": {
       "rutaRelativa": "?z=108",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=108",
@@ -4254,7 +4254,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Meitnerium is a chemical element with symbol Mt and atomic number 109. It is an extremely radioactive synthetic element (an element not found in nature that can be created in a laboratory). The most stable known isotope, meitnerium-278, has a half-life of 7.6 seconds.",
+    "usoActual": "El meitnerio es un elemento químico con el símbolo Mt y número atómico 109. Es un elemento sintético extremadamente radiactivo (un elemento que no se encuentra en la naturaleza y que puede crearse en un laboratorio). El isótopo conocido más estable, el meitnerio-278, tiene una vida media de 7,6 segundos. Uso práctico actual: No posee usos prácticos ni comerciales; se sintetiza exclusivamente en aceleradores de partículas con fines de investigación nuclear.",
     "qr": {
       "rutaRelativa": "?z=109",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=109",
@@ -4295,7 +4295,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Darmstadtium is a chemical element with symbol Ds and atomic number 110. It is an extremely radioactive synthetic element. The most stable known isotope, darmstadtium-281, has a half-life of approximately 10 seconds.",
+    "usoActual": "El darmstatio es un elemento químico con el símbolo Ds y número atómico 110. Es un elemento sintético extremadamente radiactivo. El isótopo conocido más estable, el darmstatio-281, tiene una vida media de aproximadamente 10 segundos. Uso práctico actual: No tiene aplicaciones fuera de la investigación científica; solo existe durante fracciones de segundo tras su síntesis en laboratorio.",
     "qr": {
       "rutaRelativa": "?z=110",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=110",
@@ -4336,7 +4336,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Roentgenium is a chemical element with symbol Rg and atomic number 111. It is an extremely radioactive synthetic element (an element that can be created in a laboratory but is not found in nature); the most stable known isotope, roentgenium-282, has a half-life of 2.1 minutes. Roentgenium was first created in 1994 by the GSI Helmholtz Centre for Heavy Ion Research near Darmstadt, Germany.",
+    "usoActual": "El roentgenio es un elemento químico con el símbolo Rg y número atómico 111. Es un elemento sintético extremadamente radiactivo (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza); el isótopo conocido más estable, el roentgenio-282, tiene una vida media de 2,1 minutos. El roentgenio fue creado por primera vez en 1994 por el Centro GSI Helmholtz para la Investigación de Iones Pesados cerca de Darmstadt, Alemania. Uso práctico actual: Carece de usos comerciales; se utiliza únicamente en investigación básica para comprender la estabilidad de los átomos superpesados.",
     "qr": {
       "rutaRelativa": "?z=111",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=111",
@@ -4377,7 +4377,7 @@
       "descubridor": "Gesellschaft für Schwerionenforschung",
       "anio": null
     },
-    "usoActual": "Copernicium is a chemical element with symbol Cn and atomic number 112. It is an extremely radioactive synthetic element that can only be created in a laboratory. The most stable known isotope, copernicium-285, has a half-life of approximately 29 seconds, but it is possible that this copernicium isotope may have a nuclear isomer with a longer half-life, 8.9 min.",
+    "usoActual": "El copernicio es un elemento químico con el símbolo Cn y número atómico 112. Es un elemento sintético extremadamente radiactivo que solo puede crearse en un laboratorio. El isótopo conocido más estable, el copernicio-285, tiene una vida media de aproximadamente 29 segundos, pero es posible que este isótopo de copernicio tenga un isómero nuclear con una vida media más larga, de 8,9 minutos. Uso práctico actual: No tiene aplicaciones prácticas; se emplea exclusivamente en estudios científicos sobre las propiedades químicas de los elementos del grupo 12 superpesados.",
     "qr": {
       "rutaRelativa": "?z=112",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=112",
@@ -4418,7 +4418,7 @@
       "descubridor": "RIKEN",
       "anio": null
     },
-    "usoActual": "Nihonium is a chemical element with atomic number 113. It has a symbol Nh. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and is extremely radioactive; its most stable known isotope, nihonium-286, has a half-life of 20 seconds.",
+    "usoActual": "El nihonio es un elemento químico con número atómico 113. Tiene el símbolo Nh. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y es extremadamente radiactivo; su isótopo conocido más estable, el nihonio-286, tiene una vida media de 20 segundos. Uso práctico actual: No posee usos comerciales ni industriales; se sintetiza en aceleradores de partículas únicamente para investigación en física nuclear.",
     "qr": {
       "rutaRelativa": "?z=113",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=113",
@@ -4456,10 +4456,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p2"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Flerovium is a superheavy artificial chemical element with symbol Fl and atomic number 114. It is an extremely radioactive synthetic element. The element is named after the Flerov Laboratory of Nuclear Reactions of the Joint Institute for Nuclear Research in Dubna, Russia, where the element was discovered in 1998.",
+    "usoActual": "El flerovio es un elemento químico artificial superpesado con el símbolo Fl y número atómico 114. Es un elemento sintético extremadamente radiactivo. El elemento recibe su nombre del Laboratorio Flerov de Reacciones Nucleares del Instituto Central de Investigaciones Nucleares en Dubná, Rusia, donde fue descubierto en 1998. Uso práctico actual: Carece de usos prácticos; se estudia en laboratorios especializados para investigar la llamada 'isla de estabilidad' nuclear.",
     "qr": {
       "rutaRelativa": "?z=114",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=114",
@@ -4497,10 +4497,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p3"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Moscovium is the name of a synthetic superheavy element in the periodic table that has the symbol Mc and has the atomic number 115. It is an extremely radioactive element; its most stable known isotope, moscovium-289, has a half-life of only 220 milliseconds. It is also known as eka-bismuth or simply element 115.",
+    "usoActual": "El moscovio es el nombre de un elemento superpesado sintético en la tabla periódica que tiene el símbolo Mc y el número atómico 115. Es un elemento extremadamente radiactivo; su isótopo conocido más estable, el moscovio-289, tiene una vida media de solo 220 milisegundos. También se conoce como eka-bismuto o simplemente elemento 115. Uso práctico actual: No tiene aplicaciones comerciales; su existencia dura milisegundos y se produce exclusivamente para investigación científica nuclear.",
     "qr": {
       "rutaRelativa": "?z=115",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=115",
@@ -4538,10 +4538,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p4"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Livermorium is a synthetic superheavy element with symbol Lv and atomic number 116. It is an extremely radioactive element that has only been created in the laboratory and has not been observed in nature. The element is named after the Lawrence Livermore National Laboratory in the United States, which collaborated with the Joint Institute for Nuclear Research in Dubna, Russia to discover livermorium in 2000.",
+    "usoActual": "El livermorio es un elemento superpesado sintético con el símbolo Lv y número atómico 116. Es un elemento extremadamente radiactivo que solo se ha creado en el laboratorio y no se ha observado en la naturaleza. El elemento recibe su nombre del Laboratorio Nacional Lawrence Livermore en Estados Unidos, que colaboró con el Instituto Central de Investigaciones Nucleares en Dubná, Rusia, para descubrir el livermorio en el año 2000. Uso práctico actual: No posee usos prácticos ni comerciales; se sintetiza únicamente en laboratorios de investigación de iones pesados.",
     "qr": {
       "rutaRelativa": "?z=116",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=116",
@@ -4579,10 +4579,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p5"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Tennessine is a superheavy artificial chemical element with an atomic number of 117 and a symbol of Ts. Also known as eka-astatine or element 117, it is the second-heaviest known element and penultimate element of the 7th period of the periodic table. As of 2016, fifteen tennessine atoms have been observed: six when it was first synthesized in 2010, seven in 2012, and two in 2014.",
+    "usoActual": "El teneso es un elemento químico artificial superpesado con un número atómico de 117 y el símbolo Ts. También conocido como eka-astato o elemento 117, es el segundo elemento conocido más pesado y el penúltimo elemento del séptimo período de la tabla periódica. Hasta 2016 se habían observado quince átomos de teneso: seis cuando se sintetizó por primera vez en 2010, siete en 2012 y dos en 2014. Uso práctico actual: Carece de aplicaciones fuera de la investigación científica básica; solo se han creado unos pocos átomos en aceleradores de partículas.",
     "qr": {
       "rutaRelativa": "?z=117",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=117",
@@ -4620,10 +4620,10 @@
       "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p6"
     },
     "historia": {
-      "descubridor": "Joint Institute for Nuclear Research",
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
       "anio": null
     },
-    "usoActual": "Oganesson is IUPAC's name for the transactinide element with the atomic number 118 and element symbol Og. It is also known as eka-radon or element 118, and on the periodic table of the elements it is a p-block element and the last one of the 7th period. Oganesson is currently the only synthetic member of group 18.",
+    "usoActual": "El oganesón es el nombre de la IUPAC para el elemento transactínido con número atómico 118 y símbolo de elemento Og. También se conoce como eka-radón o elemento 118, y en la tabla periódica de los elementos es un elemento del bloque p y el último del séptimo período. El oganesón es actualmente el único miembro sintético del grupo 18. Uso práctico actual: No tiene aplicaciones prácticas ni comerciales; se utiliza exclusivamente en investigación nuclear para estudiar el límite actual de la tabla periódica.",
     "qr": {
       "rutaRelativa": "?z=118",
       "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=118",
