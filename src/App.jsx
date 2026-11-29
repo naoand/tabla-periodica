@@ -14,6 +14,9 @@ import elementos from './data/elementos.json';
 import FilterBar from './components/FilterBar.jsx';
 import PeriodicGrid from './components/PeriodicGrid.jsx';
 import ElementCardModal from './components/ElementCardModal.jsx';
+import Quiz from './components/Quiz.jsx';
+import Ruleta from './components/Ruleta.jsx';
+import { UsadosProvider } from './context/UsadosContext.jsx';
 
 // Mapa rápido por número atómico para buscar O(1)
 const elementoPorZ = new Map(elementos.map((e) => [e.numeroAtomico, e]));
@@ -35,6 +38,7 @@ function pushZ(z) {
 
 // ── App ───────────────────────────────────────────────────────────────────────
 export default function App() {
+  const [tab,             setTab]            = useState('tabla'); // 'tabla' | 'quiz' | 'ruleta'
   const [filtro,          setFiltro]         = useState({});
   const [elementoActivo,  setElementoActivo] = useState(null);
 
@@ -67,6 +71,7 @@ export default function App() {
   }, []);
 
   return (
+    <UsadosProvider>
     <div className="min-h-screen font-nunito">
 
       {/* ── Encabezado ── */}
@@ -89,23 +94,52 @@ export default function App() {
             ⚗️ ¡La ciencia es divertida!
           </span>
         </div>
+
+        {/* ── Tabs de navegación ── */}
+        <div className="max-w-screen-2xl mx-auto px-4 flex gap-1 pb-0">
+          <TabBtn
+            active={tab === 'tabla'}
+            onClick={() => setTab('tabla')}
+            emoji="📋"
+            label="Tabla Periódica"
+          />
+          <TabBtn
+            active={tab === 'quiz'}
+            onClick={() => setTab('quiz')}
+            emoji="🧪"
+            label="Quiz"
+          />
+          <TabBtn
+            active={tab === 'ruleta'}
+            onClick={() => setTab('ruleta')}
+            emoji="🎡"
+            label="Ruleta"
+          />
+        </div>
       </header>
 
       {/* ── Contenido principal ── */}
       <main className="max-w-screen-2xl mx-auto px-2 sm:px-4 py-4 space-y-4">
 
-        {/* Filtros */}
-        <FilterBar onFilterChange={setFiltro} />
+        {tab === 'tabla' && (
+          <>
+            {/* Filtros */}
+            <FilterBar onFilterChange={setFiltro} />
 
-        {/* Leyenda de colores */}
-        <Leyenda />
+            {/* Leyenda de colores */}
+            <Leyenda />
 
-        {/* Tabla periódica */}
-        <PeriodicGrid
-          elementos={elementos}
-          filtro={filtro}
-          onElementClick={handleElementClick}
-        />
+            {/* Tabla periódica */}
+            <PeriodicGrid
+              elementos={elementos}
+              filtro={filtro}
+              onElementClick={handleElementClick}
+            />
+          </>
+        )}
+
+        {tab === 'quiz'   && <Quiz />}
+        {tab === 'ruleta' && <Ruleta />}
       </main>
 
       {/* ── Modal ── */}
@@ -116,6 +150,24 @@ export default function App() {
         />
       )}
     </div>
+    </UsadosProvider>
+  );
+}
+
+// ── Tab button ────────────────────────────────────────────────────────────────
+function TabBtn({ active, onClick, emoji, label }) {
+  return (
+    <button
+      onClick={onClick}
+      className={`flex items-center gap-1.5 px-4 py-2 rounded-t-xl text-sm font-800
+                  transition-colors duration-150
+                  ${active
+                    ? 'bg-white text-indigo-700 shadow-sm'
+                    : 'text-blue-100 hover:bg-white/20'}`}
+    >
+      <span>{emoji}</span>
+      <span>{label}</span>
+    </button>
   );
 }
 
