@@ -91,7 +91,7 @@ export default function App() {
             </div>
           </div>
           <span className="ml-auto text-xs text-blue-300 font-600 hidden sm:block">
-            ⚗️ ¡La ciencia es divertida!
+            ⚗️ ¡No es magia es ciencia!
           </span>
         </div>
 
