@@ -47,29 +47,135 @@ export default function ElementCardModal({ elemento, onClose }) {
     if (e.target === overlayRef.current) onClose();
   }, [onClose]);
 
-  /* Descarga QR como PNG */
-  function downloadQR() {
-    const canvas = qrRef.current?.querySelector('canvas');
-    if (!canvas) return;
-    const url  = canvas.toDataURL('image/png');
-    const link = document.createElement('a');
-    link.href  = url;
-    link.download = `QR_${elemento.simbolo}_${elemento.nombre}.png`;
-    link.click();
-  }
-
-  if (!elemento) return null;
-
+  // Desestructuración anticipada para que downloadQR capture las variables en su closure
   const {
     numeroAtomico, simbolo, nombre, masaAtomica,
     clasificacion, animacionAtomica, historia, usoActual,
-  } = elemento;
-
-  const { subcategoria, estado, tipoGeneral } = clasificacion;
+  } = elemento ?? {};
+  const { subcategoria, estado, tipoGeneral } = clasificacion ?? {};
   const bg   = bgClass(subcategoria);
   const hex  = hexColor(subcategoria);
   const text = textClass(subcategoria);
-  const qrUrl = buildQrUrl(numeroAtomico);
+  const qrUrl = elemento ? buildQrUrl(numeroAtomico) : '';
+
+  /* Descarga tarjeta QR como PNG de alta calidad */
+  function downloadQR() {
+    const qrCanvas = qrRef.current?.querySelector('canvas');
+    if (!qrCanvas) return;
+
+    const SCALE   = 3;          // resolución 3×
+    const W       = 420 * SCALE;
+    const H       = 560 * SCALE;
+
+    const offscreen = document.createElement('canvas');
+    offscreen.width  = W;
+    offscreen.height = H;
+    const ctx = offscreen.getContext('2d');
+    ctx.scale(SCALE, SCALE);
+
+    // ── fondo blanco con borde redondeado ──
+    ctx.fillStyle = '#FFFFFF';
+    roundRect(ctx, 0, 0, 420, 560, 24);
+    ctx.fill();
+
+    // ── franja de color superior ──
+    ctx.fillStyle = hex;
+    roundRect(ctx, 0, 0, 420, 190, 24);
+    ctx.fill();
+    // cortar esquinas inferiores de la franja
+    ctx.fillRect(0, 166, 420, 24);
+
+    // ── número atómico (Z) ──
+    ctx.fillStyle = 'rgba(0,0,0,0.20)';
+    roundRect(ctx, 20, 20, 60, 56, 14);
+    ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = 'bold 11px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Z', 50, 36);
+    ctx.font = 'bold 28px system-ui, sans-serif';
+    ctx.fillText(numeroAtomico, 50, 65);
+
+    // ── símbolo ──
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `bold 90px system-ui, sans-serif`;
+    ctx.textAlign = 'left';
+    ctx.fillText(simbolo, 100, 155);
+
+    // ── nombre + masa bajo la franja ──
+    ctx.fillStyle = hex;
+    ctx.font = `bold 24px system-ui, sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.fillText(nombre, 210, 230);
+
+    ctx.fillStyle = '#64748B';
+    ctx.font = `600 14px system-ui, sans-serif`;
+    ctx.fillText(`Masa atómica: ${masaAtomica} u`, 210, 254);
+
+    // ── línea decorativa ──
+    ctx.strokeStyle = hex;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(60, 270);
+    ctx.lineTo(360, 270);
+    ctx.stroke();
+
+    // ── QR en negro sobre fondo blanco ──
+    const QR_SIZE = 200;
+    const qrX = (420 - QR_SIZE) / 2;
+    const qrY = 285;
+
+    // sombra suave del recuadro QR
+    ctx.shadowColor = 'rgba(0,0,0,0.12)';
+    ctx.shadowBlur  = 16;
+    ctx.fillStyle   = '#FFFFFF';
+    roundRect(ctx, qrX - 10, qrY - 10, QR_SIZE + 20, QR_SIZE + 20, 16);
+    ctx.fill();
+    ctx.shadowBlur  = 0;
+
+    // dibujar el canvas del QR (ya renderizado en negro)
+    ctx.drawImage(qrCanvas, qrX, qrY, QR_SIZE, QR_SIZE);
+
+    // ── subcategoría ──
+    ctx.fillStyle = hex;
+    ctx.font = `600 12px system-ui, sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.fillText(subcategoria, 210, 512);
+
+    // ── URL pequeña ──
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = `11px system-ui, sans-serif`;
+    ctx.fillText(qrUrl, 210, 532);
+
+    // ── borde exterior de la tarjeta ──
+    ctx.strokeStyle = hex + '55';
+    ctx.lineWidth   = 2;
+    roundRect(ctx, 1, 1, 418, 558, 24);
+    ctx.stroke();
+
+    // ── descargar ──
+    const link = document.createElement('a');
+    link.href  = offscreen.toDataURL('image/png', 1.0);
+    link.download = `Elemento_${simbolo}_${nombre}.png`;
+    link.click();
+  }
+
+  /** Dibuja un rectángulo redondeado como path (sin fill/stroke) */
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  if (!elemento) return null;
 
   return (
     /* ── Overlay ── */
@@ -172,10 +278,10 @@ export default function ElementCardModal({ elemento, onClose }) {
                 <div ref={qrRef}>
                   <QRCodeCanvas
                     value={qrUrl}
-                    size={150}
+                    size={220}
                     bgColor="#ffffff"
-                    fgColor={hex}
-                    level="M"
+                    fgColor="#000000"
+                    level="H"
                     includeMargin={true}
                   />
                 </div>
