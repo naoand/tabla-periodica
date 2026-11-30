@@ -73,6 +73,7 @@ export default function Quiz() {
   const [respondido,  setRespondido]  = useState(false);
   const [puntaje,     setPuntaje]     = useState({ correctas: 0, incorrectas: 0 });
   const [agotado,     setAgotado]     = useState(false);
+  const [elementoVisible, setElementoVisible] = useState(false);
 
   const totalUsados    = usados.size;
   const totalElementos = elementos.length;
@@ -90,6 +91,7 @@ export default function Quiz() {
     setPreguntaKey((k) => k + 1);
     setSeleccion(null);
     setRespondido(false);
+    setElementoVisible(false);
   }, [usados, marcar]);
 
   const reiniciar = useCallback(() => {
@@ -110,6 +112,7 @@ export default function Quiz() {
     if (respondido) return;
     setSeleccion(opcion);
     setRespondido(true);
+    setElementoVisible(true);
     const esCorrecta = opcion === pregunta.correcta;
     setPuntaje((p) => ({
       correctas:   p.correctas   + (esCorrecta ? 1 : 0),
@@ -182,7 +185,15 @@ export default function Quiz() {
       {/* Tarjeta de pregunta */}
       {!agotado && pregunta && (
         <div key={preguntaKey} className="bg-white rounded-3xl shadow-md overflow-hidden">
-          <div className={`${bg} ${txt} p-5 flex items-start gap-4`}>
+          <div className={`${bg} ${txt} p-5 flex items-start gap-4 relative`}>
+            {/* Overlay arcoíris que oculta el elemento */}
+            {!elementoVisible && (
+              <div className="rainbow-overlay absolute inset-0 rounded-t-3xl flex items-center justify-center z-10">
+                <span className="text-white text-sm font-700 tracking-wide select-none drop-shadow">
+                  👁️ Responde para revelar el elemento
+                </span>
+              </div>
+            )}
             <div className="bg-black/15 rounded-2xl px-3 py-2 text-center min-w-[52px]">
               <span className="text-[10px] font-700 block opacity-80">Z</span>
               <span className="text-2xl font-900 leading-none">{el.numeroAtomico}</span>
@@ -195,6 +206,27 @@ export default function Quiz() {
               <p>{ICON_BY_ESTADO[el.clasificacion.estado]} {el.clasificacion.estado}</p>
               <p className="font-600">{el.clasificacion.subcategoria}</p>
             </div>
+            {/* Botón ojo */}
+            <button
+              onClick={() => setElementoVisible((v) => !v)}
+              title={elementoVisible ? 'Ocultar elemento' : 'Mostrar elemento'}
+              className="absolute top-3 right-3 z-20 bg-black/20 hover:bg-black/35 text-white rounded-full p-1.5 transition"
+            >
+              {elementoVisible ? (
+                // Ojo abierto
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              ) : (
+                // Ojo tachado
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                  <line x1="1" y1="1" x2="23" y2="23"/>
+                </svg>
+              )}
+            </button>
           </div>
 
           <div className="p-5 space-y-4">

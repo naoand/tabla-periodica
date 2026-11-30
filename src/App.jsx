@@ -14,9 +14,11 @@ import elementos from './data/elementos.json';
 import FilterBar from './components/FilterBar.jsx';
 import PeriodicGrid from './components/PeriodicGrid.jsx';
 import ElementCardModal from './components/ElementCardModal.jsx';
+import AboutModal from './components/AboutModal.jsx';
 import Quiz from './components/Quiz.jsx';
 import Ruleta from './components/Ruleta.jsx';
 import { UsadosProvider } from './context/UsadosContext.jsx';
+import { useAuth } from './context/AuthContext.jsx';
 
 // Mapa rápido por número atómico para buscar O(1)
 const elementoPorZ = new Map(elementos.map((e) => [e.numeroAtomico, e]));
@@ -38,9 +40,11 @@ function pushZ(z) {
 
 // ── App ───────────────────────────────────────────────────────────────────────
 export default function App() {
+  const { usuario, logout } = useAuth();
   const [tab,             setTab]            = useState('tabla'); // 'tabla' | 'quiz' | 'ruleta'
   const [filtro,          setFiltro]         = useState({});
   const [elementoActivo,  setElementoActivo] = useState(null);
+  const [showAbout,       setShowAbout]      = useState(false);
 
   /* Al montar: lee URL y abre modal si hay ?z= */
   useEffect(() => {
@@ -90,9 +94,58 @@ export default function App() {
               </p>
             </div>
           </div>
-          <span className="ml-auto text-xs text-blue-300 font-600 hidden sm:block">
-            ⚗️ ¡No es magia es ciencia!
-          </span>
+          {/* Saludo + logout */}
+          <div className="ml-auto flex items-center gap-2">
+            <span className="hidden sm:block text-xs text-blue-200 font-600">
+              👋 Hola, <span className="font-800 text-white">{usuario}</span>
+            </span>
+            <button
+              onClick={logout}
+              className="flex items-center gap-1.5 cursor-pointer
+                         bg-white/10 hover:bg-red-500/70 transition-all duration-200
+                         rounded-xl px-3 py-1.5 border border-white/20 hover:border-red-400/60
+                         text-xs font-800 text-white hover:scale-105 active:scale-95"
+              aria-label="Cerrar sesión"
+            >
+              🚪 Salir
+            </button>
+          </div>
+
+          <button
+            onClick={() => setShowAbout(true)}
+            className="hidden sm:flex items-center gap-2 group cursor-pointer
+                       bg-white/10 hover:bg-white/20 transition-all duration-300
+                       rounded-2xl px-4 py-2 border border-white/20 hover:border-white/40
+                       hover:scale-105 active:scale-95 shadow-sm hover:shadow-indigo-300/30"
+            aria-label="Acerca de esta página"
+          >
+            {/* Ícono con animación de rebote continuo */}
+            <span
+              className="text-xl"
+              style={{ display: 'inline-block', animation: 'floatEmoji 2.4s ease-in-out infinite' }}
+            >
+              ⚗️
+            </span>
+            {/* Texto con efecto shimmer */}
+            <span
+              className="text-sm font-800 tracking-wide"
+              style={{
+                background: 'linear-gradient(90deg, #c7d2fe, #ffffff, #a5f3fc, #ffffff, #c7d2fe)',
+                backgroundSize: '200% auto',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+                animation: 'shimmerText 3s linear infinite',
+              }}
+            >
+              ¡No es magia, es ciencia!
+            </span>
+            {/* Punto pulsante indicador de clickeable */}
+            <span
+              className="w-2 h-2 rounded-full bg-emerald-400"
+              style={{ animation: 'pulseDot 1.5s ease-in-out infinite' }}
+            />
+          </button>
         </div>
 
         {/* ── Tabs de navegación ── */}
@@ -142,12 +195,17 @@ export default function App() {
         {tab === 'ruleta' && <Ruleta />}
       </main>
 
-      {/* ── Modal ── */}
+      {/* ── Modal elemento ── */}
       {elementoActivo && (
         <ElementCardModal
           elemento={elementoActivo}
           onClose={handleClose}
         />
+      )}
+
+      {/* ── Modal "Acerca de" ── */}
+      {showAbout && (
+        <AboutModal onClose={() => setShowAbout(false)} />
       )}
     </div>
     </UsadosProvider>
