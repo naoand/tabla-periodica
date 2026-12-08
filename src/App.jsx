@@ -17,6 +17,7 @@ import ElementCardModal from './components/ElementCardModal.jsx';
 import AboutModal from './components/AboutModal.jsx';
 import Quiz from './components/Quiz.jsx';
 import Ruleta from './components/Ruleta.jsx';
+import Login from './components/Login.jsx';
 import { UsadosProvider } from './context/UsadosContext.jsx';
 import { useAuth } from './context/AuthContext.jsx';
 
@@ -45,6 +46,7 @@ export default function App() {
   const [filtro,          setFiltro]         = useState({});
   const [elementoActivo,  setElementoActivo] = useState(null);
   const [showAbout,       setShowAbout]      = useState(false);
+  const [showLogin,       setShowLogin]      = useState(false);
 
   /* Al montar: lee URL y abre modal si hay ?z= */
   useEffect(() => {
@@ -150,23 +152,39 @@ export default function App() {
           {/* Divider */}
           <div className="hidden md:block w-px h-8 bg-white/20 mx-1" />
 
-          {/* Saludo + logout */}
+          {/* Sesión: saludo + logout o botón iniciar sesión */}
           <div className="flex items-center gap-2 flex-shrink-0">
-            <div className="hidden sm:flex flex-col items-end leading-tight">
-              <span className="text-[10px] text-blue-300/80 font-600 uppercase tracking-wider">conectado como</span>
-              <span className="text-sm font-800 text-white">{usuario}</span>
-            </div>
-            <button
-              onClick={logout}
-              className="flex items-center gap-1.5 cursor-pointer
-                         bg-white/10 hover:bg-red-500/80 transition-all duration-200
-                         rounded-xl px-3 py-2 border border-white/20 hover:border-red-400/50
-                         text-xs font-800 text-white hover:scale-105 active:scale-95 shadow-sm"
-              aria-label="Cerrar sesión"
-            >
-              <span>🚪</span>
-              <span className="hidden sm:inline">Salir</span>
-            </button>
+            {usuario ? (
+              <>
+                <div className="hidden sm:flex flex-col items-end leading-tight">
+                  <span className="text-[10px] text-blue-300/80 font-600 uppercase tracking-wider">conectado como</span>
+                  <span className="text-sm font-800 text-white">{usuario}</span>
+                </div>
+                <button
+                  onClick={logout}
+                  className="flex items-center gap-1.5 cursor-pointer
+                             bg-white/10 hover:bg-red-500/80 transition-all duration-200
+                             rounded-xl px-3 py-2 border border-white/20 hover:border-red-400/50
+                             text-xs font-800 text-white hover:scale-105 active:scale-95 shadow-sm"
+                  aria-label="Cerrar sesión"
+                >
+                  <span>🚪</span>
+                  <span className="hidden sm:inline">Salir</span>
+                </button>
+              </>
+            ) : (
+              <button
+                onClick={() => setShowLogin(true)}
+                className="flex items-center gap-1.5 cursor-pointer
+                           bg-white/10 hover:bg-white/20 transition-all duration-200
+                           rounded-xl px-3 py-2 border border-white/20 hover:border-white/40
+                           text-xs font-800 text-white hover:scale-105 active:scale-95 shadow-sm"
+                aria-label="Iniciar sesión"
+              >
+                <span>🔑</span>
+                <span className="hidden sm:inline">Iniciar sesión</span>
+              </button>
+            )}
           </div>
         </div>
 
@@ -183,12 +201,14 @@ export default function App() {
             onClick={() => setTab('quiz')}
             emoji="🧪"
             label="Quiz"
+            locked={!usuario}
           />
           <TabBtn
             active={tab === 'ruleta'}
             onClick={() => setTab('ruleta')}
             emoji="🎡"
             label="Ruleta"
+            locked={!usuario}
           />
         </div>
       </header>
@@ -213,8 +233,27 @@ export default function App() {
           </>
         )}
 
-        {tab === 'quiz'   && <Quiz />}
-        {tab === 'ruleta' && <Ruleta />}
+        {tab === 'quiz' && (
+          usuario ? (
+            <Quiz />
+          ) : (
+            <Login
+              subtitle="Inicia sesión para jugar al Quiz"
+              onCancel={() => setTab('tabla')}
+            />
+          )
+        )}
+
+        {tab === 'ruleta' && (
+          usuario ? (
+            <Ruleta />
+          ) : (
+            <Login
+              subtitle="Inicia sesión para jugar a la Ruleta"
+              onCancel={() => setTab('tabla')}
+            />
+          )
+        )}
       </main>
 
       {/* ── Modal elemento ── */}
@@ -229,13 +268,23 @@ export default function App() {
       {showAbout && (
         <AboutModal onClose={() => setShowAbout(false)} />
       )}
+
+      {/* ── Modal "Iniciar sesión" ── */}
+      {showLogin && !usuario && (
+        <Login
+          asModal
+          subtitle="Inicia sesión para acceder a los mini juegos"
+          onSuccess={() => setShowLogin(false)}
+          onCancel={() => setShowLogin(false)}
+        />
+      )}
     </div>
     </UsadosProvider>
   );
 }
 
 // ── Tab button ────────────────────────────────────────────────────────────────
-function TabBtn({ active, onClick, emoji, label }) {
+function TabBtn({ active, onClick, emoji, label, locked = false }) {
   return (
     <button
       onClick={onClick}
@@ -247,6 +296,11 @@ function TabBtn({ active, onClick, emoji, label }) {
     >
       <span>{emoji}</span>
       <span>{label}</span>
+      {locked && (
+        <span className="text-[11px] opacity-80" title="Requiere iniciar sesión" aria-label="Requiere sesión">
+          🔒
+        </span>
+      )}
     </button>
   );
 }

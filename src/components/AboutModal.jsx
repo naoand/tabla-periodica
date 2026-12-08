@@ -301,15 +301,15 @@ export default function AboutModal({ onClose }) {
               </ul>
             </section>
 
-            {/* Creadores
-            /* <section>
+            {
+            <section>
               <SectionTitle icon={<BookOpen size={16}/>} title="Creado por" />
               <div className="mt-2 bg-slate-50 rounded-2xl p-3 text-sm text-slate-700 space-y-1">
                 <p><span className="font-700">Autoras:</span> {PAGE_DATA.historia.creador}</p>
                 <p><span className="font-700">Año:</span> {PAGE_DATA.historia.anio}</p>
               </div>
             </section>
-             */}
+             }
 
             {/* QR de la página principal */}
             <section>
