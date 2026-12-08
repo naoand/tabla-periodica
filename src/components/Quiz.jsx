@@ -65,7 +65,7 @@ function generarPregunta(elemento) {
 // ── Componente ────────────────────────────────────────────────────────────────
 
 export default function Quiz() {
-  const { usados, marcar, reiniciarTodo, COOKIE_DAYS } = useUsados();
+  const { usados, marcar, reiniciarTodo, agregarHistorial, COOKIE_DAYS } = useUsados();
 
   const [pregunta,    setPregunta]    = useState(null);
   const [preguntaKey, setPreguntaKey] = useState(0);
@@ -118,7 +118,19 @@ export default function Quiz() {
       correctas:   p.correctas   + (esCorrecta ? 1 : 0),
       incorrectas: p.incorrectas + (esCorrecta ? 0 : 1),
     }));
-  }, [respondido, pregunta]);
+    agregarHistorial({
+      texto:     pregunta.texto,
+      correcta:  pregunta.correcta,
+      seleccion: opcion,
+      acerto:    esCorrecta,
+      elemento: {
+        simbolo:       pregunta.elemento.simbolo,
+        nombre:        pregunta.elemento.nombre,
+        numeroAtomico: pregunta.elemento.numeroAtomico,
+      },
+      timestamp: Date.now(),
+    });
+  }, [respondido, pregunta, agregarHistorial]);
 
   const el  = pregunta?.elemento;
   const bg  = el ? bgClass(el.clasificacion.subcategoria)  : 'bg-indigo-500';

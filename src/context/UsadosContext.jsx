@@ -1,14 +1,16 @@
 /**
  * UsadosContext.jsx
  * Estado compartido del set de elementos ya usados en Quiz y Ruleta.
- * Se persiste en la cookie "quiz_usados" para sobrevivir recargas.
+ * También guarda el historial de respuestas del quiz.
+ * Se persiste en cookies para sobrevivir recargas.
  */
 
 import React, { createContext, useContext, useState, useCallback } from 'react';
 
 // ── Cookie helpers ────────────────────────────────────────────────────────────
-const COOKIE_KEY  = 'quiz_usados';
-const COOKIE_DAYS = 7;
+const COOKIE_KEY       = 'quiz_usados';
+const COOKIE_HISTORIAL = 'quiz_historial';
+const COOKIE_DAYS      = 7;
 
 export function setCookie(name, value, days) {
   const expires = new Date(Date.now() + days * 864e5).toUTCString();
@@ -41,11 +43,30 @@ function saveUsados(set) {
   setCookie(COOKIE_KEY, JSON.stringify([...set]), COOKIE_DAYS);
 }
 
+// ── Historial helpers ─────────────────────────────────────────────────────────
+// Cada entrada: { texto, correcta, seleccion, elemento: { simbolo, nombre, numeroAtomico }, timestamp }
+
+function loadHistorial() {
+  const raw = getCookie(COOKIE_HISTORIAL);
+  if (!raw) return [];
+  try {
+    const arr = JSON.parse(raw);
+    return Array.isArray(arr) ? arr : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveHistorial(arr) {
+  setCookie(COOKIE_HISTORIAL, JSON.stringify(arr), COOKIE_DAYS);
+}
+
 // ── Contexto ──────────────────────────────────────────────────────────────────
 const UsadosContext = createContext(null);
 
 export function UsadosProvider({ children }) {
-  const [usados, setUsados] = useState(() => loadUsados());
+  const [usados,    setUsados]    = useState(() => loadUsados());
+  const [historial, setHistorial] = useState(() => loadHistorial());
 
   const marcar = useCallback((z) => {
     setUsados((prev) => {
@@ -65,13 +86,23 @@ export function UsadosProvider({ children }) {
     });
   }, []);
 
+  const agregarHistorial = useCallback((entrada) => {
+    setHistorial((prev) => {
+      const next = [...prev, entrada];
+      saveHistorial(next);
+      return next;
+    });
+  }, []);
+
   const reiniciarTodo = useCallback(() => {
     deleteCookie(COOKIE_KEY);
+    deleteCookie(COOKIE_HISTORIAL);
     setUsados(new Set());
+    setHistorial([]);
   }, []);
 
   return (
-    <UsadosContext.Provider value={{ usados, marcar, desmarcar, reiniciarTodo, COOKIE_DAYS }}>
+    <UsadosContext.Provider value={{ usados, marcar, desmarcar, historial, agregarHistorial, reiniciarTodo, COOKIE_DAYS }}>
       {children}
     </UsadosContext.Provider>
   );

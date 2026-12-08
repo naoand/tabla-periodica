@@ -1,0 +1,4633 @@
+[
+  {
+    "numeroAtomico": 1,
+    "simbolo": "H",
+    "nombre": "Hidrógeno",
+    "masaAtomica": 1.008,
+    "periodo": 1,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 1,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 1,
+      "neutrones": 0,
+      "electronesPorCapa": [
+        1
+      ],
+      "configuracionElectronica": "1s1"
+    },
+    "historia": {
+      "descubridor": "Henry Cavendish",
+      "anio": null
+    },
+    "usoActual": "El hidrógeno es un elemento químico con el símbolo químico H y número atómico 1. Con un peso atómico de 1,00794 u, el hidrógeno es el elemento más ligero de la tabla periódica. Su forma monoatómica (H) es la sustancia química más abundante del universo, constituyendo aproximadamente el 75 % de toda la masa bariónica. Uso práctico actual: Se utiliza principalmente en la producción de amoníaco para fertilizantes, en el refinado de petróleo y como combustible limpio en pilas de combustible para vehículos eléctricos y cohetes espaciales.",
+    "qr": {
+      "rutaRelativa": "?z=1",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=1",
+      "payload": "1"
+    }
+  },
+  {
+    "numeroAtomico": 2,
+    "simbolo": "He",
+    "nombre": "Helio",
+    "masaAtomica": 4.0026,
+    "periodo": 1,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 1,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 2,
+      "neutrones": 2,
+      "electronesPorCapa": [
+        2
+      ],
+      "configuracionElectronica": "1s2"
+    },
+    "historia": {
+      "descubridor": "Pierre Janssen",
+      "anio": null
+    },
+    "usoActual": "El helio es un elemento químico con el símbolo He y número atómico 2. Es un gas monoatómico incoloro, inodoro, insípido, no tóxico e inerte que encabeza el grupo de los gases nobles en la tabla periódica. Sus puntos de ebullición y fusión son los más bajos de todos los elementos. Uso práctico actual: Se emplea como gas refrigerante criogénico en resonancias magnéticas (RM) y aceleradores de partículas, así como en globos meteorológicos y atmósferas protectoras para soldadura.",
+    "qr": {
+      "rutaRelativa": "?z=2",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=2",
+      "payload": "2"
+    }
+  },
+  {
+    "numeroAtomico": 3,
+    "simbolo": "Li",
+    "nombre": "Litio",
+    "masaAtomica": 6.94,
+    "periodo": 2,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 3,
+      "neutrones": 4,
+      "electronesPorCapa": [
+        2,
+        1
+      ],
+      "configuracionElectronica": "[He] 2s1"
+    },
+    "historia": {
+      "descubridor": "Johan August Arfwedson",
+      "anio": null
+    },
+    "usoActual": "El litio (del griego: λίθος lithos, \"piedra\") es un elemento químico con el símbolo Li y número atómico 3. Es un metal blando de color blanco plateado perteneciente al grupo de los metales alcalinos de los elementos químicos. En condiciones estándar es el metal más ligero y el elemento sólido menos denso. Uso práctico actual: Es el componente clave de las baterías recargables de iones de litio utilizadas en teléfonos móviles, computadoras portátiles y vehículos eléctricos.",
+    "qr": {
+      "rutaRelativa": "?z=3",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=3",
+      "payload": "3"
+    }
+  },
+  {
+    "numeroAtomico": 4,
+    "simbolo": "Be",
+    "nombre": "Berilio",
+    "masaAtomica": 9.0122,
+    "periodo": 2,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 4,
+      "neutrones": 5,
+      "electronesPorCapa": [
+        2,
+        2
+      ],
+      "configuracionElectronica": "[He] 2s2"
+    },
+    "historia": {
+      "descubridor": "Louis Nicolas Vauquelin",
+      "anio": null
+    },
+    "usoActual": "El berilio es un elemento químico con el símbolo Be y número atómico 4. Se crea mediante nucleosíntesis estelar y es un elemento relativamente raro en el universo. Es un elemento divalente que se encuentra en la naturaleza únicamente combinado con otros elementos en minerales. Uso práctico actual: Se usa en aleaciones con cobre para fabricar resortes y contactos eléctricos que no producen chispas, así como en ventanas de tubos de rayos X y componentes aeroespaciales.",
+    "qr": {
+      "rutaRelativa": "?z=4",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=4",
+      "payload": "4"
+    }
+  },
+  {
+    "numeroAtomico": 5,
+    "simbolo": "B",
+    "nombre": "Boro",
+    "masaAtomica": 10.81,
+    "periodo": 2,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 5,
+      "neutrones": 6,
+      "electronesPorCapa": [
+        2,
+        3
+      ],
+      "configuracionElectronica": "[He] 2s2 2p1"
+    },
+    "historia": {
+      "descubridor": "Joseph Louis Gay-Lussac",
+      "anio": null
+    },
+    "usoActual": "El boro es un elemento químico metaloide con el símbolo B y número atómico 5. Producido íntegramente por espalación de rayos cósmicos y supernovas y no por nucleosíntesis estelar, es un elemento de baja abundancia tanto en el sistema solar como en la corteza terrestre. El boro se concentra en la Tierra debido a la solubilidad en agua de sus compuestos naturales más comunes, los minerales de borato. Uso práctico actual: Se utiliza en la fabricación de vidrio de borosilicato resistente al calor (como Pyrex), fibra de vidrio aislante, detergentes y barras de control en reactores nucleares.",
+    "qr": {
+      "rutaRelativa": "?z=5",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=5",
+      "payload": "5"
+    }
+  },
+  {
+    "numeroAtomico": 6,
+    "simbolo": "C",
+    "nombre": "Carbono",
+    "masaAtomica": 12.011,
+    "periodo": 2,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 6,
+      "neutrones": 6,
+      "electronesPorCapa": [
+        2,
+        4
+      ],
+      "configuracionElectronica": "[He] 2s2 2p2"
+    },
+    "historia": {
+      "descubridor": "Antiguo Egipto",
+      "anio": null
+    },
+    "usoActual": "El carbono (del latín: carbo, \"carbón\") es un elemento químico con el símbolo C y número atómico 6. En la tabla periódica, es el primero (fila 2) de seis elementos en la columna (grupo) 14, los cuales tienen en común la composición de su capa electrónica externa. Es no metálico y tetravalente, disponiendo de cuatro electrones para formar enlaces químicos covalentes. Uso práctico actual: Es la base de todos los combustibles fósiles, plásticos y compuestos orgánicos; en forma de grafito se usa en electrodos y lápices, y como fibra de carbono en estructuras ligeras de aviones y bicicletas.",
+    "qr": {
+      "rutaRelativa": "?z=6",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=6",
+      "payload": "6"
+    }
+  },
+  {
+    "numeroAtomico": 7,
+    "simbolo": "N",
+    "nombre": "Nitrógeno",
+    "masaAtomica": 14.007,
+    "periodo": 2,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 7,
+      "neutrones": 7,
+      "electronesPorCapa": [
+        2,
+        5
+      ],
+      "configuracionElectronica": "[He] 2s2 2p3"
+    },
+    "historia": {
+      "descubridor": "Daniel Rutherford",
+      "anio": null
+    },
+    "usoActual": "El nitrógeno es un elemento químico con el símbolo N y número atómico 7. Es el pnictógeno más ligero y, a temperatura ambiente, es un gas diatómico transparente e inodoro. El nitrógeno es un elemento común en el universo, estimándose en alrededor del séptimo en abundancia total en la Vía Láctea y el sistema solar. Uso práctico actual: Se emplea mayoritariamente para fabricar fertilizantes agrícolas (amoníaco y urea), envasar alimentos en atmósfera modificada para evitar su oxidación y como refrigerante líquido.",
+    "qr": {
+      "rutaRelativa": "?z=7",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=7",
+      "payload": "7"
+    }
+  },
+  {
+    "numeroAtomico": 8,
+    "simbolo": "O",
+    "nombre": "Oxígeno",
+    "masaAtomica": 15.999,
+    "periodo": 2,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 8,
+      "neutrones": 8,
+      "electronesPorCapa": [
+        2,
+        6
+      ],
+      "configuracionElectronica": "[He] 2s2 2p4"
+    },
+    "historia": {
+      "descubridor": "Carl Wilhelm Scheele",
+      "anio": null
+    },
+    "usoActual": "El oxígeno es un elemento químico con el símbolo O y número atómico 8. Es un miembro del grupo de los calcógenos en la tabla periódica y es un no metal altamente reactivo y un agente oxidante que forma fácilmente compuestos (notablemente óxidos) con la mayoría de los elementos. Por masa, el oxígeno es el tercer elemento más abundante en el universo, después del hidrógeno y el helio. Uso práctico actual: Es indispensable en medicina para terapias respiratorias, en la industria siderúrgica para fundir hierro y acero, y como oxidante en propulsores de cohetes.",
+    "qr": {
+      "rutaRelativa": "?z=8",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=8",
+      "payload": "8"
+    }
+  },
+  {
+    "numeroAtomico": 9,
+    "simbolo": "F",
+    "nombre": "Flúor",
+    "masaAtomica": 18.9984,
+    "periodo": 2,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 9,
+      "neutrones": 10,
+      "electronesPorCapa": [
+        2,
+        7
+      ],
+      "configuracionElectronica": "[He] 2s2 2p5"
+    },
+    "historia": {
+      "descubridor": "André-Marie Ampère",
+      "anio": null
+    },
+    "usoActual": "El flúor es un elemento químico con el símbolo F y número atómico 9. Es el halógeno más ligero y existe como un gas diatómico de color amarillo pálido altamente tóxico en condiciones estándar. Al ser el elemento más electronegativo, es extremadamente reactivo: casi todos los demás elementos, incluidos algunos gases nobles, forman compuestos con el flúor. Uso práctico actual: Se utiliza en la producción de fluoruros para pastas dentales (prevención de caries), en la fabricación de polímeros antiadherentes como el teflón y en gases refrigerantes.",
+    "qr": {
+      "rutaRelativa": "?z=9",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=9",
+      "payload": "9"
+    }
+  },
+  {
+    "numeroAtomico": 10,
+    "simbolo": "Ne",
+    "nombre": "Neón",
+    "masaAtomica": 20.1798,
+    "periodo": 2,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 2,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 10,
+      "neutrones": 10,
+      "electronesPorCapa": [
+        2,
+        8
+      ],
+      "configuracionElectronica": "[He] 2s2 2p6"
+    },
+    "historia": {
+      "descubridor": "Morris Travers",
+      "anio": null
+    },
+    "usoActual": "El neón es un elemento químico con el símbolo Ne y número atómico 10. Pertenece al grupo 18 (gases nobles) de la tabla periódica. El neón es un gas monoatómico incoloro, inodoro e inerte en condiciones estándar, con aproximadamente dos tercios de la densidad del aire. Uso práctico actual: Se usa en letreros luminosos publicitarios, indicadores de alto voltaje, láseres de helio-neón y como refrigerante criogénico económico.",
+    "qr": {
+      "rutaRelativa": "?z=10",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=10",
+      "payload": "10"
+    }
+  },
+  {
+    "numeroAtomico": 11,
+    "simbolo": "Na",
+    "nombre": "Sodio",
+    "masaAtomica": 22.9898,
+    "periodo": 3,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 11,
+      "neutrones": 12,
+      "electronesPorCapa": [
+        2,
+        8,
+        1
+      ],
+      "configuracionElectronica": "[Ne] 3s1"
+    },
+    "historia": {
+      "descubridor": "Humphry Davy",
+      "anio": null
+    },
+    "usoActual": "El sodio es un elemento químico con el símbolo Na (del griego antiguo Νάτριο) y número atómico 11. Es un metal blando, de color blanco plateado y altamente reactivo. En la tabla periódica se encuentra en la columna 1 (metales alcalinos) y comparte con los otros seis elementos de esa columna el tener un solo electrón en su capa externa, el cual cede fácilmente, creando un átomo cargado positivamente: un catión. Uso práctico actual: En forma de cloruro de sodio (sal común) se usa para sazonar y conservar alimentos; en la industria se emplea para fabricar jabones, vidrio, papel y en lámparas de alumbrado público.",
+    "qr": {
+      "rutaRelativa": "?z=11",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=11",
+      "payload": "11"
+    }
+  },
+  {
+    "numeroAtomico": 12,
+    "simbolo": "Mg",
+    "nombre": "Magnesio",
+    "masaAtomica": 24.305,
+    "periodo": 3,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 12,
+      "neutrones": 12,
+      "electronesPorCapa": [
+        2,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Ne] 3s2"
+    },
+    "historia": {
+      "descubridor": "Joseph Black",
+      "anio": null
+    },
+    "usoActual": "El magnesio es un elemento químico con el símbolo Mg y número atómico 12. Es un sólido gris brillante que guarda un estrecho parecido físico con los otros cinco elementos de la segunda columna (grupo 2, o metales alcalinotérreos) de la tabla periódica: cada uno tiene la misma configuración electrónica en su capa externa, produciendo una estructura cristalina similar. El magnesio es el noveno elemento más abundante en el universo. Uso práctico actual: Se utiliza en aleaciones ultraligeras para la industria automotriz y aeroespacial, carcasas de dispositivos electrónicos, fuegos artificiales y suplementos nutricionales.",
+    "qr": {
+      "rutaRelativa": "?z=12",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=12",
+      "payload": "12"
+    }
+  },
+  {
+    "numeroAtomico": 13,
+    "simbolo": "Al",
+    "nombre": "Aluminio",
+    "masaAtomica": 26.9815,
+    "periodo": 3,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 13,
+      "neutrones": 14,
+      "electronesPorCapa": [
+        2,
+        8,
+        3
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p1"
+    },
+    "historia": {
+      "descubridor": "Conocido desde la antigüedad",
+      "anio": null
+    },
+    "usoActual": "El aluminio es un elemento químico del grupo del boro con el símbolo Al y número atómico 13. Es un metal dúctil, no magnético, blando y de color blanco plateado. El aluminio es el tercer elemento más abundante (después del oxígeno y el silicio) y el metal más abundante en la corteza terrestre. Uso práctico actual: Se emplea ampliamente en la fabricación de latas de bebidas, papel de aluminio, marcos de ventanas, cables eléctricos y fuselajes de aviones debido a su ligereza y resistencia a la corrosión.",
+    "qr": {
+      "rutaRelativa": "?z=13",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=13",
+      "payload": "13"
+    }
+  },
+  {
+    "numeroAtomico": 14,
+    "simbolo": "Si",
+    "nombre": "Silicio",
+    "masaAtomica": 28.085,
+    "periodo": 3,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 14,
+      "neutrones": 14,
+      "electronesPorCapa": [
+        2,
+        8,
+        4
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p2"
+    },
+    "historia": {
+      "descubridor": "Jöns Jacob Berzelius",
+      "anio": null
+    },
+    "usoActual": "El silicio es un elemento químico con el símbolo Si y número atómico 14. Es un metaloide tetravalente, más reactivo que el germanio, el metaloide situado directamente debajo de él en la tabla. La controversia sobre el carácter del silicio se remonta a su descubrimiento. Uso práctico actual: Es el material semiconductor fundamental para fabricar microchips, transistores y paneles solares fotovoltaicos, además de ser la base de siliconas y vidrios.",
+    "qr": {
+      "rutaRelativa": "?z=14",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=14",
+      "payload": "14"
+    }
+  },
+  {
+    "numeroAtomico": 15,
+    "simbolo": "P",
+    "nombre": "Fósforo",
+    "masaAtomica": 30.9738,
+    "periodo": 3,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 15,
+      "neutrones": 16,
+      "electronesPorCapa": [
+        2,
+        8,
+        5
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p3"
+    },
+    "historia": {
+      "descubridor": "Hennig Brand",
+      "anio": null
+    },
+    "usoActual": "El fósforo es un elemento químico con el símbolo P y número atómico 15. Como elemento, el fósforo existe en dos formas principales —fósforo blanco y fósforo rojo—, pero debido a su alta reactividad, nunca se encuentra como elemento libre en la Tierra. En cambio, los minerales que contienen fósforo están casi siempre presentes en su estado de máxima oxidación, como rocas de fosfato inorgánico. Uso práctico actual: Se utiliza principalmente en la elaboración de fertilizantes agrícolas (fosfatos), detergentes, cerillas (fósforos) y en la producción de acero.",
+    "qr": {
+      "rutaRelativa": "?z=15",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=15",
+      "payload": "15"
+    }
+  },
+  {
+    "numeroAtomico": 16,
+    "simbolo": "S",
+    "nombre": "Azufre",
+    "masaAtomica": 32.06,
+    "periodo": 3,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 16,
+      "neutrones": 16,
+      "electronesPorCapa": [
+        2,
+        8,
+        6
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p4"
+    },
+    "historia": {
+      "descubridor": "Antigua China",
+      "anio": null
+    },
+    "usoActual": "El azufre es un elemento químico con el símbolo S y número atómico 16. Es un no metal multivalente y abundante. En condiciones normales, los átomos de azufre forman moléculas octatómicas cíclicas con la fórmula química S8. Uso práctico actual: Se emplea para producir ácido sulfúrico (un químico industrial esencial), vulcanizar el caucho de los neumáticos y fabricar fertilizantes y fungicidas.",
+    "qr": {
+      "rutaRelativa": "?z=16",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=16",
+      "payload": "16"
+    }
+  },
+  {
+    "numeroAtomico": 17,
+    "simbolo": "Cl",
+    "nombre": "Cloro",
+    "masaAtomica": 35.45,
+    "periodo": 3,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 17,
+      "neutrones": 18,
+      "electronesPorCapa": [
+        2,
+        8,
+        7
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p5"
+    },
+    "historia": {
+      "descubridor": "Carl Wilhelm Scheele",
+      "anio": null
+    },
+    "usoActual": "El cloro es un elemento químico con el símbolo Cl y número atómico 17. También tiene una masa atómica relativa de 35,5. El cloro pertenece al grupo de los halógenos (17) y es el segundo halógeno más ligero después del flúor. Uso práctico actual: Se utiliza para potabilizar el agua y desinfectar piscinas, fabricar plásticos como el PVC y producir blanqueadores domésticos e industriales.",
+    "qr": {
+      "rutaRelativa": "?z=17",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=17",
+      "payload": "17"
+    }
+  },
+  {
+    "numeroAtomico": 18,
+    "simbolo": "Ar",
+    "nombre": "Argón",
+    "masaAtomica": 39.9481,
+    "periodo": 3,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 3,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 18,
+      "neutrones": 22,
+      "electronesPorCapa": [
+        2,
+        8,
+        8
+      ],
+      "configuracionElectronica": "[Ne] 3s2 3p6"
+    },
+    "historia": {
+      "descubridor": "Lord Rayleigh",
+      "anio": null
+    },
+    "usoActual": "El argón es un elemento químico con el símbolo Ar y número atómico 18. Pertenece al grupo 18 de la tabla periódica y es un gas noble. El argón es el tercer gas más común en la atmósfera terrestre, con un 0,934 % (9340 ppmv), lo que lo hace más del doble de abundante que el siguiente gas atmosférico más común, el vapor de agua (que promedia alrededor de 4000 ppmv, pero varía mucho), 23 veces más abundante que el siguiente gas atmosférico no condensable más común, el dióxido de carbono (400 ppmv), y más de 500 veces más abundante que el siguiente gas noble más común, el neón (18 ppmv). Uso práctico actual: Se emplea como gas de relleno inerte en bombillas incandescentes, ventanas de doble acristalamiento aislante y como gas protector en procesos de soldadura industrial.",
+    "qr": {
+      "rutaRelativa": "?z=18",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=18",
+      "payload": "18"
+    }
+  },
+  {
+    "numeroAtomico": 19,
+    "simbolo": "K",
+    "nombre": "Potasio",
+    "masaAtomica": 39.0983,
+    "periodo": 4,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 19,
+      "neutrones": 20,
+      "electronesPorCapa": [
+        2,
+        8,
+        8,
+        1
+      ],
+      "configuracionElectronica": "[Ar] 4s1"
+    },
+    "historia": {
+      "descubridor": "Humphry Davy",
+      "anio": null
+    },
+    "usoActual": "El potasio es un elemento químico con el símbolo K (derivado del neolatín kalium) y número atómico 19. Se aisló por primera vez de la potasa, las cenizas de las plantas, de donde deriva su nombre. En la tabla periódica, el potasio es uno de los siete elementos de la columna (grupo) 1 (metales alcalinos): todos tienen un único electrón de valencia en su capa electrónica externa, que ceden fácilmente para crear un átomo con carga positiva (un catión) y combinarse con aniones para formar sales. Uso práctico actual: Se utiliza casi en su totalidad en la fabricación de fertilizantes agrícolas (potasa) esenciales para el crecimiento de los cultivos, así como en jabones líquidos y vidrio.",
+    "qr": {
+      "rutaRelativa": "?z=19",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=19",
+      "payload": "19"
+    }
+  },
+  {
+    "numeroAtomico": 20,
+    "simbolo": "Ca",
+    "nombre": "Calcio",
+    "masaAtomica": 40.0784,
+    "periodo": 4,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 20,
+      "neutrones": 20,
+      "electronesPorCapa": [
+        2,
+        8,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 4s2"
+    },
+    "historia": {
+      "descubridor": "Humphry Davy",
+      "anio": null
+    },
+    "usoActual": "El calcio es un elemento químico con el símbolo Ca y número atómico 20. El calcio es un metal alcalinotérreo gris blando, el quinto elemento más abundante por masa en la corteza terrestre. El ion Ca2+ es también el quinto ion disuelto más abundante en el agua de mar tanto por molaridad como por masa, después del sodio, el cloruro, el magnesio y el sulfato. Uso práctico actual: Como componente del cemento y la cal se usa masivamente en la construcción; también se emplea en la refinación de metales y en suplementos para la salud ósea.",
+    "qr": {
+      "rutaRelativa": "?z=20",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=20",
+      "payload": "20"
+    }
+  },
+  {
+    "numeroAtomico": 21,
+    "simbolo": "Sc",
+    "nombre": "Escandio",
+    "masaAtomica": 44.9559,
+    "periodo": 4,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 3
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 21,
+      "neutrones": 24,
+      "electronesPorCapa": [
+        2,
+        8,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d1 4s2"
+    },
+    "historia": {
+      "descubridor": "Lars Fredrik Nilson",
+      "anio": null
+    },
+    "usoActual": "El escandio es un elemento químico con el símbolo Sc y número atómico 21. Es un elemento metálico del bloque d de color blanco plateado que históricamente se ha clasificado a veces como un elemento de tierras raras, junto con el itrio y los lantanoides. Fue descubierto en 1879 mediante el análisis espectral de los minerales euxenita y gadolinita procedentes de Escandinavia. Uso práctico actual: Se utiliza en aleaciones de aluminio y escandio para fabricar componentes aeroespaciales de alto rendimiento y equipamiento deportivo ligero, además de lámparas de halogenuros metálicos.",
+    "qr": {
+      "rutaRelativa": "?z=21",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=21",
+      "payload": "21"
+    }
+  },
+  {
+    "numeroAtomico": 22,
+    "simbolo": "Ti",
+    "nombre": "Titanio",
+    "masaAtomica": 47.8671,
+    "periodo": 4,
+    "grupo": 4,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 22,
+      "neutrones": 26,
+      "electronesPorCapa": [
+        2,
+        8,
+        10,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d2 4s2"
+    },
+    "historia": {
+      "descubridor": "William Gregor",
+      "anio": null
+    },
+    "usoActual": "El titanio es un elemento químico con el símbolo Ti y número atómico 22. Es un metal de transición lustroso de color plateado, baja densidad y alta resistencia. Es altamente resistente a la corrosión en agua de mar, agua regia y cloro. Uso práctico actual: Debido a su alta resistencia y biocompatibilidad, se utiliza en implantes médicos (prótesis articulares y dentales), estructuras de aviones y pigmentos blancos (dióxido de titanio) en pinturas.",
+    "qr": {
+      "rutaRelativa": "?z=22",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=22",
+      "payload": "22"
+    }
+  },
+  {
+    "numeroAtomico": 23,
+    "simbolo": "V",
+    "nombre": "Vanadio",
+    "masaAtomica": 50.9415,
+    "periodo": 4,
+    "grupo": 5,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 23,
+      "neutrones": 28,
+      "electronesPorCapa": [
+        2,
+        8,
+        11,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d3 4s2"
+    },
+    "historia": {
+      "descubridor": "Andrés Manuel del Río",
+      "anio": null
+    },
+    "usoActual": "El vanadio es un elemento químico con el símbolo V y número atómico 23. Es un metal de transición duro, gris plateado, dúctil y maleable. El elemento se encuentra únicamente en forma químicamente combinada en la naturaleza, pero una vez aislado artificialmente, la formación de una capa de óxido estabiliza en cierta medida el metal libre frente a una mayor oxidación. Uso práctico actual: Se añade al acero para producir aleaciones de vanadio-acero extremadamente resistentes utilizadas en herramientas, ejes de vehículos, engranajes y blindajes.",
+    "qr": {
+      "rutaRelativa": "?z=23",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=23",
+      "payload": "23"
+    }
+  },
+  {
+    "numeroAtomico": 24,
+    "simbolo": "Cr",
+    "nombre": "Cromo",
+    "masaAtomica": 51.9962,
+    "periodo": 4,
+    "grupo": 6,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 24,
+      "neutrones": 28,
+      "electronesPorCapa": [
+        2,
+        8,
+        13,
+        1
+      ],
+      "configuracionElectronica": "[Ar] 3d5 4s1"
+    },
+    "historia": {
+      "descubridor": "Louis Nicolas Vauquelin",
+      "anio": null
+    },
+    "usoActual": "El cromo es un elemento químico con el símbolo Cr y número atómico 24. Es el primer elemento del grupo 6. Es un metal gris acero, lustroso, duro y quebradizo que admite un gran pulido, resiste el deslustre y tiene un alto punto de fusión. Uso práctico actual: Se emplea para fabricar acero inoxidable, dar recubrimientos brillantes y anticorrosivos (cromado) a piezas metálicas y en pigmentos para pinturas.",
+    "qr": {
+      "rutaRelativa": "?z=24",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=24",
+      "payload": "24"
+    }
+  },
+  {
+    "numeroAtomico": 25,
+    "simbolo": "Mn",
+    "nombre": "Manganeso",
+    "masaAtomica": 54.938,
+    "periodo": 4,
+    "grupo": 7,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 25,
+      "neutrones": 30,
+      "electronesPorCapa": [
+        2,
+        8,
+        13,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d5 4s2"
+    },
+    "historia": {
+      "descubridor": "Torbern Olof Bergman",
+      "anio": null
+    },
+    "usoActual": "El manganeso es un elemento químico con el símbolo Mn y número atómico 25. No se encuentra como elemento libre en la naturaleza; suele hallarse combinado con hierro y en muchos minerales. El manganeso es un metal con importantes usos industriales en aleaciones metálicas, particularmente en aceros inoxidables. Uso práctico actual: Es un aditivo esencial en la producción de acero para mejorar su dureza y resistencia al desgaste, y también se utiliza en baterías alcalinas.",
+    "qr": {
+      "rutaRelativa": "?z=25",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=25",
+      "payload": "25"
+    }
+  },
+  {
+    "numeroAtomico": 26,
+    "simbolo": "Fe",
+    "nombre": "Hierro",
+    "masaAtomica": 55.8452,
+    "periodo": 4,
+    "grupo": 8,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 26,
+      "neutrones": 30,
+      "electronesPorCapa": [
+        2,
+        8,
+        14,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d6 4s2"
+    },
+    "historia": {
+      "descubridor": "5000 a. C.",
+      "anio": null
+    },
+    "usoActual": "El hierro es un elemento químico con el símbolo Fe (del latín: ferrum) y número atómico 26. Es un metal de la primera serie de transición. Por masa, es el elemento más común en la Tierra, formando gran parte del núcleo externo e interno del planeta. Uso práctico actual: Es el metal más utilizado del mundo; en forma de acero constituye la estructura de edificios, puentes, automóviles, barcos, maquinaria y electrodomésticos.",
+    "qr": {
+      "rutaRelativa": "?z=26",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=26",
+      "payload": "26"
+    }
+  },
+  {
+    "numeroAtomico": 27,
+    "simbolo": "Co",
+    "nombre": "Cobalto",
+    "masaAtomica": 58.9332,
+    "periodo": 4,
+    "grupo": 9,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 27,
+      "neutrones": 32,
+      "electronesPorCapa": [
+        2,
+        8,
+        15,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d7 4s2"
+    },
+    "historia": {
+      "descubridor": "Georg Brandt",
+      "anio": null
+    },
+    "usoActual": "El cobalto es un elemento químico con el símbolo Co y número atómico 27. Al igual que el níquel, el cobalto en la corteza terrestre se encuentra únicamente en forma químicamente combinada, salvo pequeños depósitos hallados en aleaciones de hierro meteórico natural. El elemento libre, producido mediante fundición reductora, es un metal duro, lustroso y de color gris plateado. Uso práctico actual: Se utiliza en los cátodos de baterías recargables de iones de litio, en superaleaciones para turbinas de aviones y en imanes permanentes de alta potencia.",
+    "qr": {
+      "rutaRelativa": "?z=27",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=27",
+      "payload": "27"
+    }
+  },
+  {
+    "numeroAtomico": 28,
+    "simbolo": "Ni",
+    "nombre": "Níquel",
+    "masaAtomica": 58.6934,
+    "periodo": 4,
+    "grupo": 10,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 28,
+      "neutrones": 31,
+      "electronesPorCapa": [
+        2,
+        8,
+        16,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d8 4s2"
+    },
+    "historia": {
+      "descubridor": "Axel Fredrik Cronstedt",
+      "anio": null
+    },
+    "usoActual": "El níquel es un elemento químico con el símbolo Ni y número atómico 28. Es un metal lustroso de color blanco plateado con un ligero tinte dorado. El níquel pertenece a los metales de transición y es duro y dúctil. Uso práctico actual: Se emplea principalmente en la fabricación de acero inoxidable, monedas, baterías recargables y recubrimientos metálicos resistentes a la corrosión.",
+    "qr": {
+      "rutaRelativa": "?z=28",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=28",
+      "payload": "28"
+    }
+  },
+  {
+    "numeroAtomico": 29,
+    "simbolo": "Cu",
+    "nombre": "Cobre",
+    "masaAtomica": 63.5463,
+    "periodo": 4,
+    "grupo": 11,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 29,
+      "neutrones": 35,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        1
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s1"
+    },
+    "historia": {
+      "descubridor": "Oriente Medio",
+      "anio": null
+    },
+    "usoActual": "El cobre es un elemento químico con el símbolo Cu (del latín: cuprum) y número atómico 29. Es un metal blando, maleable y dúctil con una conductividad térmica y eléctrica muy alta. Una superficie recién expuesta de cobre puro tiene un color naranja rojizo. Uso práctico actual: Gracias a su excelente conductividad eléctrica y térmica, se usa masivamente en cables eléctricos, motores, tuberías de fontanería y circuitos electrónicos.",
+    "qr": {
+      "rutaRelativa": "?z=29",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=29",
+      "payload": "29"
+    }
+  },
+  {
+    "numeroAtomico": 30,
+    "simbolo": "Zn",
+    "nombre": "Zinc",
+    "masaAtomica": 65.382,
+    "periodo": 4,
+    "grupo": 12,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 30,
+      "neutrones": 35,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        2
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2"
+    },
+    "historia": {
+      "descubridor": "India",
+      "anio": null
+    },
+    "usoActual": "El zinc, en el comercio también llamado peltre o spelter, es un elemento químico con el símbolo Zn y número atómico 30. Es el primer elemento del grupo 12 de la tabla periódica. En algunos aspectos, el zinc es químicamente similar al magnesio: su ion tiene un tamaño similar y su único estado de oxidación común es +2. Uso práctico actual: Se utiliza principalmente para galvanizar el acero y protegerlo contra la corrosión, fabricar latón (aleación con cobre) y en pilas alcalinas y protectores solares.",
+    "qr": {
+      "rutaRelativa": "?z=30",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=30",
+      "payload": "30"
+    }
+  },
+  {
+    "numeroAtomico": 31,
+    "simbolo": "Ga",
+    "nombre": "Galio",
+    "masaAtomica": 69.7231,
+    "periodo": 4,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 31,
+      "neutrones": 39,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        3
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p1"
+    },
+    "historia": {
+      "descubridor": "Lecoq de Boisbaudran",
+      "anio": null
+    },
+    "usoActual": "El galio es un elemento químico con el símbolo Ga y número atómico 31. El galio elemental no se encuentra en forma libre en la naturaleza, sino como compuestos de galio(III) presentes en cantidades traza en minerales de zinc y en la bauxita. El galio es un metal blando y plateado; el galio elemental es un sólido quebradizo a bajas temperaturas y se funde a 29,76 °C (85,57 °F) (ligeramente por encima de la temperatura ambiente). Uso práctico actual: En forma de arseniuro de galio y nitruro de galio se emplea en diodos emisores de luz (LED), semiconductores de alta velocidad y circuitos integrados de teléfonos inteligentes.",
+    "qr": {
+      "rutaRelativa": "?z=31",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=31",
+      "payload": "31"
+    }
+  },
+  {
+    "numeroAtomico": 32,
+    "simbolo": "Ge",
+    "nombre": "Germanio",
+    "masaAtomica": 72.6308,
+    "periodo": 4,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 32,
+      "neutrones": 41,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        4
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p2"
+    },
+    "historia": {
+      "descubridor": "Clemens Winkler",
+      "anio": null
+    },
+    "usoActual": "El germanio es un elemento químico con el símbolo Ge y número atómico 32. Es un metaloide lustroso, duro y de color blanco grisáceo del grupo del carbono, químicamente similar a sus vecinos de grupo, el estaño y el silicio. El germanio purificado es un semiconductor, con una apariencia muy similar al silicio elemental. Uso práctico actual: Se utiliza en cables de fibra óptica, lentes de visión nocturna infrarroja, celdas solares espaciales y electrónica de alta frecuencia.",
+    "qr": {
+      "rutaRelativa": "?z=32",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=32",
+      "payload": "32"
+    }
+  },
+  {
+    "numeroAtomico": 33,
+    "simbolo": "As",
+    "nombre": "Arsénico",
+    "masaAtomica": 74.9216,
+    "periodo": 4,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 33,
+      "neutrones": 42,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        5
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p3"
+    },
+    "historia": {
+      "descubridor": "Edad del Bronce",
+      "anio": null
+    },
+    "usoActual": "El arsénico es un elemento químico con el símbolo As y número atómico 33. El arsénico se encuentra en muchos minerales, generalmente junto con azufre y metales, y también como cristal elemental puro. El arsénico es un metaloide. Uso práctico actual: Se emplea en semiconductores como el arseniuro de galio para dispositivos electrónicos y láseres, así como en aleaciones de plomo para baterías automotrices.",
+    "qr": {
+      "rutaRelativa": "?z=33",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=33",
+      "payload": "33"
+    }
+  },
+  {
+    "numeroAtomico": 34,
+    "simbolo": "Se",
+    "nombre": "Selenio",
+    "masaAtomica": 78.9718,
+    "periodo": 4,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 34,
+      "neutrones": 45,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        6
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p4"
+    },
+    "historia": {
+      "descubridor": "Jöns Jakob Berzelius",
+      "anio": null
+    },
+    "usoActual": "El selenio es un elemento químico con el símbolo Se y número atómico 34. Es un no metal con propiedades intermedias entre las de los elementos calcógenos adyacentes en su columna de la tabla periódica, el azufre y el telurio. Rara vez se encuentra en estado elemental en la naturaleza o como compuestos minerales puros. Uso práctico actual: Se utiliza en la fabricación de vidrio para decolorarlo o teñirlo de rojo, en paneles solares de película delgada y como ingrediente activo en champús anticaspa.",
+    "qr": {
+      "rutaRelativa": "?z=34",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=34",
+      "payload": "34"
+    }
+  },
+  {
+    "numeroAtomico": 35,
+    "simbolo": "Br",
+    "nombre": "Bromo",
+    "masaAtomica": 79.904,
+    "periodo": 4,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Líquido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 35,
+      "neutrones": 45,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        7
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p5"
+    },
+    "historia": {
+      "descubridor": "Antoine Jérôme Balard",
+      "anio": null
+    },
+    "usoActual": "El bromo (del griego antiguo: βρῶμος, brómos, que significa \"hedor\") es un elemento químico con el símbolo Br y número atómico 35. Es un halógeno. El elemento fue aislado de forma independiente por dos químicos, Carl Jacob Löwig y Antoine Jérôme Balard, en 1825-1826. Uso práctico actual: Se emplea en compuestos retardantes de llama para plásticos y textiles, en productos químicos para el tratamiento de aguas de piscinas y en fluidos de perforación petrolera.",
+    "qr": {
+      "rutaRelativa": "?z=35",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=35",
+      "payload": "35"
+    }
+  },
+  {
+    "numeroAtomico": 36,
+    "simbolo": "Kr",
+    "nombre": "Kriptón",
+    "masaAtomica": 83.7982,
+    "periodo": 4,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 4,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 36,
+      "neutrones": 48,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        8
+      ],
+      "configuracionElectronica": "[Ar] 3d10 4s2 4p6"
+    },
+    "historia": {
+      "descubridor": "William Ramsay",
+      "anio": null
+    },
+    "usoActual": "El kriptón (del griego: κρυπτός kryptos, \"el oculto\") es un elemento químico con el símbolo Kr y número atómico 36. Es miembro de los elementos del grupo 18 (gases nobles). Gas noble incoloro, inodoro e insípido, el kriptón se encuentra en cantidades traza en la atmósfera, se aísla mediante destilación fraccionada de aire licuado y se utiliza a menudo junto con otros gases raros en lámparas fluorescentes. Uso práctico actual: Se utiliza en lámparas fluorescentes de bajo consumo, flashes fotográficos de alta velocidad y ventanas aislantes de alto rendimiento.",
+    "qr": {
+      "rutaRelativa": "?z=36",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=36",
+      "payload": "36"
+    }
+  },
+  {
+    "numeroAtomico": 37,
+    "simbolo": "Rb",
+    "nombre": "Rubidio",
+    "masaAtomica": 85.4678,
+    "periodo": 5,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 37,
+      "neutrones": 48,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        8,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 5s1"
+    },
+    "historia": {
+      "descubridor": "Robert Bunsen",
+      "anio": null
+    },
+    "usoActual": "El rubidio es un elemento químico con el símbolo Rb y número atómico 37. El rubidio es un elemento metálico blando de color blanco plateado del grupo de los metales alcalinos, con una masa atómica de 85,4678. El rubidio elemental es altamente reactivo, con propiedades similares a las de otros metales alcalinos, como una oxidación muy rápida en el aire. Uso práctico actual: Se emplea en relojes atómicos de alta precisión, celdas fotoeléctricas, vidrios especiales y en investigaciones de física cuántica.",
+    "qr": {
+      "rutaRelativa": "?z=37",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=37",
+      "payload": "37"
+    }
+  },
+  {
+    "numeroAtomico": 38,
+    "simbolo": "Sr",
+    "nombre": "Estroncio",
+    "masaAtomica": 87.621,
+    "periodo": 5,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 38,
+      "neutrones": 50,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Kr] 5s2"
+    },
+    "historia": {
+      "descubridor": "William Cruickshank (químico)",
+      "anio": null
+    },
+    "usoActual": "El estroncio es un elemento químico con el símbolo Sr y número atómico 38. Metal alcalinotérreo, el estroncio es un elemento metálico blando de color blanco plateado o amarillento que es altamente reactivo químicamente. El metal se vuelve amarillo cuando se expone al aire. Uso práctico actual: Se utiliza para dar el color rojo brillante en fuegos artificiales y bengalas de señalización, así como en imanes de ferrita y pastas dentales para dientes sensibles.",
+    "qr": {
+      "rutaRelativa": "?z=38",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=38",
+      "payload": "38"
+    }
+  },
+  {
+    "numeroAtomico": 39,
+    "simbolo": "Y",
+    "nombre": "Itrio",
+    "masaAtomica": 88.9058,
+    "periodo": 5,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 3
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 39,
+      "neutrones": 50,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Kr] 4d1 5s2"
+    },
+    "historia": {
+      "descubridor": "Johan Gadolin",
+      "anio": null
+    },
+    "usoActual": "El itrio es un elemento químico con el símbolo Y y número atómico 39. Es un metal de transición metálico plateado químicamente similar a los lantánidos y a menudo se ha clasificado como un \"elemento de tierras raras\". El itrio casi siempre se encuentra combinado con los lantánidos en minerales de tierras raras y nunca se halla en la naturaleza como elemento libre. Uso práctico actual: Se emplea en fósforos para iluminación LED, láseres de estado sólido (como Nd:YAG) para cirugía e industria, y en cerámicas superconductoras.",
+    "qr": {
+      "rutaRelativa": "?z=39",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=39",
+      "payload": "39"
+    }
+  },
+  {
+    "numeroAtomico": 40,
+    "simbolo": "Zr",
+    "nombre": "Circonio",
+    "masaAtomica": 91.2242,
+    "periodo": 5,
+    "grupo": 4,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 40,
+      "neutrones": 51,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        10,
+        2
+      ],
+      "configuracionElectronica": "[Kr] 4d2 5s2"
+    },
+    "historia": {
+      "descubridor": "Martin Heinrich Klaproth",
+      "anio": null
+    },
+    "usoActual": "El circonio es un elemento químico con el símbolo Zr y número atómico 40. El nombre del circonio proviene del nombre del mineral circón, la fuente más importante de circonio. La palabra circón proviene de la palabra persa zargun (زرگون), que significa \"de color dorado\". Uso práctico actual: Se utiliza en el revestimiento de barras de combustible de reactores nucleares por su baja absorción de neutrones, y en cerámicas refractarias y prótesis dentales de circonia.",
+    "qr": {
+      "rutaRelativa": "?z=40",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=40",
+      "payload": "40"
+    }
+  },
+  {
+    "numeroAtomico": 41,
+    "simbolo": "Nb",
+    "nombre": "Niobio",
+    "masaAtomica": 92.9064,
+    "periodo": 5,
+    "grupo": 5,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 41,
+      "neutrones": 52,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        12,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 4d4 5s1"
+    },
+    "historia": {
+      "descubridor": "Charles Hatchett",
+      "anio": null
+    },
+    "usoActual": "El niobio, anteriormente columbio, es un elemento químico con el símbolo Nb (antes Cb) y número atómico 41. Es un metal de transición blando, gris y dúctil, que se encuentra a menudo en el mineral pirocloro, la principal fuente comercial de niobio, y en la columbita. El nombre proviene de la mitología griega: Níobe, hija de Tántalo, ya que es muy similar al tántalo. Uso práctico actual: Se añade en pequeñas cantidades al acero para aumentar su resistencia en gasoductos y carrocerías, y se usa en imanes superconductores de resonadores magnéticos.",
+    "qr": {
+      "rutaRelativa": "?z=41",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=41",
+      "payload": "41"
+    }
+  },
+  {
+    "numeroAtomico": 42,
+    "simbolo": "Mo",
+    "nombre": "Molibdeno",
+    "masaAtomica": 95.951,
+    "periodo": 5,
+    "grupo": 6,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 42,
+      "neutrones": 54,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        13,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 4d5 5s1"
+    },
+    "historia": {
+      "descubridor": "Carl Wilhelm Scheele",
+      "anio": null
+    },
+    "usoActual": "El molibdeno es un elemento químico con el símbolo Mo y número atómico 42. El nombre proviene del neolatín molybdaenum, del griego antiguo Μόλυβδος molybdos, que significa plomo, ya que sus minerales se confundían con los minerales de plomo. Los minerales de molibdeno se han conocido a lo largo de la historia, pero el elemento fue descubierto (en el sentido de diferenciarlo como una nueva entidad de las sales minerales de otros metales) en 1778 por Carl Wilhelm Scheele. Uso práctico actual: Se utiliza en aleaciones de acero de alta resistencia para herramientas y piezas de motores que soportan altas temperaturas, así como en lubricantes industriales.",
+    "qr": {
+      "rutaRelativa": "?z=42",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=42",
+      "payload": "42"
+    }
+  },
+  {
+    "numeroAtomico": 43,
+    "simbolo": "Tc",
+    "nombre": "Tecnecio",
+    "masaAtomica": 98,
+    "periodo": 5,
+    "grupo": 7,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 43,
+      "neutrones": 55,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        13,
+        2
+      ],
+      "configuracionElectronica": "[Kr] 4d5 5s2"
+    },
+    "historia": {
+      "descubridor": "Emilio Segrè",
+      "anio": null
+    },
+    "usoActual": "El tecnecio es un elemento químico con el símbolo Tc y número atómico 43. Es el elemento con el número atómico más bajo en la tabla periódica que no tiene isótopos estables: todas sus formas son radiactivas. Casi todo el tecnecio se produce sintéticamente y solo se encuentran cantidades diminutas en la naturaleza. Uso práctico actual: Su isótopo radiactivo tecnecio-99m es el radiofármaco más utilizado en medicina nuclear para realizar gammagrafías y diagnósticos por imagen.",
+    "qr": {
+      "rutaRelativa": "?z=43",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=43",
+      "payload": "43"
+    }
+  },
+  {
+    "numeroAtomico": 44,
+    "simbolo": "Ru",
+    "nombre": "Rutenio",
+    "masaAtomica": 101.072,
+    "periodo": 5,
+    "grupo": 8,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 44,
+      "neutrones": 57,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        15,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 4d7 5s1"
+    },
+    "historia": {
+      "descubridor": "Karl Ernst Claus",
+      "anio": null
+    },
+    "usoActual": "El rutenio es un elemento químico con el símbolo Ru y número atómico 44. Es un metal de transición raro perteneciente al grupo del platino en la tabla periódica. Al igual que los otros metales del grupo del platino, el rutenio es inerte frente a la mayoría de los demás productos químicos. Uso práctico actual: Se emplea como catalizador en la industria química, en contactos eléctricos resistentes al desgaste y en recubrimientos de discos duros.",
+    "qr": {
+      "rutaRelativa": "?z=44",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=44",
+      "payload": "44"
+    }
+  },
+  {
+    "numeroAtomico": 45,
+    "simbolo": "Rh",
+    "nombre": "Rodio",
+    "masaAtomica": 102.9055,
+    "periodo": 5,
+    "grupo": 9,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 45,
+      "neutrones": 58,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        16,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 4d8 5s1"
+    },
+    "historia": {
+      "descubridor": "William Hyde Wollaston",
+      "anio": null
+    },
+    "usoActual": "El rodio es un elemento químico con el símbolo Rh y número atómico 45. Es un metal de transición raro, de color blanco plateado, duro y químicamente inerte. Es miembro del grupo del platino. Uso práctico actual: Su principal aplicación es en los convertidores catalíticos de los automóviles para reducir emisiones tóxicas, además de usarse en joyería para dar brillo al oro blanco.",
+    "qr": {
+      "rutaRelativa": "?z=45",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=45",
+      "payload": "45"
+    }
+  },
+  {
+    "numeroAtomico": 46,
+    "simbolo": "Pd",
+    "nombre": "Paladio",
+    "masaAtomica": 106.421,
+    "periodo": 5,
+    "grupo": 10,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 46,
+      "neutrones": 60,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18
+      ],
+      "configuracionElectronica": "[Kr] 4d10"
+    },
+    "historia": {
+      "descubridor": "William Hyde Wollaston",
+      "anio": null
+    },
+    "usoActual": "El paladio es un elemento químico con el símbolo Pd y número atómico 46. Es un metal raro y lustroso de color blanco plateado descubierto en 1803 por William Hyde Wollaston. Lo nombró así por el asteroide Palas, que a su vez recibió su nombre del epíteto de la diosa griega Atenea, adquirido por ella cuando dio muerte a Palas. Uso práctico actual: Se utiliza mayoritariamente en convertidores catalíticos de vehículos de gasolina, en electrónica de precisión, odontología y joyería.",
+    "qr": {
+      "rutaRelativa": "?z=46",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=46",
+      "payload": "46"
+    }
+  },
+  {
+    "numeroAtomico": 47,
+    "simbolo": "Ag",
+    "nombre": "Plata",
+    "masaAtomica": 107.8682,
+    "periodo": 5,
+    "grupo": 11,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 47,
+      "neutrones": 61,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        1
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s1"
+    },
+    "historia": {
+      "descubridor": "Desconocido, antes del 5000 a. C.",
+      "anio": null
+    },
+    "usoActual": "La plata es un elemento químico con el símbolo Ag (del griego: άργυρος árguros, y del latín: argentum, ambos de la raíz indoeuropea *h₂erǵ- para \"gris\" o \"brillante\") y número atómico 47. Metal de transición blando, blanco y lustroso, posee la mayor conductividad eléctrica, conductividad térmica y reflectividad de cualquier metal. El metal se encuentra en la naturaleza en su forma pura y libre (plata nativa), como una aleación con oro y otros metales, y en minerales como la argentita y la clorargirita. Uso práctico actual: Se emplea en contactos eléctricos y electrónicos, paneles solares, joyería, cubertería, espejos de alta reflectividad y apósitos antimicrobianos.",
+    "qr": {
+      "rutaRelativa": "?z=47",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=47",
+      "payload": "47"
+    }
+  },
+  {
+    "numeroAtomico": 48,
+    "simbolo": "Cd",
+    "nombre": "Cadmio",
+    "masaAtomica": 112.4144,
+    "periodo": 5,
+    "grupo": 12,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 48,
+      "neutrones": 64,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        2
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2"
+    },
+    "historia": {
+      "descubridor": "Karl Samuel Leberecht Hermann",
+      "anio": null
+    },
+    "usoActual": "El cadmio es un elemento químico con el símbolo Cd y número atómico 48. Este metal blando de color blanco azulado es químicamente similar a los otros dos metales estables del grupo 12, el zinc y el mercurio. Al igual que el zinc, prefiere el estado de oxidación +2 en la mayoría de sus compuestos y, al igual que el mercurio, muestra un punto de fusión bajo en comparación con los metales de transición. Uso práctico actual: Se utiliza en baterías recargables de níquel-cadmio (NiCd), pigmentos amarillos y rojos para plásticos y recubrimientos anticorrosivos.",
+    "qr": {
+      "rutaRelativa": "?z=48",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=48",
+      "payload": "48"
+    }
+  },
+  {
+    "numeroAtomico": 49,
+    "simbolo": "In",
+    "nombre": "Indio",
+    "masaAtomica": 114.8181,
+    "periodo": 5,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 49,
+      "neutrones": 66,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        3
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p1"
+    },
+    "historia": {
+      "descubridor": "Ferdinand Reich",
+      "anio": null
+    },
+    "usoActual": "El indio es un elemento químico con el símbolo In y número atómico 49. Es un elemento metálico postransicional que es raro en la corteza terrestre. El metal es muy blando, maleable y fácilmente fusible, con un punto de fusión más alto que el sodio, pero más bajo que el litio o el estaño. Uso práctico actual: En forma de óxido de indio y estaño (ITO) es indispensable para fabricar las pantallas táctiles, televisores LCD y pantallas OLED.",
+    "qr": {
+      "rutaRelativa": "?z=49",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=49",
+      "payload": "49"
+    }
+  },
+  {
+    "numeroAtomico": 50,
+    "simbolo": "Sn",
+    "nombre": "Estaño",
+    "masaAtomica": 118.7107,
+    "periodo": 5,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 50,
+      "neutrones": 69,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        4
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p2"
+    },
+    "historia": {
+      "descubridor": "Desconocido, antes del 3500 a. C.",
+      "anio": null
+    },
+    "usoActual": "El estaño es un elemento químico con el símbolo Sn (del latín: stannum) y número atómico 50. Es un metal del grupo principal en el grupo 14 de la tabla periódica. El estaño muestra similitud química con sus dos elementos vecinos del grupo 14, el germanio y el plomo, y tiene dos estados de oxidación posibles: +2 y el ligeramente más estable +4. Uso práctico actual: Se emplea en soldaduras electrónicas sin plomo, en el recubrimiento de latas de conserva (hojalata) y en aleaciones como el bronce.",
+    "qr": {
+      "rutaRelativa": "?z=50",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=50",
+      "payload": "50"
+    }
+  },
+  {
+    "numeroAtomico": 51,
+    "simbolo": "Sb",
+    "nombre": "Antimonio",
+    "masaAtomica": 121.7601,
+    "periodo": 5,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 51,
+      "neutrones": 71,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        5
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p3"
+    },
+    "historia": {
+      "descubridor": "Desconocido, antes del 3000 a. C.",
+      "anio": null
+    },
+    "usoActual": "El antimonio es un elemento químico con el símbolo Sb (del latín: stibium) y número atómico 51. Metaloide gris lustroso, se encuentra en la naturaleza principalmente como el mineral sulfuro estibina (Sb2S3). Los compuestos de antimonio se conocen desde la antigüedad y se utilizaban como cosméticos; el antimonio metálico también era conocido, pero fue identificado erróneamente como plomo tras su descubrimiento. Uso práctico actual: Se utiliza principalmente en compuestos retardantes de llama para plásticos y textiles, y como endurecedor del plomo en baterías de automóviles.",
+    "qr": {
+      "rutaRelativa": "?z=51",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=51",
+      "payload": "51"
+    }
+  },
+  {
+    "numeroAtomico": 52,
+    "simbolo": "Te",
+    "nombre": "Telurio",
+    "masaAtomica": 127.603,
+    "periodo": 5,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 52,
+      "neutrones": 76,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        6
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p4"
+    },
+    "historia": {
+      "descubridor": "Franz-Joseph Müller von Reichenstein",
+      "anio": null
+    },
+    "usoActual": "El telurio es un elemento químico con el símbolo Te y número atómico 52. Es un metaloide quebradizo, ligeramente tóxico, raro y de color blanco plateado. El telurio está químicamente relacionado con el selenio y el azufre. Uso práctico actual: Se emplea en paneles solares fotovoltaicos de telururo de cadmio, en dispositivos termoeléctricos y como aditivo para mejorar la maquinabilidad del acero y el cobre.",
+    "qr": {
+      "rutaRelativa": "?z=52",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=52",
+      "payload": "52"
+    }
+  },
+  {
+    "numeroAtomico": 53,
+    "simbolo": "I",
+    "nombre": "Yodo",
+    "masaAtomica": 126.9045,
+    "periodo": 5,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 53,
+      "neutrones": 74,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        7
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p5"
+    },
+    "historia": {
+      "descubridor": "Bernard Courtois",
+      "anio": null
+    },
+    "usoActual": "El yodo es un elemento químico con el símbolo I y número atómico 53. Su nombre proviene del griego ἰοειδής ioeidēs, que significa violeta o púrpura, debido al color del vapor de yodo. El yodo y sus compuestos se utilizan principalmente en nutrición e industrialmente en la producción de ácido acético y ciertos polímeros. Uso práctico actual: Se utiliza en desinfectantes médicos (povidona yodada), medios de contraste para radiografías, suplementos nutricionales (sal yodada) y pantallas polarizadas.",
+    "qr": {
+      "rutaRelativa": "?z=53",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=53",
+      "payload": "53"
+    }
+  },
+  {
+    "numeroAtomico": 54,
+    "simbolo": "Xe",
+    "nombre": "Xenón",
+    "masaAtomica": 131.2936,
+    "periodo": 5,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 5,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 54,
+      "neutrones": 77,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        8
+      ],
+      "configuracionElectronica": "[Kr] 4d10 5s2 5p6"
+    },
+    "historia": {
+      "descubridor": "William Ramsay",
+      "anio": null
+    },
+    "usoActual": "El xenón es un elemento químico con el símbolo Xe y número atómico 54. Es un gas noble incoloro, denso e inodoro que se encuentra en la atmósfera terrestre en cantidades traza. Aunque generalmente no es reactivo, el xenón puede experimentar algunas reacciones químicas, como la formación de hexafluoroplatinato de xenón, el primer compuesto de gas noble en ser sintetizado. Uso práctico actual: Se emplea en faros de automóviles de alta intensidad, proyectores de cine, anestesia general médica y propulsores iónicos para satélites espaciales.",
+    "qr": {
+      "rutaRelativa": "?z=54",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=54",
+      "payload": "54"
+    }
+  },
+  {
+    "numeroAtomico": 55,
+    "simbolo": "Cs",
+    "nombre": "Cesio",
+    "masaAtomica": 132.9055,
+    "periodo": 6,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 55,
+      "neutrones": 78,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        8,
+        1
+      ],
+      "configuracionElectronica": "[Xe] 6s1"
+    },
+    "historia": {
+      "descubridor": "Robert Bunsen",
+      "anio": null
+    },
+    "usoActual": "El cesio es un elemento químico con el símbolo Cs y número atómico 55. Es un metal alcalino blando de color dorado plateado con un punto de fusión de 28 °C (82 °F), lo que lo convierte en uno de los cinco únicos metales elementales que son líquidos a temperatura ambiente o cerca de ella. El cesio es un metal alcalino y tiene propiedades físicas y químicas similares a las del rubidio y el potasio. Uso práctico actual: Es fundamental para el funcionamiento de los relojes atómicos más precisos del mundo (que definen el segundo) y en fluidos de perforación petrolera de alta densidad.",
+    "qr": {
+      "rutaRelativa": "?z=55",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=55",
+      "payload": "55"
+    }
+  },
+  {
+    "numeroAtomico": 56,
+    "simbolo": "Ba",
+    "nombre": "Bario",
+    "masaAtomica": 137.3277,
+    "periodo": 6,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 56,
+      "neutrones": 81,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Wilhelm Scheele",
+      "anio": null
+    },
+    "usoActual": "El bario es un elemento químico con el símbolo Ba y número atómico 56. Es el quinto elemento del grupo 2, un metal alcalinotérreo metálico blando y plateado. Debido a su alta reactividad química, el bario nunca se encuentra en la naturaleza como elemento libre. Uso práctico actual: En forma de sulfato de bario se utiliza como medio de contraste en radiografías del sistema digestivo y en lodos de perforación para pozos de petróleo y gas.",
+    "qr": {
+      "rutaRelativa": "?z=56",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=56",
+      "payload": "56"
+    }
+  },
+  {
+    "numeroAtomico": 57,
+    "simbolo": "La",
+    "nombre": "Lantano",
+    "masaAtomica": 138.9055,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 3
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 57,
+      "neutrones": 82,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        18,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 5d1 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Gustaf Mosander",
+      "anio": null
+    },
+    "usoActual": "El lantano es un elemento químico metálico blando, dúctil y de color blanco plateado con el símbolo La y número atómico 57. Se deslustra rápidamente cuando se expone al aire y es lo suficientemente blando como para cortarse con un cuchillo. Dio su nombre a la serie de los lantánidos, un grupo de 15 elementos similares entre el lantano y el lutecio en la tabla periódica; también se considera a veces el primer elemento de los metales de transición del sexto período. Uso práctico actual: Se utiliza en lentes ópticas de cámaras y telescopios de alto índice de refracción, catalizadores para refinar petróleo y electrodos de baterías híbridas.",
+    "qr": {
+      "rutaRelativa": "?z=57",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=57",
+      "payload": "57"
+    }
+  },
+  {
+    "numeroAtomico": 58,
+    "simbolo": "Ce",
+    "nombre": "Cerio",
+    "masaAtomica": 140.1161,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 58,
+      "neutrones": 82,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        19,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f1 5d1 6s2"
+    },
+    "historia": {
+      "descubridor": "Martin Heinrich Klaproth",
+      "anio": null
+    },
+    "usoActual": "El cerio es un elemento químico con el símbolo Ce y número atómico 58. Es un metal blando, plateado y dúctil que se oxida fácilmente en el aire. El cerio recibió su nombre del planeta enano Ceres (a su vez nombrado en honor a la diosa romana de la agricultura). Uso práctico actual: El óxido de cerio se emplea para pulir vidrios y pantallas de precisión, en piedras de encendedores y en convertidores catalíticos de automóviles.",
+    "qr": {
+      "rutaRelativa": "?z=58",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=58",
+      "payload": "58"
+    }
+  },
+  {
+    "numeroAtomico": 59,
+    "simbolo": "Pr",
+    "nombre": "Praseodimio",
+    "masaAtomica": 140.9077,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 59,
+      "neutrones": 82,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        21,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f3 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Auer von Welsbach",
+      "anio": null
+    },
+    "usoActual": "El praseodimio es un elemento químico con el símbolo Pr y número atómico 59. El praseodimio es un metal blando, plateado, maleable y dúctil del grupo de los lantánidos. Es valorado por sus propiedades magnéticas, eléctricas, químicas y ópticas. Uso práctico actual: Se utiliza junto con el neodimio para fabricar imanes permanentes de alta resistencia y en gafas protectoras que filtran la luz amarilla en soldadura y soplado de vidrio.",
+    "qr": {
+      "rutaRelativa": "?z=59",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=59",
+      "payload": "59"
+    }
+  },
+  {
+    "numeroAtomico": 60,
+    "simbolo": "Nd",
+    "nombre": "Neodimio",
+    "masaAtomica": 144.2423,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 60,
+      "neutrones": 84,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        22,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f4 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Auer von Welsbach",
+      "anio": null
+    },
+    "usoActual": "El neodimio es un elemento químico con el símbolo Nd y número atómico 60. Es un metal blando y plateado que se deslustra en el aire. El neodimio fue descubierto en 1885 por el químico austriaco Carl Auer von Welsbach. Uso práctico actual: Es esencial para fabricar los imanes permanentes más potentes del mundo (imanes de neodimio), usados en aerogeneradores, motores de autos eléctricos y auriculares.",
+    "qr": {
+      "rutaRelativa": "?z=60",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=60",
+      "payload": "60"
+    }
+  },
+  {
+    "numeroAtomico": 61,
+    "simbolo": "Pm",
+    "nombre": "Prometio",
+    "masaAtomica": 145,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 61,
+      "neutrones": 84,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        23,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f5 6s2"
+    },
+    "historia": {
+      "descubridor": "Chien Shiung Wu",
+      "anio": null
+    },
+    "usoActual": "El prometio es un elemento químico con el símbolo Pm y número atómico 61. Todos sus isótopos son radiactivos; es uno de los dos únicos elementos de este tipo que van seguidos en la tabla periódica por elementos con formas estables, una distinción que comparte con el tecnecio. Químicamente, el prometio es un lantánido que forma sales cuando se combina con otros elementos. Uso práctico actual: Se utiliza en fuentes de luz luminiscente autónomas, calibradores de espesor industrial y baterías nucleares en miniatura para sondas espaciales.",
+    "qr": {
+      "rutaRelativa": "?z=61",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=61",
+      "payload": "61"
+    }
+  },
+  {
+    "numeroAtomico": 62,
+    "simbolo": "Sm",
+    "nombre": "Samario",
+    "masaAtomica": 150.362,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 62,
+      "neutrones": 88,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        24,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f6 6s2"
+    },
+    "historia": {
+      "descubridor": "Lecoq de Boisbaudran",
+      "anio": null
+    },
+    "usoActual": "El samario es un elemento químico con el símbolo Sm y número atómico 62. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire. Al ser un miembro típico de la serie de los lantánidos, el samario suele asumir el estado de oxidación +3. Uso práctico actual: Se emplea en imanes de samario-cobalto que resisten altas temperaturas en motores aeroespaciales, y en barras de control de reactores nucleares.",
+    "qr": {
+      "rutaRelativa": "?z=62",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=62",
+      "payload": "62"
+    }
+  },
+  {
+    "numeroAtomico": 63,
+    "simbolo": "Eu",
+    "nombre": "Europio",
+    "masaAtomica": 151.9641,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 63,
+      "neutrones": 89,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        25,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f7 6s2"
+    },
+    "historia": {
+      "descubridor": "Eugène-Anatole Demarçay",
+      "anio": null
+    },
+    "usoActual": "El europio es un elemento químico con el símbolo Eu y número atómico 63. Fue aislado en 1901 y recibe su nombre del continente europeo. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire y el agua. Uso práctico actual: Se utiliza como fósforo emisor de luz roja y azul en lámparas fluorescentes, pantallas LED y en tintas fluorescentes antifalsificación de billetes (como el euro).",
+    "qr": {
+      "rutaRelativa": "?z=63",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=63",
+      "payload": "63"
+    }
+  },
+  {
+    "numeroAtomico": 64,
+    "simbolo": "Gd",
+    "nombre": "Gadolinio",
+    "masaAtomica": 157.253,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 64,
+      "neutrones": 93,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        25,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f7 5d1 6s2"
+    },
+    "historia": {
+      "descubridor": "Jean Charles Galissard de Marignac",
+      "anio": null
+    },
+    "usoActual": "El gadolinio es un elemento químico con el símbolo Gd y número atómico 64. Es un metal de tierras raras de color blanco plateado, maleable y dúctil. Se encuentra en la naturaleza únicamente en forma combinada (sal). Uso práctico actual: Se emplea ampliamente como agente de contraste intravenoso en resonancias magnéticas médicas y en sistemas de refrigeración magnética.",
+    "qr": {
+      "rutaRelativa": "?z=64",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=64",
+      "payload": "64"
+    }
+  },
+  {
+    "numeroAtomico": 65,
+    "simbolo": "Tb",
+    "nombre": "Terbio",
+    "masaAtomica": 158.9254,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 65,
+      "neutrones": 94,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        27,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f9 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Gustaf Mosander",
+      "anio": null
+    },
+    "usoActual": "El terbio es un elemento químico con el símbolo Tb y número atómico 65. Es un metal de tierras raras de color blanco plateado que es maleable, dúctil y lo suficientemente blando como para cortarse con un cuchillo. El terbio nunca se encuentra en la naturaleza como elemento libre, pero está contenido en muchos minerales, incluidos la cerita, la gadolinita, la monacita, la xenotima y la euxenita. Uso práctico actual: Se utiliza en fósforos verdes para pantallas e iluminación de bajo consumo y en aleaciones magnetoestrictivas (Terfenol-D) para sonares y sensores.",
+    "qr": {
+      "rutaRelativa": "?z=65",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=65",
+      "payload": "65"
+    }
+  },
+  {
+    "numeroAtomico": 66,
+    "simbolo": "Dy",
+    "nombre": "Disprosio",
+    "masaAtomica": 162.5001,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 66,
+      "neutrones": 97,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        28,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f10 6s2"
+    },
+    "historia": {
+      "descubridor": "Lecoq de Boisbaudran",
+      "anio": null
+    },
+    "usoActual": "El disprosio es un elemento químico con el símbolo Dy y número atómico 66. Es un elemento de tierras raras con un brillo metálico plateado. El disprosio nunca se encuentra en la naturaleza como elemento libre, aunque se halla en diversos minerales, como la xenotima. Uso práctico actual: Se añade a los imanes de neodimio para que conserven su magnetismo a altas temperaturas en motores de vehículos eléctricos y turbinas eólicas.",
+    "qr": {
+      "rutaRelativa": "?z=66",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=66",
+      "payload": "66"
+    }
+  },
+  {
+    "numeroAtomico": 67,
+    "simbolo": "Ho",
+    "nombre": "Holmio",
+    "masaAtomica": 164.9303,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 67,
+      "neutrones": 98,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        29,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f11 6s2"
+    },
+    "historia": {
+      "descubridor": "Marc Delafontaine",
+      "anio": null
+    },
+    "usoActual": "El holmio es un elemento químico con el símbolo Ho y número atómico 67. Parte de la serie de los lantánidos, el holmio es un elemento de tierras raras. El holmio fue descubierto por el químico sueco Per Theodor Cleve. Uso práctico actual: Se utiliza en láseres médicos de holmio para cirugías urológicas y oculares de alta precisión, y para crear los campos magnéticos más intensos en investigación.",
+    "qr": {
+      "rutaRelativa": "?z=67",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=67",
+      "payload": "67"
+    }
+  },
+  {
+    "numeroAtomico": 68,
+    "simbolo": "Er",
+    "nombre": "Erbio",
+    "masaAtomica": 167.2593,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 68,
+      "neutrones": 99,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        30,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f12 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Gustaf Mosander",
+      "anio": null
+    },
+    "usoActual": "El erbio es un elemento químico de la serie de los lantánidos, con el símbolo Er y número atómico 68. Metal sólido de color blanco plateado cuando se aísla artificialmente, el erbio natural siempre se encuentra en combinación química con otros elementos en la Tierra. Como tal, es un elemento de tierras raras asociado con varios otros elementos raros en el mineral gadolinita de Ytterby en Suecia, donde se descubrieron el itrio, el iterbio y el terbio. Uso práctico actual: Es clave en los amplificadores de fibra óptica que permiten las comunicaciones de internet de larga distancia, así como en láseres dermatológicos y dentales.",
+    "qr": {
+      "rutaRelativa": "?z=68",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=68",
+      "payload": "68"
+    }
+  },
+  {
+    "numeroAtomico": 69,
+    "simbolo": "Tm",
+    "nombre": "Tulio",
+    "masaAtomica": 168.9342,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 69,
+      "neutrones": 100,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        31,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f13 6s2"
+    },
+    "historia": {
+      "descubridor": "Per Teodor Cleve",
+      "anio": null
+    },
+    "usoActual": "El tulio es un elemento químico con el símbolo Tm y número atómico 69. Es el decimotercer y antepenúltimo elemento de la serie de los lantánidos. Al igual que los otros lantánidos, el estado de oxidación más común es +3, observado en su óxido, haluros y otros compuestos. Uso práctico actual: Se emplea como fuente portátil de rayos X en equipos médicos y de inspección industrial sin necesidad de electricidad, y en láseres quirúrgicos.",
+    "qr": {
+      "rutaRelativa": "?z=69",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=69",
+      "payload": "69"
+    }
+  },
+  {
+    "numeroAtomico": 70,
+    "simbolo": "Yb",
+    "nombre": "Iterbio",
+    "masaAtomica": 173.0451,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 70,
+      "neutrones": 103,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 6s2"
+    },
+    "historia": {
+      "descubridor": "Jean Charles Galissard de Marignac",
+      "anio": null
+    },
+    "usoActual": "El iterbio es un elemento químico con el símbolo Yb y número atómico 70. Es el decimocuarto y penúltimo elemento de la serie de los lantánidos, lo cual es la base de la relativa estabilidad de su estado de oxidación +2. Sin embargo, al igual que los otros lantánidos, su estado de oxidación más común es +3, observado en su óxido, haluros y otros compuestos. Uso práctico actual: Se utiliza en láseres de fibra óptica de alta potencia para corte industrial, en relojes atómicos ópticos y como dopante en acero inoxidable.",
+    "qr": {
+      "rutaRelativa": "?z=70",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=70",
+      "payload": "70"
+    }
+  },
+  {
+    "numeroAtomico": 71,
+    "simbolo": "Lu",
+    "nombre": "Lutecio",
+    "masaAtomica": 174.9668,
+    "periodo": 6,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 9,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Lantánidos"
+    },
+    "animacionAtomica": {
+      "protones": 71,
+      "neutrones": 104,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d1 6s2"
+    },
+    "historia": {
+      "descubridor": "Georges Urbain",
+      "anio": null
+    },
+    "usoActual": "El lutecio es un elemento químico con el símbolo Lu y número atómico 71. Es un metal de color blanco plateado que resiste la corrosión en aire seco, pero no en aire húmedo. Se considera el primer elemento de los metales de transición del sexto período y el último elemento de la serie de los lantánidos, y tradicionalmente se cuenta entre las tierras raras. Uso práctico actual: Se emplea en detectores de tomografía por emisión de positrones (PET) en medicina nuclear y como catalizador en el craqueo de petróleo.",
+    "qr": {
+      "rutaRelativa": "?z=71",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=71",
+      "payload": "71"
+    }
+  },
+  {
+    "numeroAtomico": 72,
+    "simbolo": "Hf",
+    "nombre": "Hafnio",
+    "masaAtomica": 178.492,
+    "periodo": 6,
+    "grupo": 4,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 72,
+      "neutrones": 106,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        10,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d2 6s2"
+    },
+    "historia": {
+      "descubridor": "Dirk Coster",
+      "anio": null
+    },
+    "usoActual": "El hafnio es un elemento químico con el símbolo Hf y número atómico 72. Metal de transición tetravalente, lustroso y de color gris plateado, el hafnio se asemeja químicamente al circonio y se encuentra en los minerales de circonio. Su existencia fue predicha por Dmitri Mendeléyev en 1869, aunque no fue identificado hasta 1923, convirtiéndolo en el penúltimo elemento estable en ser descubierto (el renio fue identificado dos años después). Uso práctico actual: Se utiliza en barras de control de reactores nucleares submarinos por su gran capacidad para absorber neutrones y en microprocesadores avanzados.",
+    "qr": {
+      "rutaRelativa": "?z=72",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=72",
+      "payload": "72"
+    }
+  },
+  {
+    "numeroAtomico": 73,
+    "simbolo": "Ta",
+    "nombre": "Tántalo",
+    "masaAtomica": 180.9479,
+    "periodo": 6,
+    "grupo": 5,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 73,
+      "neutrones": 108,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        11,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d3 6s2"
+    },
+    "historia": {
+      "descubridor": "Anders Gustaf Ekeberg",
+      "anio": null
+    },
+    "usoActual": "El tántalo es un elemento químico con el símbolo Ta y número atómico 73. Anteriormente conocido como tantalio, su nombre proviene de Tántalo, un antihéroe de la mitología griega. El tántalo es un metal de transición raro, duro, de color gris azulado y lustroso que es altamente resistente a la corrosión. Uso práctico actual: Se emplea principalmente para fabricar condensadores electrolíticos diminutos y fiables presentes en teléfonos móviles, computadoras y electrónica automotriz.",
+    "qr": {
+      "rutaRelativa": "?z=73",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=73",
+      "payload": "73"
+    }
+  },
+  {
+    "numeroAtomico": 74,
+    "simbolo": "W",
+    "nombre": "Wolframio",
+    "masaAtomica": 183.841,
+    "periodo": 6,
+    "grupo": 6,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 74,
+      "neutrones": 110,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        12,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d4 6s2"
+    },
+    "historia": {
+      "descubridor": "Carl Wilhelm Scheele",
+      "anio": null
+    },
+    "usoActual": "El wolframio, también conocido como tungsteno, es un elemento químico con el símbolo W y número atómico 74. La palabra tungsteno proviene del idioma sueco tung sten, que se traduce directamente como piedra pesada. Sin embargo, su nombre en sueco es volfram, con el fin de distinguirlo de la scheelita, que en sueco recibe alternativamente el nombre de tungsten. Uso práctico actual: Debido a su altísimo punto de fusión, se utiliza en filamentos de bombillas, electrodos de soldadura TIG, herramientas de corte de carburo de tungsteno y blindajes.",
+    "qr": {
+      "rutaRelativa": "?z=74",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=74",
+      "payload": "74"
+    }
+  },
+  {
+    "numeroAtomico": 75,
+    "simbolo": "Re",
+    "nombre": "Renio",
+    "masaAtomica": 186.2071,
+    "periodo": 6,
+    "grupo": 7,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 75,
+      "neutrones": 111,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        13,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d5 6s2"
+    },
+    "historia": {
+      "descubridor": "Masataka Ogawa",
+      "anio": null
+    },
+    "usoActual": "El renio es un elemento químico con el símbolo Re y número atómico 75. Es un metal de transición pesado de la tercera fila y de color blanco plateado en el grupo 7 de la tabla periódica. Con una concentración promedio estimada de 1 parte por mil millones (ppb), el renio es uno de los elementos más raros en la corteza terrestre. Uso práctico actual: Se añade a superaleaciones de níquel para fabricar álabes de turbinas de motores a reacción de aviones que operan a temperaturas extremas.",
+    "qr": {
+      "rutaRelativa": "?z=75",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=75",
+      "payload": "75"
+    }
+  },
+  {
+    "numeroAtomico": 76,
+    "simbolo": "Os",
+    "nombre": "Osmio",
+    "masaAtomica": 190.233,
+    "periodo": 6,
+    "grupo": 8,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 76,
+      "neutrones": 114,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        14,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d6 6s2"
+    },
+    "historia": {
+      "descubridor": "Smithson Tennant",
+      "anio": null
+    },
+    "usoActual": "El osmio (del griego osme (ὀσμή), que significa \"olor\") es un elemento químico con el símbolo Os y número atómico 76. Es un metal de transición duro, quebradizo y de color blanco azulado del grupo del platino que se encuentra como elemento traza en aleaciones, principalmente en minerales de platino. El osmio es el elemento natural más denso, con una densidad de 22,59 g/cm3. Uso práctico actual: En aleación con iridio o platino se utiliza en puntas de plumas estilográficas de alta gama, contactos eléctricos duraderos y agujas de fonógrafo.",
+    "qr": {
+      "rutaRelativa": "?z=76",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=76",
+      "payload": "76"
+    }
+  },
+  {
+    "numeroAtomico": 77,
+    "simbolo": "Ir",
+    "nombre": "Iridio",
+    "masaAtomica": 192.2173,
+    "periodo": 6,
+    "grupo": 9,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 77,
+      "neutrones": 115,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        15,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d7 6s2"
+    },
+    "historia": {
+      "descubridor": "Smithson Tennant",
+      "anio": null
+    },
+    "usoActual": "El iridio es un elemento químico con el símbolo Ir y número atómico 77. Metal de transición muy duro, quebradizo y de color blanco plateado del grupo del platino, al iridio se le atribuye generalmente ser el segundo elemento más denso (después del osmio) según la densidad medida, aunque los cálculos que involucran las redes espaciales de los elementos muestran que el iridio es más denso. También es el metal más resistente a la corrosión, incluso a temperaturas tan altas como 2000 °C. Aunque solo ciertas sales fundidas y halógenos son corrosivos para el iridio sólido, el polvo de iridio finamente dividido es mucho más reactivo y puede ser inflamable. Uso práctico actual: Se emplea en bujías de encendido de larga duración para automóviles y aviación, crisoles para cultivar cristales a altas temperaturas y contactos eléctricos.",
+    "qr": {
+      "rutaRelativa": "?z=77",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=77",
+      "payload": "77"
+    }
+  },
+  {
+    "numeroAtomico": 78,
+    "simbolo": "Pt",
+    "nombre": "Platino",
+    "masaAtomica": 195.0849,
+    "periodo": 6,
+    "grupo": 10,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 78,
+      "neutrones": 117,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        17,
+        1
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d9 6s1"
+    },
+    "historia": {
+      "descubridor": "Antonio de Ulloa",
+      "anio": null
+    },
+    "usoActual": "El platino es un elemento químico con el símbolo Pt y número atómico 78. Es un metal de transición precioso, denso, maleable, dúctil, altamente no reactivo y de color blanco grisáceo. Su nombre deriva del término español platina, que se traduce literalmente como \"plata pequeña\". Uso práctico actual: Se utiliza en convertidores catalíticos de vehículos, joyería fina, contactos eléctricos de precisión y fármacos quimioterápicos contra el cáncer (como el cisplatino).",
+    "qr": {
+      "rutaRelativa": "?z=78",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=78",
+      "payload": "78"
+    }
+  },
+  {
+    "numeroAtomico": 79,
+    "simbolo": "Au",
+    "nombre": "Oro",
+    "masaAtomica": 196.9666,
+    "periodo": 6,
+    "grupo": 11,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 79,
+      "neutrones": 118,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        1
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s1"
+    },
+    "historia": {
+      "descubridor": "Oriente Medio",
+      "anio": null
+    },
+    "usoActual": "El oro es un elemento químico con el símbolo Au (del latín: aurum) y número atómico 79. En su forma más pura, es un metal brillante, de color amarillo ligeramente rojizo, denso, blando, maleable y dúctil. Químicamente, el oro es un metal de transición y un elemento del grupo 11. Uso práctico actual: Además de joyería y reserva financiera, es indispensable en conectores electrónicos, microchips y circuitos por su conductividad y resistencia total a la corrosión.",
+    "qr": {
+      "rutaRelativa": "?z=79",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=79",
+      "payload": "79"
+    }
+  },
+  {
+    "numeroAtomico": 80,
+    "simbolo": "Hg",
+    "nombre": "Mercurio",
+    "masaAtomica": 200.5923,
+    "periodo": 6,
+    "grupo": 12,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Líquido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 80,
+      "neutrones": 121,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        2
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2"
+    },
+    "historia": {
+      "descubridor": "Desconocido, antes del 2000 a. C.",
+      "anio": null
+    },
+    "usoActual": "El mercurio es un elemento químico con el símbolo Hg y número atómico 80. Se conoce comúnmente como azogue y anteriormente se llamaba hidrargirio. Elemento pesado y plateado del bloque d, el mercurio es el único elemento metálico que es líquido en condiciones estándar de temperatura y presión; el único otro elemento que es líquido en estas condiciones es el bromo, aunque metales como el cesio, el galio y el rubidio se funden justo por encima de la temperatura ambiente. Uso práctico actual: Aunque su uso se ha reducido por toxicidad, aún se emplea en lámparas fluorescentes compactas, amalgamas dentales específicas e interruptores industriales.",
+    "qr": {
+      "rutaRelativa": "?z=80",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=80",
+      "payload": "80"
+    }
+  },
+  {
+    "numeroAtomico": 81,
+    "simbolo": "Tl",
+    "nombre": "Talio",
+    "masaAtomica": 204.38,
+    "periodo": 6,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 81,
+      "neutrones": 123,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        3
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p1"
+    },
+    "historia": {
+      "descubridor": "William Crookes",
+      "anio": null
+    },
+    "usoActual": "El talio es un elemento químico con el símbolo Tl y número atómico 81. Este metal postransicional gris y blando no se encuentra libre en la naturaleza. Cuando se aísla, se asemeja al estaño, pero se decolora cuando se expone al aire. Uso práctico actual: Se utiliza en detectores de radiación infrarroja, cristales ópticos especiales y en pruebas médicas de esfuerzo cardíaco mediante su isótopo talio-201.",
+    "qr": {
+      "rutaRelativa": "?z=81",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=81",
+      "payload": "81"
+    }
+  },
+  {
+    "numeroAtomico": 82,
+    "simbolo": "Pb",
+    "nombre": "Plomo",
+    "masaAtomica": 207.21,
+    "periodo": 6,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 82,
+      "neutrones": 125,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        4
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p2"
+    },
+    "historia": {
+      "descubridor": "Oriente Medio",
+      "anio": null
+    },
+    "usoActual": "El plomo es un elemento químico del grupo del carbono con el símbolo Pb (del latín: plumbum) y número atómico 82. El plomo es un metal postransicional blando, maleable y pesado. El plomo metálico tiene un color blanco azulado tras ser recién cortado, pero pronto se deslustra a un color grisáceo opaco cuando se expone al aire. Uso práctico actual: Su uso principal es en baterías de plomo-ácido para automóviles y sistemas de respaldo eléctrico, además de usarse como blindaje contra rayos X y radiación.",
+    "qr": {
+      "rutaRelativa": "?z=82",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=82",
+      "payload": "82"
+    }
+  },
+  {
+    "numeroAtomico": 83,
+    "simbolo": "Bi",
+    "nombre": "Bismuto",
+    "masaAtomica": 208.9804,
+    "periodo": 6,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 83,
+      "neutrones": 126,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        5
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p3"
+    },
+    "historia": {
+      "descubridor": "Claude François Geoffroy",
+      "anio": null
+    },
+    "usoActual": "El bismuto es un elemento químico con el símbolo Bi y número atómico 83. El bismuto, un metal postransicional pentavalente, se asemeja químicamente al arsénico y al antimonio. El bismuto elemental puede encontrarse de forma natural, aunque sus sulfuros y óxidos forman importantes minerales comerciales. Uso práctico actual: Es el ingrediente activo de medicamentos para el malestar estomacal (subsalicilato de bismuto) y se usa como sustituto no tóxico del plomo en soldaduras y perdigones.",
+    "qr": {
+      "rutaRelativa": "?z=83",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=83",
+      "payload": "83"
+    }
+  },
+  {
+    "numeroAtomico": 84,
+    "simbolo": "Po",
+    "nombre": "Polonio",
+    "masaAtomica": 209,
+    "periodo": 6,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 84,
+      "neutrones": 125,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        6
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p4"
+    },
+    "historia": {
+      "descubridor": "Pierre Curie",
+      "anio": null
+    },
+    "usoActual": "El polonio es un elemento químico con el símbolo Po y número atómico 84, descubierto en 1898 por Marie Curie y Pierre Curie. Elemento raro y altamente radiactivo sin isótopos estables, el polonio es químicamente similar al bismuto y al telurio, y se encuentra en minerales de uranio. Las aplicaciones del polonio son escasas. Uso práctico actual: Se utiliza en dispositivos antiestáticos industriales para eliminar polvo en imprentas y textiles, y como fuente de calor termoeléctrico en satélites espaciales.",
+    "qr": {
+      "rutaRelativa": "?z=84",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=84",
+      "payload": "84"
+    }
+  },
+  {
+    "numeroAtomico": 85,
+    "simbolo": "At",
+    "nombre": "Astato",
+    "masaAtomica": 210,
+    "periodo": 6,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Semimetal",
+      "subcategoria": "Semimetal"
+    },
+    "animacionAtomica": {
+      "protones": 85,
+      "neutrones": 125,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        7
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p5"
+    },
+    "historia": {
+      "descubridor": "Dale R. Corson",
+      "anio": null
+    },
+    "usoActual": "El astato es un elemento químico radiactivo muy raro con el símbolo químico At y número atómico 85. Se produce en la Tierra como producto de desintegración de diversos elementos más pesados. Todos sus isótopos son de vida corta; el más estable es el astato-210, con una vida media de 8,1 horas. Uso práctico actual: Debido a su extrema escasez y corta vida media, no tiene usos comerciales, aunque se investiga su isótopo astato-211 para terapias dirigidas contra el cáncer.",
+    "qr": {
+      "rutaRelativa": "?z=85",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=85",
+      "payload": "85"
+    }
+  },
+  {
+    "numeroAtomico": 86,
+    "simbolo": "Rn",
+    "nombre": "Radón",
+    "masaAtomica": 222,
+    "periodo": 6,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 6,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Gas",
+      "tipoGeneral": "No metal",
+      "subcategoria": "Otros no metales"
+    },
+    "animacionAtomica": {
+      "protones": 86,
+      "neutrones": 136,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        8
+      ],
+      "configuracionElectronica": "[Xe] 4f14 5d10 6s2 6p6"
+    },
+    "historia": {
+      "descubridor": "Friedrich Ernst Dorn",
+      "anio": null
+    },
+    "usoActual": "El radón es un elemento químico con el símbolo Rn y número atómico 86. Es un gas noble radiactivo, incoloro, inodoro e insípido, que se produce de forma natural como producto de desintegración del radio. Su isótopo más estable, el 222Rn, tiene una vida media de 3,8 días. Uso práctico actual: No tiene aplicaciones comerciales masivas por su radiactividad, pero se mide en edificios para controlar la seguridad ambiental y se investiga en hidrología.",
+    "qr": {
+      "rutaRelativa": "?z=86",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=86",
+      "payload": "86"
+    }
+  },
+  {
+    "numeroAtomico": 87,
+    "simbolo": "Fr",
+    "nombre": "Francio",
+    "masaAtomica": 223,
+    "periodo": 7,
+    "grupo": 1,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 1
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalino"
+    },
+    "animacionAtomica": {
+      "protones": 87,
+      "neutrones": 136,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        8,
+        1
+      ],
+      "configuracionElectronica": "[Rn] 7s1"
+    },
+    "historia": {
+      "descubridor": "Marguerite Perey",
+      "anio": null
+    },
+    "usoActual": "El francio es un elemento químico con el símbolo Fr y número atómico 87. Solía conocerse como eka-cesio y actinio K. Es el segundo elemento menos electronegativo, solo por detrás del cesio. El francio es un metal altamente radiactivo que se desintegra en astato, radio y radón. Uso práctico actual: Al ser sumamente inestable y escaso, no tiene aplicaciones prácticas o comerciales; se emplea exclusivamente en investigación básica de física atómica.",
+    "qr": {
+      "rutaRelativa": "?z=87",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=87",
+      "payload": "87"
+    }
+  },
+  {
+    "numeroAtomico": 88,
+    "simbolo": "Ra",
+    "nombre": "Radio",
+    "masaAtomica": 226,
+    "periodo": 7,
+    "grupo": 2,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 2
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Alcalinotérreos"
+    },
+    "animacionAtomica": {
+      "protones": 88,
+      "neutrones": 138,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 7s2"
+    },
+    "historia": {
+      "descubridor": "Pierre Curie",
+      "anio": null
+    },
+    "usoActual": "El radio es un elemento químico con el símbolo Ra y número atómico 88. Es el sexto elemento del grupo 2 de la tabla periódica, también conocido como los metales alcalinotérreos. El radio puro es casi incoloro, pero se combina fácilmente con el nitrógeno (en lugar del oxígeno) al exponerse al aire, formando una capa superficial negra de nitruro de radio (Ra3N2). Uso práctico actual: Antiguamente se usaba en pinturas luminiscentes; hoy en día su isótopo radio-223 se emplea en medicina nuclear para tratar el cáncer de próstata con metástasis ósea.",
+    "qr": {
+      "rutaRelativa": "?z=88",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=88",
+      "payload": "88"
+    }
+  },
+  {
+    "numeroAtomico": 89,
+    "simbolo": "Ac",
+    "nombre": "Actinio",
+    "masaAtomica": 227,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 3
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 89,
+      "neutrones": 138,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 6d1 7s2"
+    },
+    "historia": {
+      "descubridor": "Friedrich Oskar Giesel",
+      "anio": null
+    },
+    "usoActual": "El actinio es un elemento químico radiactivo con el símbolo Ac (que no debe confundirse con la abreviatura de un grupo acetilo) y número atómico 89, descubierto en 1899. Fue el primer elemento radiactivo no primordial en ser aislado. El polonio, el radio y el radón se observaron antes que el actinio, pero no se aislaron hasta 1902. Uso práctico actual: Se utiliza principalmente en investigación médica para producir bismuto-213 y como emisor alfa en terapias experimentales dirigidas contra el cáncer.",
+    "qr": {
+      "rutaRelativa": "?z=89",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=89",
+      "payload": "89"
+    }
+  },
+  {
+    "numeroAtomico": 90,
+    "simbolo": "Th",
+    "nombre": "Torio",
+    "masaAtomica": 232.0377,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 90,
+      "neutrones": 142,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        18,
+        10,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 6d2 7s2"
+    },
+    "historia": {
+      "descubridor": "Jöns Jakob Berzelius",
+      "anio": null
+    },
+    "usoActual": "El torio es un elemento químico con el símbolo Th y número atómico 90. Metal actínido radiactivo, el torio es uno de los dos únicos elementos significativamente radiactivos que aún se encuentran de forma natural en grandes cantidades como elemento primordial (siendo el otro el uranio). Fue descubierto en 1828 por el reverendo y mineralogista aficionado noruego Morten Thrane Esmark e identificado por el químico sueco Jöns Jakob Berzelius, quien lo nombró en honor a Thor, el dios nórdico del trueno. Uso práctico actual: Se emplea en mantos de linternas de gas de alta luminosidad, electrodos de soldadura TIG, lentes ópticas de alta calidad y como combustible nuclear alternativo.",
+    "qr": {
+      "rutaRelativa": "?z=90",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=90",
+      "payload": "90"
+    }
+  },
+  {
+    "numeroAtomico": 91,
+    "simbolo": "Pa",
+    "nombre": "Protactinio",
+    "masaAtomica": 231.0359,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 91,
+      "neutrones": 140,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        20,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f2 6d1 7s2"
+    },
+    "historia": {
+      "descubridor": "William Crookes",
+      "anio": null
+    },
+    "usoActual": "El protactinio es un elemento químico con el símbolo Pa y número atómico 91. Es un metal denso de color gris plateado que reacciona fácilmente con el oxígeno, el vapor de agua y los ácidos inorgánicos. Forma diversos compuestos químicos en los que el protactinio suele estar presente en el estado de oxidación +5, pero también puede asumir los estados +4 e incluso +2 o +3. Uso práctico actual: Debido a su escasez y alta radiactividad, carece de aplicaciones prácticas o comerciales y se utiliza únicamente en investigación científica.",
+    "qr": {
+      "rutaRelativa": "?z=91",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=91",
+      "payload": "91"
+    }
+  },
+  {
+    "numeroAtomico": 92,
+    "simbolo": "U",
+    "nombre": "Uranio",
+    "masaAtomica": 238.0289,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 92,
+      "neutrones": 146,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        21,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f3 6d1 7s2"
+    },
+    "historia": {
+      "descubridor": "Martin Heinrich Klaproth",
+      "anio": null
+    },
+    "usoActual": "El uranio es un elemento químico con el símbolo U y número atómico 92. Es un metal de color blanco plateado en la serie de los actínidos de la tabla periódica. Un átomo de uranio tiene 92 protones y 92 electrones, de los cuales 6 son electrones de valencia. Uso práctico actual: Es el combustible principal de las centrales nucleares para generar electricidad a gran escala mediante fisión nuclear y también se usa en propulsión naval.",
+    "qr": {
+      "rutaRelativa": "?z=92",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=92",
+      "payload": "92"
+    }
+  },
+  {
+    "numeroAtomico": 93,
+    "simbolo": "Np",
+    "nombre": "Neptunio",
+    "masaAtomica": 237,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 93,
+      "neutrones": 144,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        22,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f4 6d1 7s2"
+    },
+    "historia": {
+      "descubridor": "Edwin McMillan",
+      "anio": null
+    },
+    "usoActual": "El neptunio es un elemento químico con el símbolo Np y número atómico 93. Metal actínido radiactivo, el neptunio es el primer elemento transuránico. Su posición en la tabla periódica justo después del uranio, nombrado en honor al planeta Urano, llevó a que fuera nombrado en honor a Neptuno, el siguiente planeta más allá de Urano. Uso práctico actual: Se utiliza principalmente como precursor en reactores nucleares para producir plutonio-238, el cual alimenta generadores de energía de sondas espaciales.",
+    "qr": {
+      "rutaRelativa": "?z=93",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=93",
+      "payload": "93"
+    }
+  },
+  {
+    "numeroAtomico": 94,
+    "simbolo": "Pu",
+    "nombre": "Plutonio",
+    "masaAtomica": 244,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 94,
+      "neutrones": 150,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        24,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f6 7s2"
+    },
+    "historia": {
+      "descubridor": "Glenn T. Seaborg",
+      "anio": null
+    },
+    "usoActual": "El plutonio es un elemento químico radiactivo transuránico con el símbolo Pu y número atómico 94. Es un metal actínido de apariencia gris plateada que se deslustra cuando se expone al aire y forma una capa opaca cuando se oxida. El elemento exhibe normalmente seis alótropos y cuatro estados de oxidación. Uso práctico actual: El plutonio-238 se emplea como fuente de calor y electricidad en generadores termoeléctricos de radioisótopos para naves espaciales (como los rovers de Marte).",
+    "qr": {
+      "rutaRelativa": "?z=94",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=94",
+      "payload": "94"
+    }
+  },
+  {
+    "numeroAtomico": 95,
+    "simbolo": "Am",
+    "nombre": "Americio",
+    "masaAtomica": 243,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 95,
+      "neutrones": 148,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        25,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f7 7s2"
+    },
+    "historia": {
+      "descubridor": "Glenn T. Seaborg",
+      "anio": null
+    },
+    "usoActual": "El americio es un elemento químico transuránico radiactivo con el símbolo Am y número atómico 95. Este miembro de la serie de los actínidos está ubicado en la tabla periódica debajo del elemento lantánido europio y, por analogía, recibió el nombre de las Américas. El americio fue producido por primera vez en 1944 por el grupo de Glenn T. Seaborg de Berkeley, California, en el laboratorio metalúrgico de la Universidad de Chicago. Uso práctico actual: El americio-241 se utiliza en cantidades minúsculas en la mayoría de los detectores de humo domésticos por ionización y en medidores industriales de espesor.",
+    "qr": {
+      "rutaRelativa": "?z=95",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=95",
+      "payload": "95"
+    }
+  },
+  {
+    "numeroAtomico": 96,
+    "simbolo": "Cm",
+    "nombre": "Curio",
+    "masaAtomica": 247,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 96,
+      "neutrones": 151,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        25,
+        9,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f7 6d1 7s2"
+    },
+    "historia": {
+      "descubridor": "Glenn T. Seaborg",
+      "anio": null
+    },
+    "usoActual": "El curio es un elemento químico radiactivo transuránico con el símbolo Cm y número atómico 96. Este elemento de la serie de los actínidos recibió su nombre en honor a Marie y Pierre Curie, ambos conocidos por sus investigaciones sobre la radiactividad. El curio fue producido e identificado intencionalmente por primera vez en julio de 1944 por el grupo de Glenn T. Seaborg en la Universidad de California en Berkeley. Uso práctico actual: Se emplea como fuente de partículas alfa en espectrómetros de rayos X de sondas espaciales (como los rovers marcianos) para analizar la composición de rocas.",
+    "qr": {
+      "rutaRelativa": "?z=96",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=96",
+      "payload": "96"
+    }
+  },
+  {
+    "numeroAtomico": 97,
+    "simbolo": "Bk",
+    "nombre": "Berkelio",
+    "masaAtomica": 247,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 97,
+      "neutrones": 150,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        27,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f9 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El berkelio es un elemento químico radiactivo transuránico con el símbolo Bk y número atómico 97. Es miembro de la serie de los actínidos y de los elementos transuránicos. Recibe su nombre de la ciudad de Berkeley, California, ubicación del Laboratorio de Radiación de la Universidad de California donde fue descubierto en diciembre de 1949. Uso práctico actual: No tiene usos comerciales; se produce en cantidades diminutas exclusivamente para investigación científica y para sintetizar elementos más pesados como el teneso.",
+    "qr": {
+      "rutaRelativa": "?z=97",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=97",
+      "payload": "97"
+    }
+  },
+  {
+    "numeroAtomico": 98,
+    "simbolo": "Cf",
+    "nombre": "Californio",
+    "masaAtomica": 251,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 98,
+      "neutrones": 153,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        28,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f10 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El californio es un elemento químico metálico radiactivo con el símbolo Cf y número atómico 98. El elemento se fabricó por primera vez en 1950 en el Laboratorio de Radiación de la Universidad de California en Berkeley, bombardeando curio con partículas alfa (iones de helio-4). Es un elemento actínido, el sexto elemento transuránico en ser sintetizado, y tiene la segunda masa atómica más alta de todos los elementos que se han producido en cantidades lo suficientemente grandes como para verse a simple vista (después del einstenio). Uso práctico actual: El californio-252 es una potente fuente portátil de neutrones utilizada para iniciar reactores nucleares, detectar explosivos y analizar pozos petroleros.",
+    "qr": {
+      "rutaRelativa": "?z=98",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=98",
+      "payload": "98"
+    }
+  },
+  {
+    "numeroAtomico": 99,
+    "simbolo": "Es",
+    "nombre": "Einstenio",
+    "masaAtomica": 252,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Sólido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 99,
+      "neutrones": 153,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        29,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f11 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El einstenio es un elemento sintético con el símbolo Es y número atómico 99. Es el séptimo elemento transuránico y un actínido. El einstenio fue descubierto como un componente de los escombros de la primera explosión de una bomba de hidrógeno en 1952, y recibió su nombre en honor a Albert Einstein. Uso práctico actual: Carece de aplicaciones comerciales debido a su radiactividad y escasez; se utiliza únicamente en laboratorios de investigación nuclear para sintetizar otros elementos.",
+    "qr": {
+      "rutaRelativa": "?z=99",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=99",
+      "payload": "99"
+    }
+  },
+  {
+    "numeroAtomico": 100,
+    "simbolo": "Fm",
+    "nombre": "Fermio",
+    "masaAtomica": 257,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 100,
+      "neutrones": 157,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        30,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f12 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El fermio es un elemento sintético con el símbolo Fm y número atómico 100. Es miembro de la serie de los actínidos. Es el elemento más pesado que puede formarse mediante el bombardeo de neutrones de elementos más ligeros y, por lo tanto, el último elemento que puede prepararse en cantidades macroscópicas, aunque todavía no se ha preparado fermio metálico puro. Uso práctico actual: No tiene aplicaciones prácticas fuera de la investigación científica básica sobre la química de los actínidos pesados.",
+    "qr": {
+      "rutaRelativa": "?z=100",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=100",
+      "payload": "100"
+    }
+  },
+  {
+    "numeroAtomico": 101,
+    "simbolo": "Md",
+    "nombre": "Mendelevio",
+    "masaAtomica": 258,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 101,
+      "neutrones": 157,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        31,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f13 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El mendelevio es un elemento sintético con el símbolo químico Md (antes Mv) y número atómico 101. Elemento metálico radiactivo transuránico de la serie de los actínidos, es el primer elemento que actualmente no puede producirse en cantidades macroscópicas mediante el bombardeo de neutrones de elementos más ligeros. Es el antepenúltimo actínido y el noveno elemento transuránico. Uso práctico actual: No posee usos comerciales ni industriales; se produce solo en cantidades atómicas para estudiar las propiedades químicas de los elementos transactínidos.",
+    "qr": {
+      "rutaRelativa": "?z=101",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=101",
+      "payload": "101"
+    }
+  },
+  {
+    "numeroAtomico": 102,
+    "simbolo": "No",
+    "nombre": "Nobelio",
+    "masaAtomica": 259,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 102,
+      "neutrones": 157,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        8,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f14 7s2"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El nobelio es un elemento químico sintético con el símbolo No y número atómico 102. Recibe su nombre en honor a Alfred Nobel, inventor de la dinamita y benefactor de la ciencia. Metal radiactivo, es el décimo elemento transuránico y el penúltimo miembro de la serie de los actínidos. Uso práctico actual: No tiene aplicaciones prácticas; su uso se limita estrictamente a experimentos de laboratorio en física y química nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=102",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=102",
+      "payload": "102"
+    }
+  },
+  {
+    "numeroAtomico": 103,
+    "simbolo": "Lr",
+    "nombre": "Lawrencio",
+    "masaAtomica": 266,
+    "periodo": 7,
+    "grupo": 3,
+    "coordenadasGrid": {
+      "fila": 10,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Actínido"
+    },
+    "animacionAtomica": {
+      "protones": 103,
+      "neutrones": 163,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        8,
+        3
+      ],
+      "configuracionElectronica": "[Rn] 5f14 7s2 7p1"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El lawrencio es un elemento químico sintético con el símbolo químico Lr (antes Lw) y número atómico 103. Recibe su nombre en honor a Ernest Lawrence, inventor del ciclotrón, un dispositivo que se utilizó para descubrir muchos elementos radiactivos artificiales. Metal radiactivo, el lawrencio es el undécimo elemento transuránico y es también el miembro final de la serie de los actínidos. Uso práctico actual: Carece de usos comerciales debido a su corta vida media; se utiliza exclusivamente en investigación científica sobre la estructura de la tabla periódica.",
+    "qr": {
+      "rutaRelativa": "?z=103",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=103",
+      "payload": "103"
+    }
+  },
+  {
+    "numeroAtomico": 104,
+    "simbolo": "Rf",
+    "nombre": "Rutherfordio",
+    "masaAtomica": 267,
+    "periodo": 7,
+    "grupo": 4,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 4
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 104,
+      "neutrones": 163,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        10,
+        2
+      ],
+      "configuracionElectronica": "[Rn] 5f14 6d2 7s2"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El rutherfordio es un elemento químico con el símbolo Rf y número atómico 104, nombrado en honor al físico Ernest Rutherford. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 267Rf, tiene una vida media de aproximadamente 1,3 horas. En la tabla periódica de los elementos, es un elemento del bloque d y el segundo de los elementos de transición de la cuarta fila. Uso práctico actual: No tiene aplicaciones prácticas o comerciales; se sintetiza únicamente en aceleradores de partículas para investigación en física nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=104",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=104",
+      "payload": "104"
+    }
+  },
+  {
+    "numeroAtomico": 105,
+    "simbolo": "Db",
+    "nombre": "Dubnio",
+    "masaAtomica": 268,
+    "periodo": 7,
+    "grupo": 5,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 5
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 105,
+      "neutrones": 163,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        11,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d3 7s2"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El dubnio es un elemento químico con el símbolo Db y número atómico 105. Recibe su nombre de la ciudad de Dubná en Rusia (al norte de Moscú), donde se produjo por primera vez. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el dubnio-268, tiene una vida media de aproximadamente 28 horas. Uso práctico actual: No posee usos fuera de la investigación científica básica; solo se han producido unos pocos átomos en laboratorios especializados.",
+    "qr": {
+      "rutaRelativa": "?z=105",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=105",
+      "payload": "105"
+    }
+  },
+  {
+    "numeroAtomico": 106,
+    "simbolo": "Sg",
+    "nombre": "Seaborgio",
+    "masaAtomica": 269,
+    "periodo": 7,
+    "grupo": 6,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 6
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 106,
+      "neutrones": 163,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        12,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d4 7s2"
+    },
+    "historia": {
+      "descubridor": "Laboratorio Nacional Lawrence Berkeley",
+      "anio": null
+    },
+    "usoActual": "El seaborgio es un elemento sintético con el símbolo Sg y número atómico 106. Su isótopo más estable, el 271Sg, tiene una vida media de 1,9 minutos. Un isótopo descubierto más recientemente, el 269Sg, tiene una vida media potencialmente algo más larga (aprox. Uso práctico actual: No tiene aplicaciones comerciales; se emplea exclusivamente en experimentos científicos para estudiar la química de los elementos superpesados.",
+    "qr": {
+      "rutaRelativa": "?z=106",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=106",
+      "payload": "106"
+    }
+  },
+  {
+    "numeroAtomico": 107,
+    "simbolo": "Bh",
+    "nombre": "Bohrio",
+    "masaAtomica": 270,
+    "periodo": 7,
+    "grupo": 7,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 7
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 107,
+      "neutrones": 163,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        13,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d5 7s2"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El bohrio es un elemento químico con el símbolo Bh y número atómico 107. Recibe su nombre del físico danés Niels Bohr. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 270Bh, tiene una vida media de aproximadamente 61 segundos. Uso práctico actual: Carece de usos prácticos debido a su extrema inestabilidad; se estudia únicamente en laboratorios de física nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=107",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=107",
+      "payload": "107"
+    }
+  },
+  {
+    "numeroAtomico": 108,
+    "simbolo": "Hs",
+    "nombre": "Hasio",
+    "masaAtomica": 269,
+    "periodo": 7,
+    "grupo": 8,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 8
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 108,
+      "neutrones": 161,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        14,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d6 7s2"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El hasio es un elemento químico con el símbolo Hs y número atómico 108, nombrado en honor al estado alemán de Hesse. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo conocido más estable, el 269Hs, tiene una vida media de aproximadamente 9,7 segundos, aunque un estado metaestable no confirmado, el 277mHs, puede tener una vida media más larga de unos 130 segundos. Hasta la fecha se han sintetizado más de 100 átomos de hasio. Uso práctico actual: No tiene aplicaciones comerciales; se produce en cantidades infinitesimales solo para investigación científica sobre núcleos superpesados.",
+    "qr": {
+      "rutaRelativa": "?z=108",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=108",
+      "payload": "108"
+    }
+  },
+  {
+    "numeroAtomico": 109,
+    "simbolo": "Mt",
+    "nombre": "Meitnerio",
+    "masaAtomica": 278,
+    "periodo": 7,
+    "grupo": 9,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 9
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 109,
+      "neutrones": 169,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        15,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d7 7s2"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El meitnerio es un elemento químico con el símbolo Mt y número atómico 109. Es un elemento sintético extremadamente radiactivo (un elemento que no se encuentra en la naturaleza y que puede crearse en un laboratorio). El isótopo conocido más estable, el meitnerio-278, tiene una vida media de 7,6 segundos. Uso práctico actual: No posee usos prácticos ni comerciales; se sintetiza exclusivamente en aceleradores de partículas con fines de investigación nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=109",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=109",
+      "payload": "109"
+    }
+  },
+  {
+    "numeroAtomico": 110,
+    "simbolo": "Ds",
+    "nombre": "Darmstatio",
+    "masaAtomica": 281,
+    "periodo": 7,
+    "grupo": 10,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 10
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 110,
+      "neutrones": 171,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        16,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d9 7s1"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El darmstatio es un elemento químico con el símbolo Ds y número atómico 110. Es un elemento sintético extremadamente radiactivo. El isótopo conocido más estable, el darmstatio-281, tiene una vida media de aproximadamente 10 segundos. Uso práctico actual: No tiene aplicaciones fuera de la investigación científica; solo existe durante fracciones de segundo tras su síntesis en laboratorio.",
+    "qr": {
+      "rutaRelativa": "?z=110",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=110",
+      "payload": "110"
+    }
+  },
+  {
+    "numeroAtomico": 111,
+    "simbolo": "Rg",
+    "nombre": "Roentgenio",
+    "masaAtomica": 282,
+    "periodo": 7,
+    "grupo": 11,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 11
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 111,
+      "neutrones": 171,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        17,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s1"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El roentgenio es un elemento químico con el símbolo Rg y número atómico 111. Es un elemento sintético extremadamente radiactivo (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza); el isótopo conocido más estable, el roentgenio-282, tiene una vida media de 2,1 minutos. El roentgenio fue creado por primera vez en 1994 por el Centro GSI Helmholtz para la Investigación de Iones Pesados cerca de Darmstadt, Alemania. Uso práctico actual: Carece de usos comerciales; se utiliza únicamente en investigación básica para comprender la estabilidad de los átomos superpesados.",
+    "qr": {
+      "rutaRelativa": "?z=111",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=111",
+      "payload": "111"
+    }
+  },
+  {
+    "numeroAtomico": 112,
+    "simbolo": "Cn",
+    "nombre": "Copernicio",
+    "masaAtomica": 285,
+    "periodo": 7,
+    "grupo": 12,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 12
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal de transición"
+    },
+    "animacionAtomica": {
+      "protones": 112,
+      "neutrones": 173,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        2
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2"
+    },
+    "historia": {
+      "descubridor": "Gesellschaft für Schwerionenforschung",
+      "anio": null
+    },
+    "usoActual": "El copernicio es un elemento químico con el símbolo Cn y número atómico 112. Es un elemento sintético extremadamente radiactivo que solo puede crearse en un laboratorio. El isótopo conocido más estable, el copernicio-285, tiene una vida media de aproximadamente 29 segundos, pero es posible que este isótopo de copernicio tenga un isómero nuclear con una vida media más larga, de 8,9 minutos. Uso práctico actual: No tiene aplicaciones prácticas; se emplea exclusivamente en estudios científicos sobre las propiedades químicas de los elementos del grupo 12 superpesados.",
+    "qr": {
+      "rutaRelativa": "?z=112",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=112",
+      "payload": "112"
+    }
+  },
+  {
+    "numeroAtomico": 113,
+    "simbolo": "Nh",
+    "nombre": "Nihonio",
+    "masaAtomica": 286,
+    "periodo": 7,
+    "grupo": 13,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 13
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 113,
+      "neutrones": 173,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        3
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p1"
+    },
+    "historia": {
+      "descubridor": "RIKEN",
+      "anio": null
+    },
+    "usoActual": "El nihonio es un elemento químico con número atómico 113. Tiene el símbolo Nh. Es un elemento sintético (un elemento que puede crearse en un laboratorio pero que no se encuentra en la naturaleza) y es extremadamente radiactivo; su isótopo conocido más estable, el nihonio-286, tiene una vida media de 20 segundos. Uso práctico actual: No posee usos comerciales ni industriales; se sintetiza en aceleradores de partículas únicamente para investigación en física nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=113",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=113",
+      "payload": "113"
+    }
+  },
+  {
+    "numeroAtomico": 114,
+    "simbolo": "Fl",
+    "nombre": "Flerovio",
+    "masaAtomica": 289,
+    "periodo": 7,
+    "grupo": 14,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 14
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Metal",
+      "subcategoria": "Metal del bloque p"
+    },
+    "animacionAtomica": {
+      "protones": 114,
+      "neutrones": 175,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        4
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p2"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El flerovio es un elemento químico artificial superpesado con el símbolo Fl y número atómico 114. Es un elemento sintético extremadamente radiactivo. El elemento recibe su nombre del Laboratorio Flerov de Reacciones Nucleares del Instituto Central de Investigaciones Nucleares en Dubná, Rusia, donde fue descubierto en 1998. Uso práctico actual: Carece de usos prácticos; se estudia en laboratorios especializados para investigar la llamada 'isla de estabilidad' nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=114",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=114",
+      "payload": "114"
+    }
+  },
+  {
+    "numeroAtomico": 115,
+    "simbolo": "Mc",
+    "nombre": "Moscovio",
+    "masaAtomica": 289,
+    "periodo": 7,
+    "grupo": 15,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 15
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 115,
+      "neutrones": 174,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        5
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p3"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El moscovio es el nombre de un elemento superpesado sintético en la tabla periódica que tiene el símbolo Mc y el número atómico 115. Es un elemento extremadamente radiactivo; su isótopo conocido más estable, el moscovio-289, tiene una vida media de solo 220 milisegundos. También se conoce como eka-bismuto o simplemente elemento 115. Uso práctico actual: No tiene aplicaciones comerciales; su existencia dura milisegundos y se produce exclusivamente para investigación científica nuclear.",
+    "qr": {
+      "rutaRelativa": "?z=115",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=115",
+      "payload": "115"
+    }
+  },
+  {
+    "numeroAtomico": 116,
+    "simbolo": "Lv",
+    "nombre": "Livermorio",
+    "masaAtomica": 293,
+    "periodo": 7,
+    "grupo": 16,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 16
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 116,
+      "neutrones": 177,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        6
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p4"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El livermorio es un elemento superpesado sintético con el símbolo Lv y número atómico 116. Es un elemento extremadamente radiactivo que solo se ha creado en el laboratorio y no se ha observado en la naturaleza. El elemento recibe su nombre del Laboratorio Nacional Lawrence Livermore en Estados Unidos, que colaboró con el Instituto Central de Investigaciones Nucleares en Dubná, Rusia, para descubrir el livermorio en el año 2000. Uso práctico actual: No posee usos prácticos ni comerciales; se sintetiza únicamente en laboratorios de investigación de iones pesados.",
+    "qr": {
+      "rutaRelativa": "?z=116",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=116",
+      "payload": "116"
+    }
+  },
+  {
+    "numeroAtomico": 117,
+    "simbolo": "Ts",
+    "nombre": "Teneso",
+    "masaAtomica": 294,
+    "periodo": 7,
+    "grupo": 17,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 17
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 117,
+      "neutrones": 177,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        7
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p5"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El teneso es un elemento químico artificial superpesado con un número atómico de 117 y el símbolo Ts. También conocido como eka-astato o elemento 117, es el segundo elemento conocido más pesado y el penúltimo elemento del séptimo período de la tabla periódica. Hasta 2016 se habían observado quince átomos de teneso: seis cuando se sintetizó por primera vez en 2010, siete en 2012 y dos en 2014. Uso práctico actual: Carece de aplicaciones fuera de la investigación científica básica; solo se han creado unos pocos átomos en aceleradores de partículas.",
+    "qr": {
+      "rutaRelativa": "?z=117",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=117",
+      "payload": "117"
+    }
+  },
+  {
+    "numeroAtomico": 118,
+    "simbolo": "Og",
+    "nombre": "Oganesón",
+    "masaAtomica": 294,
+    "periodo": 7,
+    "grupo": 18,
+    "coordenadasGrid": {
+      "fila": 7,
+      "columna": 18
+    },
+    "clasificacion": {
+      "estado": "Desconocido",
+      "tipoGeneral": "Desconocido",
+      "subcategoria": "Desconocido"
+    },
+    "animacionAtomica": {
+      "protones": 118,
+      "neutrones": 176,
+      "electronesPorCapa": [
+        2,
+        8,
+        18,
+        32,
+        32,
+        18,
+        8
+      ],
+      "configuracionElectronica": "*[Rn] 5f14 6d10 7s2 7p6"
+    },
+    "historia": {
+      "descubridor": "Instituto Central de Investigaciones Nucleares (JINR)",
+      "anio": null
+    },
+    "usoActual": "El oganesón es el nombre de la IUPAC para el elemento transactínido con número atómico 118 y símbolo de elemento Og. También se conoce como eka-radón o elemento 118, y en la tabla periódica de los elementos es un elemento del bloque p y el último del séptimo período. El oganesón es actualmente el único miembro sintético del grupo 18. Uso práctico actual: No tiene aplicaciones prácticas ni comerciales; se utiliza exclusivamente en investigación nuclear para estudiar el límite actual de la tabla periódica.",
+    "qr": {
+      "rutaRelativa": "?z=118",
+      "urlCompleta": "https://tu-usuario.github.io/tabla-periodica/?z=118",
+      "payload": "118"
+    }
+  }
+]

@@ -79,56 +79,57 @@ export default function App() {
     <div className="min-h-screen font-nunito">
 
       {/* ── Encabezado ── */}
-      <header className="sticky top-0 z-40 bg-gradient-to-r from-blue-600 via-indigo-500 to-purple-600
-                         shadow-lg">
-        <div className="max-w-screen-2xl mx-auto px-4 py-3 flex flex-col sm:flex-row
-                        items-center gap-2">
-          <div className="flex items-center gap-3">
-            <span className="text-3xl" role="img" aria-label="microscopio">🔬</span>
-            <div>
-              <h1 className="text-xl sm:text-2xl font-900 text-white leading-tight">
-                Tabla Periódica Interactiva 3ro "H"
+      <header className="sticky top-0 z-40 shadow-xl"
+              style={{
+                background: 'linear-gradient(135deg, #1e3a8a 0%, #3730a3 35%, #6d28d9 70%, #0e7490 100%)',
+                borderBottom: '1px solid rgba(255,255,255,0.12)',
+              }}>
+
+        {/* Fila principal */}
+        <div className="max-w-screen-2xl mx-auto px-4 pt-3 pb-2 flex items-center gap-3">
+
+          {/* Logo + título */}
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="relative flex-shrink-0">
+              <span className="text-3xl sm:text-4xl drop-shadow-lg" role="img" aria-label="microscopio">🔬</span>
+              {/* Halo pulsante */}
+              <span className="absolute inset-0 rounded-full bg-white/20 animate-ping"
+                    style={{ animationDuration: '2.8s' }} />
+            </div>
+            <div className="min-w-0">
+              <h1 className="text-lg sm:text-2xl font-900 text-white leading-tight tracking-tight truncate"
+                  style={{ textShadow: '0 2px 8px rgba(0,0,0,0.3)' }}>
+                Tabla Periódica Interactiva
+                <span className="ml-2 text-sm sm:text-base font-700 text-indigo-200">3ro "H"</span>
               </h1>
-              <p className="text-xs text-blue-200 font-600">
+              <p className="text-[11px] sm:text-xs text-blue-200/80 font-600 flex items-center gap-1.5">
+                <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400"
+                      style={{ animation: 'pulseDot 2s ease-in-out infinite' }} />
                 118 elementos · Haz clic en cualquier elemento para explorarlo
               </p>
             </div>
           </div>
-          {/* Saludo + logout */}
-          <div className="ml-auto flex items-center gap-2">
-            <span className="hidden sm:block text-xs text-blue-200 font-600">
-              👋 Hola, <span className="font-800 text-white">{usuario}</span>
-            </span>
-            <button
-              onClick={logout}
-              className="flex items-center gap-1.5 cursor-pointer
-                         bg-white/10 hover:bg-red-500/70 transition-all duration-200
-                         rounded-xl px-3 py-1.5 border border-white/20 hover:border-red-400/60
-                         text-xs font-800 text-white hover:scale-105 active:scale-95"
-              aria-label="Cerrar sesión"
-            >
-              🚪 Salir
-            </button>
-          </div>
 
+          {/* Spacer */}
+          <div className="flex-1" />
+
+          {/* Botón "¡No es magia, es ciencia!" */}
           <button
             onClick={() => setShowAbout(true)}
-            className="hidden sm:flex items-center gap-2 group cursor-pointer
+            className="hidden md:flex items-center gap-2 cursor-pointer
                        bg-white/10 hover:bg-white/20 transition-all duration-300
                        rounded-2xl px-4 py-2 border border-white/20 hover:border-white/40
-                       hover:scale-105 active:scale-95 shadow-sm hover:shadow-indigo-300/30"
+                       hover:scale-105 active:scale-95 shadow-sm"
             aria-label="Acerca de esta página"
           >
-            {/* Ícono con animación de rebote continuo */}
             <span
-              className="text-xl"
+              className="text-xl flex-shrink-0"
               style={{ display: 'inline-block', animation: 'floatEmoji 2.4s ease-in-out infinite' }}
             >
               ⚗️
             </span>
-            {/* Texto con efecto shimmer */}
             <span
-              className="text-sm font-800 tracking-wide"
+              className="text-sm font-800 tracking-wide whitespace-nowrap"
               style={{
                 background: 'linear-gradient(90deg, #c7d2fe, #ffffff, #a5f3fc, #ffffff, #c7d2fe)',
                 backgroundSize: '200% auto',
@@ -140,16 +141,37 @@ export default function App() {
             >
               ¡No es magia, es ciencia!
             </span>
-            {/* Punto pulsante indicador de clickeable */}
             <span
-              className="w-2 h-2 rounded-full bg-emerald-400"
+              className="w-2 h-2 flex-shrink-0 rounded-full bg-emerald-400"
               style={{ animation: 'pulseDot 1.5s ease-in-out infinite' }}
             />
           </button>
+
+          {/* Divider */}
+          <div className="hidden md:block w-px h-8 bg-white/20 mx-1" />
+
+          {/* Saludo + logout */}
+          <div className="flex items-center gap-2 flex-shrink-0">
+            <div className="hidden sm:flex flex-col items-end leading-tight">
+              <span className="text-[10px] text-blue-300/80 font-600 uppercase tracking-wider">conectado como</span>
+              <span className="text-sm font-800 text-white">{usuario}</span>
+            </div>
+            <button
+              onClick={logout}
+              className="flex items-center gap-1.5 cursor-pointer
+                         bg-white/10 hover:bg-red-500/80 transition-all duration-200
+                         rounded-xl px-3 py-2 border border-white/20 hover:border-red-400/50
+                         text-xs font-800 text-white hover:scale-105 active:scale-95 shadow-sm"
+              aria-label="Cerrar sesión"
+            >
+              <span>🚪</span>
+              <span className="hidden sm:inline">Salir</span>
+            </button>
+          </div>
         </div>
 
         {/* ── Tabs de navegación ── */}
-        <div className="max-w-screen-2xl mx-auto px-4 flex gap-1 pb-0">
+        <div className="max-w-screen-2xl mx-auto px-4 flex gap-1">
           <TabBtn
             active={tab === 'tabla'}
             onClick={() => setTab('tabla')}
